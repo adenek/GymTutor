@@ -71,7 +71,7 @@ export function buildLearningPlan({ subjects, progress, attempts, support = [], 
     const exercise = freshExercise(chapter, difficulty);
     return { chapter_id: chapter.id, title: chapter.title, subject: chapter.subject,
       reason, kind, difficulty, exercise_id: exercise?.id || null, prerequisites,
-      estimated_minutes: 5, action: profile.goal === 'understand' && kind === 'discover' ? 'lesson' : 'practice',
+      estimated_minutes: 5, action: !chapter.exercises.length || (profile.goal === 'understand' && kind === 'discover') ? 'lesson' : 'practice',
       observed_attempts: observed.length, score, index };
   });
   for (const candidate of candidates.filter(item => item.kind === 'repair')) {

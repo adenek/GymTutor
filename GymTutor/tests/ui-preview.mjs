@@ -29,7 +29,8 @@ const fetchImpl = async (url, options) => {
     || request.generationConfig?.responseMimeType === 'application/json';
   let reply;
   if (jsonRequested) {
-    reply = JSON.stringify(classification);
+    const system = gemini ? request.systemInstruction?.parts.map(part => part.text || '').join('\n') : request.messages[0].content;
+    reply = JSON.stringify(system.startsWith('Tu vérifies si les cours GymTutor') ? { status: 'covered' } : classification);
   } else {
     const text = gemini
       ? request.contents.at(-1).parts.find(part => part.text)?.text

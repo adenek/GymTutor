@@ -291,6 +291,7 @@ function showLearnerSettings() {
   showDialog('Mon apprentissage', form);
 }
 function clearFinderResult() {
+  state.finder.changeError = '';
   state.finder.result = null;
   state.finder.error = '';
 }
@@ -309,7 +310,60 @@ function normalizeFinderResult(data) {
     matches,
     needs_clarification: data?.needs_clarification === true,
     clarification_question: text(data?.clarification_question, 700),
+    lesson_change: data?.lesson_change && typeof data.lesson_change.id === 'string' ? data.lesson_change : null,
   };
+}
+async function decideLessonChange(result, local, confirmed) {
+  if (local.changePending || local.pending || !result.lesson_change) return;
+  local.changePending = true; local.pending = true; local.changeError = ''; render();
+  try {
+    const response = await api('/api/lesson-change', { method: 'POST', body: JSON.stringify({
+      proposal_id: result.lesson_change.id, confirmed,
+    }) });
+    if (response.saved) {
+      const [curriculum, progress] = await Promise.all([api('/api/curriculum'), api('/api/progress')]);
+      state.subjects = curriculum.subjects; state.progress = progress; state.learningPlans.clear();
+      result.saved_chapter_id = response.chapter_id;
+      toast('Le cours a été enregistré.');
+    }
+    result.lesson_change = null;
+  } catch (error) { local.changeError = error.message; }
+  finally { local.changePending = false; local.pending = false; render(); }
+}
+function renderLessonChange(container, result, local) {
+  if (result.saved_chapter_id) {
+    const saved = el('div', 'panel finder-lesson-change'); saved.setAttribute('role', 'status');
+    saved.append(paragraph('Le cours est enregistré.'), button('Ouvrir le cours enregistré', 'primary-button', () => {
+      const chapter = chapterById(result.saved_chapter_id); if (chapter) openChapter(chapter);
+    })); container.append(saved); return;
+  }
+  const draft = result.lesson_change; if (!draft) return;
+  const card = el('section', 'panel finder-lesson-change'); card.setAttribute('aria-label', 'Confirmer un ajout au cours');
+  card.append(el('h2', '', draft.action === 'create' ? 'Créer cette leçon ?' : 'Compléter cette leçon ?'),
+    el('h3', '', draft.title), paragraph(draft.reason),
+    paragraph('Brouillon proposé par l’IA. Vérifie le contenu ci-dessous : il sera enregistré seulement après ta confirmation.'));
+  const preview = el('details', 'lesson-change-preview'); preview.append(el('summary', '', 'Lire le contenu proposé'));
+  if (draft.action === 'create') {
+    preview.append(paragraph(draft.czech, 'czech-title'), paragraph(draft.summary),
+      paragraph(`${state.subjects.find(subject => subject.subject === draft.subject)?.label || draft.subject} · ${draft.domain} · ${draft.cycle === 'upper' ? 'Approfondissement' : 'Fondations'}`));
+  }
+  const objectives = el('ul'); draft.objectives.forEach(item => objectives.append(el('li', '', item)));
+  preview.append(el('h4', '', 'Objectifs'), objectives);
+  draft.lesson.forEach(part => { preview.append(el('h4', '', part.title), paragraph(part.body)); });
+  draft.lesson.filter(part => part.example).forEach(part => preview.append(workedExample(part.example)));
+  if (draft.vocabulary.length) {
+    preview.append(el('h4', '', 'Lexique FR / CZ'));
+    draft.vocabulary.forEach(word => preview.append(paragraph(`${word.fr} — ${word.cs}`)));
+  }
+  card.append(preview);
+  const actions = el('div', 'button-row');
+  const accept = button(local.changePending ? 'Enregistrement…' : draft.action === 'create' ? 'Confirmer la création' : 'Confirmer l’ajout',
+    'primary-button', () => { void decideLessonChange(result, local, true); });
+  const decline = button('Non, garder les cours actuels', 'secondary-button', () => { void decideLessonChange(result, local, false); });
+  accept.disabled = decline.disabled = Boolean(local.changePending || local.pending);
+  actions.append(accept, decline); card.append(actions);
+  if (local.changeError) { const error = paragraph(local.changeError, 'error-message'); error.setAttribute('role', 'alert'); card.append(error); }
+  container.append(card);
 }
 async function readFinderPhoto(file) {
   const finder = state.finder;
@@ -433,7 +487,8 @@ function renderFinder() {
   }
   page.append(layout); main.append(page);
 }
-function renderFinderResults(container, result, replacePhoto, clarify) {
+function renderFinderResults(container, result, replacePhoto, clarify, local = state.finder) {
+  renderLessonChange(container, result, local);
   if (result.needs_clarification) {
     const clarification = el('section', 'finder-clarification');
     clarification.append(el('h2', '', 'À préciser'), paragraph(result.clarification_question || 'Quelle partie de l’exercice veux-tu travailler ?'), button('Ajouter une précision', 'text-button', clarify));
@@ -452,7 +507,7 @@ function renderFinderResults(container, result, replacePhoto, clarify) {
       card.append(button('Ouvrir le cours', index === 0 ? 'primary-button' : 'secondary-button', () => openChapter(chapter)));
       list.append(card);
     }); container.append(list);
-  } else if (!result.needs_clarification) {
+  } else if (!result.needs_clarification && !result.lesson_change && !result.saved_chapter_id) {
     const empty = el('section', 'panel finder-no-match');
     empty.append(el('h2', '', 'Aucune leçon identifiée'), paragraph('Essaie une photo plus nette et cadrée sur un seul exercice, ou précise la question à étudier.'));
     const actions = el('div', 'button-row'); actions.append(button('Remplacer la photo', 'secondary-button', replacePhoto), button('Ajouter une précision', 'text-button', clarify));
@@ -532,6 +587,7 @@ function renderLesson(chapter, container) {
   const overview = el('section', 'lesson-overview lesson-introduction'); overview.id = 'lesson-overview'; overview.tabIndex = -1;
   if (chapter.takeaway) { const takeaway = el('div', 'lesson-takeaway'); takeaway.append(el('strong', '', 'L’essentiel'), paragraph(chapter.takeaway)); overview.append(takeaway); }
   if (chapter.intro) overview.append(paragraph(chapter.intro, 'lesson-intro'));
+  if (chapter.source === 'photo') overview.append(paragraph('Leçon proposée par l’IA depuis un exercice et enregistrée avec ta confirmation.', 'photo-lesson-source'));
   const objectives = el('details', 'lesson-objectives'); const list = el('ul'); chapter.objectives.forEach(text => list.append(el('li', '', text))); objectives.append(el('summary', '', 'Ce que tu vas apprendre'), list); overview.append(objectives);
   body.append(overview);
   const destinations = [['lesson-overview', 'L’essentiel'],
@@ -584,6 +640,7 @@ function renderLesson(chapter, container) {
       expand.textContent = opened.size === chapter.lesson.length ? 'Tout replier' : 'Tout déplier';
     });
     const block = el('section', 'lesson-block');
+    if (part.source === 'photo') block.append(paragraph('Ajout proposé par l’IA, confirmé par toi.', 'photo-lesson-source'));
     const explain = button('Réexpliquer', 'lesson-reexplain', () => beginExplanation(chapter, part, 'rephrase'));
     explain.id = `lesson-reexplain-${index}`;
     explain.setAttribute('aria-label', `Réexpliquer : ${part.title}`);
@@ -847,6 +904,12 @@ function exerciseState(exercise) {
   return local;
 }
 function renderPractice(chapter, container) {
+  if (!chapter.exercises.length) {
+    const empty = emptyState('Travailler cette nouvelle notion', 'Cette leçon contient un exemple guidé. Le tuteur peut aussi t’accompagner sur ton exercice.');
+    empty.append(button('Voir l’exemple guidé', 'secondary-button', () => selectTab('lesson')),
+      button('Demander au tuteur', 'primary-button', () => selectTab('tutor')));
+    container.append(empty); return;
+  }
   if (subjectFor(chapter).subject === 'czech-literature') {
     container.append(paragraph('Ces questions vérifient tes repères et ton raisonnement. Pour une analyse rédigée, explique ton interprétation au tuteur en citant les indices du texte.', 'subject-practice-note'));
   }
@@ -976,21 +1039,47 @@ async function sendTutorMessage(chapter, local, message, { image = null, display
   const previous = local.messages.filter(m => !m.failed).map(m => ({ role: m.role, content: m.requestContent || m.content })).slice(-16);
   const sent = { role: 'user', content: displayText, requestContent: message, image };
   local.messages.push(sent); local.pending = true; local.error = '';
+  let photoAnalysis = Promise.resolve();
+  if (image) {
+    local.photoResult = null; local.photoError = ''; local.changeError = '';
+    photoAnalysis = api('/api/lesson-match', { method: 'POST', body: JSON.stringify({ image, message: displayText.slice(0, 4000) }) })
+      .then(result => { local.photoResult = normalizeFinderResult(result); })
+      .catch(error => { local.photoError = error.message; });
+  }
   if (!quick) { local.draft = ''; local.image = null; }
   render();
   try {
     const visual=globalThis.GymLessonSupport.describeVisual(chapter);
-    const response = await api('/api/chat', { method: 'POST', body: JSON.stringify({ chapter_id: chapter.id, ...(mode === 'exercise' && local.exerciseId ? { exercise_id: local.exerciseId } : {}), mode, message:message+(visual?`\nSchéma pédagogique du chapitre : ${visual}`:''), history: previous, section:local.section||'',approach,display_text:displayText, ...(image ? { image } : {}) }) });
-    local.messages.push({ role: 'assistant', content: response.reply });
+    const [response, lessons] = await Promise.allSettled([
+      api('/api/chat', { method: 'POST', body: JSON.stringify({ chapter_id: chapter.id, ...(mode === 'exercise' && local.exerciseId ? { exercise_id: local.exerciseId } : {}), mode, message:message+(visual?`\nSchéma pédagogique du chapitre : ${visual}`:''), history: previous, section:local.section||'',approach,display_text:displayText, ...(image ? { image } : {}) }) }),
+      ...(image ? [photoAnalysis.then(() => {
+        if (local.photoError) throw new Error(local.photoError);
+        return local.photoResult;
+      })] : []),
+    ]);
+    const reply = { role: 'assistant', content: response.status === 'fulfilled' ? response.value.reply : '' };
+    if (lessons?.status === 'fulfilled') reply.lessonMatch = lessons.value;
+    if (lessons?.status === 'rejected') reply.lessonMatchError = 'La recherche de leçon n’a pas abouti. Réessaie dans « Cours depuis une photo ».';
+    if (reply.content || reply.lessonMatch || reply.lessonMatchError) local.messages.push(reply);
+    if (response.status === 'rejected') throw response.reason;
   } catch (error) {
     sent.failed = true; local.error = error.message;
     if (!quick) { local.draft = displayText; local.image = image; }
   } finally {
+    await photoAnalysis;
     local.pending = false;
     const onChapter = state.chapter === chapter.id;
     const onGeneral = state.page === 'tutor' && chapter.id === `general-${state.subject}`;
     if (providerId() === selectedProvider && (onChapter || onGeneral)) render();
   }
+}
+function renderTutorLessons(container, message, local = message) {
+  if (!message.lessonMatch && !message.lessonMatchError) return;
+  const results = el('section', 'finder-results tutor-lessons'); results.setAttribute('aria-label', 'Leçons suggérées pour la photo');
+  if (message.lessonMatch) renderFinderResults(results, message.lessonMatch,
+    () => navigate('find'), () => document.getElementById('chat-input')?.focus(), local);
+  else results.append(paragraph(message.lessonMatchError, 'input-help'), button('Cours depuis une photo', 'text-button', () => navigate('find')));
+  container.append(results);
 }
 function beginExplanation(chapter, section, approach) {
   const local = chatState(chapter); if (local.pending) return;
@@ -1033,6 +1122,7 @@ function renderTutor(chapter, container, general = false, embedded = false) {
   if (!local.messages.length) history.append(paragraph(embedded ? 'Choisis une explication ci-dessus, ou pose ta question.' : literature ? 'Ajoute un extrait, propose ton interprétation ou demande un repère sur une œuvre. Le tuteur t’aide à justifier ta lecture.' : 'Pose ta question, demande le tracé d’une fonction ou ajoute une photo de ton exercice.', 'inline-empty'));
   local.messages.forEach(message => {
     const node = el('div', `chat-message${message.role === 'user' ? ' user' : ''}`); node.append(el('span', 'message-author', message.role === 'user' ? 'TOI' : 'LE TUTEUR'), message.role === 'assistant' ? tutorContent(message.content) : paragraph(message.content));
+    if (message.role === 'assistant') renderTutorLessons(node, message, local);
     if (message.image) { const img = el('img'); img.src = message.image; img.alt = 'Photo de l’exercice envoyé'; node.append(img); } history.append(node);
   });
   if (local.pending) history.append(el('div', 'chat-message', 'Le tuteur prépare sa réponse…'));

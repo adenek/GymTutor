@@ -188,6 +188,17 @@
 .finder-subject { color: #5d586c; font-size: .875rem; }
 .finder-match h3 { font-size: 1.45rem; font-weight: 400; }
 .finder-match-reason { color: #514d5d; font-size: 1rem; }
+.finder-lesson-change { padding: 24px; border: 2px solid var(--blue); }
+.finder-lesson-change h2 { font-size: 1.4rem; font-weight: 400; }
+.finder-lesson-change p { font-size: 1rem; }
+.lesson-change-preview { margin: 18px 0; overflow-wrap: anywhere; }
+.lesson-change-preview summary { cursor: pointer; font-weight: 600; }
+.lesson-change-preview h4 { margin: 18px 0 8px; }
+.photo-lesson-source { color: var(--muted); font-size: .875rem; }
+.tutor-lessons { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line); }
+.tutor-lessons .finder-match, .tutor-lessons .finder-clarification { padding: 16px; }
+.tutor-lessons h2, .tutor-lessons .finder-match h3 { font-size: 1.1rem; }
+.tutor-lessons .finder-match-reason { font-size: .9375rem; }
 .finder-clarification { padding: 24px; border: 0; border-radius: 18px; background: #fff1d9; }
 .finder-clarification h2 { color: #67491e; font-size: 1.35rem; font-weight: 400; }
 .finder-clarification p { font-size: 1rem; }
