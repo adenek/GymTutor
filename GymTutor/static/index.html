@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2925e9">
+  <meta name="description" content="Mathématiques, physique, chimie, biologie et littérature tchèque : cours compacts en français, vocabulaire tchèque et exercices adaptés.">
+  <title>GymTutor · Ton atelier d’apprentissage</title>
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/learning.css">
+  <link rel="stylesheet" href="/static/adaptive.css">
+  <link rel="stylesheet" href="/static/vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="/static/formulas.css">
+  <link rel="stylesheet" href="/static/theme.css">
+  <link rel="stylesheet" href="/static/learning-theme.css">
+  <link rel="stylesheet" href="/static/lesson-studio.css">
+  <link rel="stylesheet" href="/static/text-motion.css">
+  <link rel="stylesheet" href="/static/phone-transfer.css">
+  <link rel="stylesheet" href="/static/chat-plots.css">
+  <link rel="stylesheet" href="/static/app-updates.css">
+  <script src="/static/vendor/katex/katex.min.js" defer></script>
+  <script src="/static/formula-renderer.js" defer></script>
+  <script src="/static/formula-memo.js" defer></script>
+  <script src="/static/physics-visuals.js" defer></script>
+  <script src="/static/visuals.js" defer></script>
+  <script src="/static/science-visuals.js" defer></script>
+  <script src="/static/foundation-visuals.js" defer></script>
+  <script src="/static/lesson-support.js" defer></script>
+  <script src="/static/section-diagrams.js" defer></script>
+  <script src="/static/section-diagrams-science.js" defer></script>
+  <script src="/static/section-diagrams-humanities.js" defer></script>
+  <script src="/static/section-diagrams-physics-foundations.js" defer></script>
+  <script src="/static/section-diagrams-physics-advanced.js" defer></script>
+  <script src="/static/section-diagrams-chemistry.js" defer></script>
+  <script src="/static/chapter-covers.js" defer></script>
+  <script src="/static/text-motion.js" defer></script>
+  <script src="/static/vendor/qrcode/qrcode.js" defer></script>
+  <script src="/static/phone-transfer.js" defer></script>
+  <script src="/static/chat-plots.js" defer></script>
+  <script src="/static/app.js" defer></script>
+  <script src="/static/app-updates.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <div class="announcement"><span>Un peu de curiosité. Beaucoup de possibilités.</span><span>En français, avec les mots tchèques.</span></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="GymTutor, accueil"><span class="brand-symbol" aria-hidden="true">√</span><span>Gym<span class="brand-light">Tutor</span></span></a>
+      <nav aria-label="Navigation principale">
+        <button class="nav-item active" data-page="programme" type="button"><span aria-hidden="true">▦</span> Le programme</button>
+        <button class="nav-item" data-page="tutor" type="button"><span aria-hidden="true">✎</span> Le tuteur</button>
+        <button class="nav-item" data-page="reviews" type="button"><span aria-hidden="true">↻</span> À revoir <span id="review-count" class="nav-count">0</span></button>
+        <button class="nav-item" data-page="progress" type="button"><span aria-hidden="true">▥</span> Mes progrès</button>
+      </nav>
+    <div class="topbar-right"><span class="language">FR <span aria-hidden="true">/</span> CZ</span><button type="button" id="learner-button" class="profile" title="Mon apprentissage" aria-label="Personnaliser mon apprentissage">A</button></div>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Choisir une matière">
+      <div class="sidebar-subjects">
+        <button type="button" class="subject-nav selected" data-subject="math"><span class="subject-symbol math-symbol" aria-hidden="true">ƒ</span><span>Mathématiques<small id="math-count">Chargement…</small></span></button>
+        <button type="button" class="subject-nav" data-subject="physics"><span class="subject-symbol physics-symbol" aria-hidden="true">φ</span><span>Physique<small id="physics-count">Chargement…</small></span></button>
+        <button type="button" class="subject-nav" data-subject="chemistry"><span class="subject-symbol chemistry-symbol" aria-hidden="true">⚗</span><span>Chimie<small id="chemistry-count">Chargement…</small></span></button>
+        <button type="button" class="subject-nav" data-subject="biology"><span class="subject-symbol biology-symbol" aria-hidden="true">✿</span><span>Biologie<small id="biology-count">Chargement…</small></span></button>
+        <button type="button" class="subject-nav" data-subject="czech-literature"><span class="subject-symbol literature-symbol" aria-hidden="true">Č</span><span>Littérature tchèque<small id="czech-literature-count">Chargement…</small></span></button>
+      </div>
+      <div class="sidebar-bottom">
+        <button type="button" id="update-button" class="text-button">Mettre à jour</button>
+        <button type="button" id="sources-button" class="text-button">Sources du programme</button>
+        <button type="button" id="config-button" class="connection"><span id="connection-dot" class="connection-dot" aria-hidden="true"></span><span id="connection-label">Vérification du tuteur…</span></button>
+      </div>
+    </aside>
+    <main id="main" tabindex="-1"><div class="loading-state"><span class="loader" aria-hidden="true"></span><p>Préparation de ton atelier…</p></div></main>
+  </div>
+  <dialog id="info-dialog"><div class="dialog-header"><h2 id="dialog-title"></h2><button type="button" id="close-dialog" class="icon-button" aria-label="Fermer">×</button></div><div id="dialog-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

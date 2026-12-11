@@ -1,0 +1,20 @@
+/* Locally rendered graphs in current and archived tutor explanations. */
+.tutor-content { min-width: 0; white-space: normal; }
+.tutor-content > p { white-space: pre-wrap; }
+.tutor-content > p + p { margin-top: 12px; }
+.chat-message:has(.chat-plot) { width: min(100%, 680px); max-width: 100%; min-width: 0; }
+.chat-plot { margin: 16px 0; padding: 16px; border: 1px solid #d6d1e5; border-radius: 12px; background: #fff; color: #24213b; white-space: normal; }
+.chat-plot-title { margin: 0 0 12px; font-size: 1rem; line-height: 1.4; font-weight: 650; }
+.chat-plot-viewport { max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; }
+.chat-plot-viewport:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.chat-plot-canvas { display: block; width: 100%; min-width: 440px; height: auto; font-family: "Segoe UI", Arial, sans-serif; }
+.chat-plot-legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 12px 0 0; padding: 0; list-style: none; font-size: .875rem; line-height: 1.5; }
+.chat-plot-legend li { display: flex; align-items: baseline; gap: 8px; overflow-wrap: anywhere; }
+.chat-plot-swatch { display: inline-block; flex: 0 0 22px; width: 22px; border-top: 3px solid; }
+.chat-plot-caption { margin: 12px 0 0; color: #514867; font-size: .875rem; line-height: 1.6; }
+.chat-plot-error { margin: 12px 0; padding: 12px; border: 1px solid #d6d1e5; border-radius: 10px; background: #fff; font-size: .875rem; white-space: pre-wrap; }
+.chat-plot-error pre { max-height: 180px; margin: 8px 0 0; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .8125rem; }
+.saved-explanation .chat-plot { max-width: 680px; }
+@media (max-width: 650px) {
+  .chat-plot { margin: 12px 0; padding: 10px; }
+}

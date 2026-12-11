@@ -1,0 +1,17 @@
+/* Word entrances preserve normal text flow, selection, and heading semantics. */
+.text-motion-word {
+  display:inline-block;
+  max-width:100%;
+  overflow-wrap:anywhere;
+  transform-origin:50% 100%;
+  vertical-align:baseline;
+}
+.hero-copy h1 .text-motion-word { display:inline-block; }
+@media (prefers-reduced-motion:reduce) {
+  .text-motion-word {
+    opacity:1!important;
+    transform:none!important;
+    animation:none!important;
+    transition:none!important;
+  }
+}

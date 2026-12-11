@@ -1,0 +1,1727 @@
+{
+  "subject": "biology",
+  "label": "Biologie",
+  "sources": [
+    {
+      "label": "MŠMT — RVP G : cadre officiel du gymnázium, domaine Biologie",
+      "url": "https://edu.gov.cz/dokumenty/rvp-ramcove-vzdelavaci-programy/rvp-g-ramcove-vzdelavaci-programy-pro-gymnazia/"
+    },
+    {
+      "label": "MŠMT — RVP ZV : socle commun et versions du programme",
+      "url": "https://edu.gov.cz/dokumenty/rvp-ramcove-vzdelavaci-programy/rvp-zv-ramcovy-vzdelavaci-program-pro-zakladni-vzdelavani/"
+    },
+    {
+      "label": "NPI — Biologie au gymnázium : observation, données et démarche scientifique",
+      "url": "https://digitalizace.rvp.cz/g/biologie"
+    },
+    {
+      "label": "OpenStax / Rice University — Biology 2e, cellules eucaryotes",
+      "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+    },
+    {
+      "label": "OpenStax / Rice University — Biology 2e, modèles de transmission héréditaire",
+      "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance"
+    },
+    {
+      "label": "NHGRI — ADN : information héréditaire et chromosomes",
+      "url": "https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet"
+    },
+    {
+      "label": "OpenStax / Rice University — bilans et étapes de photosynthèse",
+      "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis"
+    },
+    {
+      "label": "OpenStax / Rice University — énergie et métabolisme",
+      "url": "https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "b-cellules",
+      "title": "Cellules, membranes et organites",
+      "czech": "Buňka, membrány a organely",
+      "cycle": "lower",
+      "domain": "Organisation du vivant",
+      "summary": "Relier les structures cellulaires à leurs fonctions.",
+      "prerequisites": [],
+      "intro": "Observer une cellule permet de relier une structure à une fonction, du contrôle des échanges à la fabrication des protéines.",
+      "takeaway": "La membrane délimite la cellule ; les structures observées aident à comprendre son fonctionnement, sans supposer que toutes les cellules sont identiques.",
+      "objectives": [
+        "Relier les structures cellulaires à leurs fonctions.",
+        "Distinguer procaryote, cellule animale et cellule végétale.",
+        "Lire une échelle et expliquer un échange par osmose."
+      ],
+      "vocabulary": [
+        {
+          "fr": "cellule",
+          "cs": "buňka"
+        },
+        {
+          "fr": "membrane plasmique",
+          "cs": "plazmatická membrána"
+        },
+        {
+          "fr": "noyau",
+          "cs": "buněčné jádro"
+        },
+        {
+          "fr": "ribosome",
+          "cs": "ribozom"
+        }
+      ],
+      "lesson": [
+        {
+          "title": "Délimiter et observer",
+          "body": "La membrane plasmique sépare la cellule de son environnement et contrôle de nombreux échanges. Pour estimer une taille réelle sur une micrographie, utilise sa barre d’échelle ; la taille affichée dépend du grossissement. Par exemple, si la cellule est cinq fois plus longue que la barre indiquant 5 μm, sa longueur réelle est 25 μm.",
+          "formula": "L réelle = (l image/l barre) × L barre réelle",
+          "formula_refs": [
+            "Lire une barre d’échelle"
+          ],
+          "formula_tex": "L_{\\text{réelle}}=\\frac{l_{\\text{image}}}{l_{\\text{barre}}}\\,L_{\\text{barre réelle}}"
+        },
+        {
+          "title": "Comparer les organisations",
+          "body": "Les bactéries sont procaryotes : leur ADN n’est pas enfermé dans un noyau. Les cellules animales et végétales sont eucaryotes. Une cellule végétale photosynthétique possède des chloroplastes, mais une cellule racinaire n’en possède généralement pas.",
+          "pitfall": "Ne transforme pas une cellule type en règle sans exception : les cellules sont spécialisées."
+        },
+        {
+          "title": "Relier structure et fonction",
+          "body": "Les ribosomes assemblent les protéines ; les mitochondries participent à la respiration aérobie. L’osmose est un déplacement net d’eau à travers une membrane sélective, lié aux différences entre les milieux.",
+          "example": {
+            "question": "Une image montre une cellule avec un noyau, une paroi et des chloroplastes. Comment l’identifier ?",
+            "steps": [
+              "Le noyau entouré d’une membrane indique une organisation eucaryote.",
+              "La paroi et les chloroplastes correspondent ici à une cellule végétale photosynthétique.",
+              "Justifie avec ces caractères observés ; la forme de l’image seule ne suffit pas."
+            ],
+            "answer": "Une cellule végétale eucaryote photosynthétique."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Une image montre une cellule avec un noyau, une paroi et des chloroplastes. Comment l’identifier ?",
+        "steps": [
+          "Le noyau entouré d’une membrane indique une organisation eucaryote.",
+          "La paroi et les chloroplastes correspondent ici à une cellule végétale photosynthétique.",
+          "Justifie avec ces caractères observés ; la forme de l’image seule ne suffit pas."
+        ],
+        "answer": "Une cellule végétale eucaryote photosynthétique."
+      },
+      "formulas": [
+        {
+          "label": "Lire une barre d’échelle",
+          "expression": "L réelle = (l image/l barre) × L barre réelle",
+          "conditions": "Mesurer l’image de la cellule et la barre avec la même unité sur la même image ; l barre > 0. La barre doit avoir été redimensionnée dans la même proportion que l’image.",
+          "symbols": [
+            {
+              "symbol": "l image",
+              "meaning": "longueur mesurée de l’objet sur l’image"
+            },
+            {
+              "symbol": "l barre",
+              "meaning": "longueur mesurée de la barre d’échelle"
+            },
+            {
+              "symbol": "L barre réelle",
+              "meaning": "longueur réelle indiquée par la barre, par exemple en μm"
+            },
+            {
+              "symbol": "L réelle",
+              "meaning": "longueur réelle estimée, dans l’unité de la barre"
+            }
+          ],
+          "tex": "L_{\\text{réelle}}=\\frac{l_{\\text{image}}}{l_{\\text{barre}}}\\,L_{\\text{barre réelle}}"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b-cellules-1",
+          "kind": "choice",
+          "question": "Quelle structure délimite toute cellule vivante ?",
+          "answer": "La membrane plasmique",
+          "choices": [
+            "Un chloroplaste",
+            "Un noyau",
+            "La membrane plasmique"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "La membrane sépare le milieu intérieur de la cellule de son environnement ; noyau et chloroplastes ne sont pas universels."
+          ],
+          "difficulty": 1
+        },
+        {
+          "id": "b-cellules-2",
+          "kind": "choice",
+          "question": "Une cellule de feuille verte possède noyau, paroi et chloroplastes. Quelle classification convient ?",
+          "answer": "Une cellule végétale eucaryote",
+          "choices": [
+            "Une bactérie sans noyau",
+            "Un virus",
+            "Une cellule végétale eucaryote"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Le noyau identifie une cellule eucaryote ; paroi et chloroplastes correspondent ici à une cellule végétale photosynthétique."
+          ],
+          "difficulty": 2
+        },
+        {
+          "id": "b-cellules-3",
+          "kind": "choice",
+          "question": "Deux images montrent des cellules de même taille, mais l’une est plus agrandie. Que faut-il comparer pour estimer leur taille réelle ?",
+          "answer": "Les barres d’échelle de chaque image",
+          "choices": [
+            "Seulement la taille affichée à l’écran",
+            "Seulement leur couleur",
+            "Les barres d’échelle de chaque image"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Le grossissement change la taille de l’image : la barre d’échelle relie la longueur affichée à la longueur réelle."
+          ],
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "b-microorganismes",
+      "title": "Bactéries, virus et champignons microscopiques",
+      "czech": "Bakterie, viry a mikroskopické houby",
+      "cycle": "lower",
+      "domain": "Organisation du vivant",
+      "summary": "Distinguer bactéries, virus et levures.",
+      "prerequisites": [
+        "b-cellules"
+      ],
+      "intro": "Les microorganismes ont des organisations et des rôles différents : certains décomposent la matière, d’autres participent à une fermentation ou provoquent une maladie.",
+      "takeaway": "Un virus dépend d’une cellule hôte ; une bactérie est une cellule. Une observation doit préciser l’organisme, les conditions et la conclusion réellement permise.",
+      "objectives": [
+        "Distinguer bactéries, virus et levures.",
+        "Expliquer un rôle des microorganismes dans un milieu.",
+        "Lire une expérience contrôlée et une sélection de résistance."
+      ],
+      "vocabulary": [
+        {
+          "fr": "bactérie",
+          "cs": "bakterie"
+        },
+        {
+          "fr": "virus",
+          "cs": "virus"
+        },
+        {
+          "fr": "levure",
+          "cs": "kvasinka"
+        },
+        {
+          "fr": "décomposition",
+          "cs": "rozklad"
+        }
+      ],
+      "lesson": [
+        {
+          "title": "Comparer les organisations",
+          "body": "Les bactéries sont des cellules procaryotes ; les levures sont des champignons unicellulaires eucaryotes. Les virus ne possèdent pas une organisation cellulaire complète et utilisent une cellule hôte pour se multiplier. Tous les microorganismes ne provoquent pas de maladie."
+        },
+        {
+          "title": "Comprendre les transformations",
+          "body": "Les décomposeurs transforment la matière organique ; certaines levures réalisent une fermentation. La vitesse d’une activité biologique dépend notamment du milieu nutritif, de la température et des conditions chimiques."
+        },
+        {
+          "title": "Raisonner avec un témoin",
+          "body": "Pour tester un facteur, compare des conditions aussi identiques que possible sauf pour ce facteur. Un traitement peut sélectionner des variants bactériens résistants ; les organismes ne choisissent pas volontairement une mutation.",
+          "pitfall": "Un antibiotique cible certaines fonctions bactériennes : il n’agit pas directement sur un virus par cette même cible.",
+          "example": {
+            "question": "Deux cultures de levure identiques sont maintenues à des températures différentes. Que faut-il contrôler pour comparer leur activité ?",
+            "steps": [
+              "Nommer le facteur testé : la température.",
+              "Maintenir les mêmes quantités de levure et de nutriments, ainsi que la même durée de mesure.",
+              "Comparer une même grandeur mesurée et répéter si possible : on étudie un effet, pas seulement une différence de préparation."
+            ],
+            "answer": "Une comparaison contrôlée de l’effet de la température."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Deux cultures de levure identiques sont maintenues à des températures différentes. Que faut-il contrôler pour comparer leur activité ?",
+        "steps": [
+          "Nommer le facteur testé : la température.",
+          "Maintenir les mêmes quantités de levure et de nutriments, ainsi que la même durée de mesure.",
+          "Comparer une même grandeur mesurée et répéter si possible : on étudie un effet, pas seulement une différence de préparation."
+        ],
+        "answer": "Une comparaison contrôlée de l’effet de la température."
+      },
+      "formulas": [],
+      "exercises": [
+        {
+          "id": "b-microorganismes-1",
+          "kind": "choice",
+          "question": "Quel énoncé décrit un virus ?",
+          "answer": "Un agent qui se multiplie en utilisant une cellule hôte",
+          "choices": [
+            "Une petite cellule possédant toujours un noyau",
+            "Une bactérie capable de photosynthèse",
+            "Un agent qui se multiplie en utilisant une cellule hôte"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Un virus dépend de la machinerie d’une cellule hôte pour produire de nouveaux virus."
+          ],
+          "difficulty": 1
+        },
+        {
+          "id": "b-microorganismes-2",
+          "kind": "choice",
+          "question": "Pourquoi un antibiotique ciblant une structure bactérienne n’agit-il pas directement sur un virus ?",
+          "answer": "Le virus ne possède pas cette cible bactérienne",
+          "choices": [
+            "Le virus possède une paroi plus épaisse",
+            "Le virus devient automatiquement une bactérie",
+            "Le virus ne possède pas cette cible bactérienne"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "L’efficacité dépend d’une cible précise ; les structures et le cycle d’un virus diffèrent de ceux d’une bactérie."
+          ],
+          "difficulty": 2
+        },
+        {
+          "id": "b-microorganismes-3",
+          "kind": "choice",
+          "question": "Après un traitement, des bactéries résistantes deviennent plus fréquentes. Quelle interprétation est correcte ?",
+          "answer": "Le traitement peut sélectionner des variants résistants déjà présents ou apparus par mutation",
+          "choices": [
+            "Chaque bactérie choisit volontairement de devenir résistante",
+            "La résistance prouve que les virus ont disparu",
+            "Le traitement peut sélectionner des variants résistants déjà présents ou apparus par mutation"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Les variations ne sont pas produites pour répondre à un besoin ; l’environnement change la survie et la reproduction relatives des variants."
+          ],
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "b-plantes",
+      "title": "Plantes : nutrition, échanges et reproduction",
+      "czech": "Rostliny: výživa, výměna látek a rozmnožování",
+      "cycle": "lower",
+      "domain": "Diversité du vivant",
+      "summary": "Relier racines, feuilles et tissus conducteurs aux échanges.",
+      "prerequisites": [
+        "b-cellules"
+      ],
+      "intro": "Une plante échange de l’eau, des ions et des gaz avec son milieu. Il faut relier chaque organe aux besoins des cellules et distinguer photosynthèse et respiration.",
+      "takeaway": "La photosynthèse utilise la lumière et fixe du carbone du CO₂ ; la respiration cellulaire reste nécessaire au fonctionnement des cellules végétales.",
+      "objectives": [
+        "Relier racines, feuilles et tissus conducteurs aux échanges.",
+        "Distinguer photosynthèse, respiration et bilan net.",
+        "Séparer pollinisation, fécondation et germination."
+      ],
+      "vocabulary": [
+        {
+          "fr": "racine",
+          "cs": "kořen"
+        },
+        {
+          "fr": "feuille",
+          "cs": "list"
+        },
+        {
+          "fr": "stomate",
+          "cs": "průduch"
+        },
+        {
+          "fr": "pollinisation",
+          "cs": "opylení"
+        },
+        {
+          "fr": "fécondation",
+          "cs": "oplození"
+        }
+      ],
+      "lesson": [
+        {
+          "title": "Entrées et circulation",
+          "body": "Les racines absorbent de l’eau et des ions minéraux ; les tissus conducteurs relient les organes. Le carbone de la matière organique produite par photosynthèse vient du CO₂, pas directement du sol."
+        },
+        {
+          "title": "Lire le bilan des échanges",
+          "body": "Les feuilles photosynthétiques captent de l’énergie lumineuse. Leurs cellules respirent aussi : un bilan net de gaz ne mesure donc pas un processus isolé. La fermeture des stomates limite la perte d’eau mais peut aussi limiter l’entrée de CO₂.",
+          "pitfall": "Les plantes ne respirent pas seulement la nuit ; leur respiration et leur photosynthèse peuvent coexister."
+        },
+        {
+          "title": "Suivre le cycle",
+          "body": "Chez les plantes à fleurs, la pollinisation est un transfert du pollen ; la fécondation unit les gamètes. La graine contient un embryon et des réserves qui peuvent soutenir le début de la germination.",
+          "example": {
+            "question": "Une plante reste une nuit dans l’obscurité. Pourquoi peut-elle continuer à consommer du dioxygène ?",
+            "steps": [
+              "Dans l’obscurité, la photosynthèse dépendante de la lumière ne fournit plus de production nette comme en pleine lumière.",
+              "Les cellules vivantes peuvent toujours utiliser leurs molécules organiques par respiration.",
+              "La consommation d’O₂ est donc compatible avec une respiration qui se poursuit."
+            ],
+            "answer": "L’absence de lumière n’arrête pas nécessairement la respiration."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Une plante reste une nuit dans l’obscurité. Pourquoi peut-elle continuer à consommer du dioxygène ?",
+        "steps": [
+          "Dans l’obscurité, la photosynthèse dépendante de la lumière ne fournit plus de production nette comme en pleine lumière.",
+          "Les cellules vivantes peuvent toujours utiliser leurs molécules organiques par respiration.",
+          "La consommation d’O₂ est donc compatible avec une respiration qui se poursuit."
+        ],
+        "answer": "L’absence de lumière n’arrête pas nécessairement la respiration."
+      },
+      "formulas": [],
+      "exercises": [
+        {
+          "id": "b-plantes-1",
+          "kind": "choice",
+          "question": "Quelle partie d’une plante absorbe principalement l’eau et les ions minéraux du sol ?",
+          "answer": "Les racines, notamment leurs zones absorbantes",
+          "choices": [
+            "Les pétales uniquement",
+            "Les graines uniquement",
+            "Les racines, notamment leurs zones absorbantes"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Les racines assurent l’absorption de l’eau et des ions ; les organes ont des fonctions complémentaires."
+          ],
+          "difficulty": 1
+        },
+        {
+          "id": "b-plantes-2",
+          "kind": "choice",
+          "question": "Une plante verte placée dans l’obscurité continue-t-elle à respirer ?",
+          "answer": "Oui, ses cellules vivantes peuvent continuer à respirer",
+          "choices": [
+            "Non, respiration et photosynthèse sont la même réaction",
+            "Non, les plantes ne respirent jamais",
+            "Oui, ses cellules vivantes peuvent continuer à respirer"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "La respiration fournit de l’ATP à partir de molécules organiques ; elle n’exige pas directement la lumière."
+          ],
+          "difficulty": 2
+        },
+        {
+          "id": "b-plantes-3",
+          "kind": "choice",
+          "question": "On compare deux plantes identiques : l’une reçoit eau, lumière et CO₂, l’autre manque de CO₂. Quel facteur est testé ?",
+          "answer": "La disponibilité du CO₂",
+          "choices": [
+            "Le type de racine et la température à la fois",
+            "La présence d’un noyau",
+            "La disponibilité du CO₂"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "La comparaison isole ici l’apport de CO₂, si les autres conditions sont effectivement identiques."
+          ],
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "b-animaux",
+      "title": "Diversité animale et classification",
+      "czech": "Rozmanitost a třídění živočichů",
+      "cycle": "lower",
+      "domain": "Diversité du vivant",
+      "summary": "Utiliser des caractères pour reconnaître de grands groupes animaux.",
+      "prerequisites": [
+        "b-cellules"
+      ],
+      "intro": "Classer un animal demande des caractères vérifiables : son milieu ou sa capacité à voler ne suffisent pas à établir sa parenté.",
+      "takeaway": "Une classification argumentée utilise plusieurs caractères hérités ; une adaptation commune au même milieu ne prouve pas à elle seule une parenté proche.",
+      "objectives": [
+        "Utiliser des caractères pour reconnaître de grands groupes animaux.",
+        "Distinguer développement individuel et évolution.",
+        "Justifier une identification avec une clé ou des indices de parenté."
+      ],
+      "vocabulary": [
+        {
+          "fr": "animal",
+          "cs": "živočich"
+        },
+        {
+          "fr": "vertébré",
+          "cs": "obratlovec"
+        },
+        {
+          "fr": "insecte",
+          "cs": "hmyz"
+        },
+        {
+          "fr": "parenté",
+          "cs": "příbuznost"
+        }
+      ],
+      "lesson": [
+        {
+          "title": "Décrire avant de classer",
+          "body": "Observe l’organisation du corps, les appendices et les structures internes. Les insectes adultes ont trois paires de pattes ; les vertébrés possèdent une colonne vertébrale. Une clé de détermination utilise des caractères observables."
+        },
+        {
+          "title": "Relier fonction et milieu",
+          "body": "Branchies, poumons et différentes surfaces corporelles permettent des échanges gazeux selon les groupes. Un dauphin vit dans l’eau mais respire avec des poumons ; ses caractères le rattachent aux mammifères."
+        },
+        {
+          "title": "Distinguer développement et parenté",
+          "body": "La métamorphose est une transformation au cours de la vie d’un individu. La parenté évolutive s’étudie entre lignées à l’aide de caractères et de données moléculaires.",
+          "pitfall": "Des ailes existent dans plusieurs lignées : une fonction similaire ne constitue pas à elle seule un groupe de parenté.",
+          "example": {
+            "question": "Un animal marin allaite son petit et doit remonter respirer de l’air. Quels indices utiliser ?",
+            "steps": [
+              "Le milieu marin indique où il vit, sans déterminer son groupe.",
+              "L’allaitement est un caractère de mammifère et les poumons permettent la respiration aérienne.",
+              "Combine les caractères et évite la règle trompeuse « tout animal aquatique est un poisson »."
+            ],
+            "answer": "Ces indices sont cohérents avec un mammifère marin."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Un animal marin allaite son petit et doit remonter respirer de l’air. Quels indices utiliser ?",
+        "steps": [
+          "Le milieu marin indique où il vit, sans déterminer son groupe.",
+          "L’allaitement est un caractère de mammifère et les poumons permettent la respiration aérienne.",
+          "Combine les caractères et évite la règle trompeuse « tout animal aquatique est un poisson »."
+        ],
+        "answer": "Ces indices sont cohérents avec un mammifère marin."
+      },
+      "formulas": [],
+      "exercises": [
+        {
+          "id": "b-animaux-1",
+          "kind": "choice",
+          "question": "Quel caractère définit un vertébré parmi ces propositions ?",
+          "answer": "La présence d’une colonne vertébrale",
+          "choices": [
+            "La capacité à voler",
+            "La vie uniquement sur terre",
+            "La présence d’une colonne vertébrale"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Les vertébrés possèdent une colonne vertébrale ; leur locomotion et leur milieu peuvent varier."
+          ],
+          "difficulty": 1
+        },
+        {
+          "id": "b-animaux-2",
+          "kind": "choice",
+          "question": "Pourquoi regrouper chauves-souris et oiseaux uniquement parce qu’ils volent serait-il trompeur ?",
+          "answer": "Une fonction similaire ne suffit pas à établir une parenté proche",
+          "choices": [
+            "Tous les animaux volants sont des insectes",
+            "Le vol exclut tout ancêtre commun",
+            "Une fonction similaire ne suffit pas à établir une parenté proche"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "La classification utilise des caractères hérités et la parenté ; des adaptations similaires peuvent apparaître dans des lignées différentes."
+          ],
+          "difficulty": 2
+        },
+        {
+          "id": "b-animaux-3",
+          "kind": "choice",
+          "question": "Deux espèces partagent plusieurs caractères dérivés rares et des séquences d’ADN proches. Que soutiennent ces indices ?",
+          "answer": "Une parenté évolutive relativement proche",
+          "choices": [
+            "Une identité parfaite entre tous leurs individus",
+            "L’absence de tout ancêtre commun",
+            "Une parenté évolutive relativement proche"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Plusieurs indices indépendants et concordants permettent de proposer une relation de parenté, sans confondre parenté et identité."
+          ],
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "b-corps",
+      "title": "Corps humain : digestion, respiration et circulation",
+      "czech": "Lidské tělo: trávení, dýchání a oběh",
+      "cycle": "lower",
+      "domain": "Fonctionnement humain",
+      "summary": "Relier les principaux organes aux échanges et au transport.",
+      "prerequisites": [
+        "b-cellules"
+      ],
+      "intro": "Un organe ne fonctionne pas seul : la digestion fournit des nutriments, la ventilation apporte de l’air et la circulation relie les surfaces d’échange aux tissus.",
+      "takeaway": "Les systèmes digestif, respiratoire, circulatoire et excréteur se coordonnent pour approvisionner les cellules et maintenir leur milieu intérieur.",
+      "objectives": [
+        "Relier les principaux organes aux échanges et au transport.",
+        "Distinguer ventilation, échanges gazeux et respiration cellulaire.",
+        "Expliquer une réponse coordonnée à l’effort sans en tirer un diagnostic."
+      ],
+      "vocabulary": [
+        {
+          "fr": "digestion",
+          "cs": "trávení"
+        },
+        {
+          "fr": "circulation sanguine",
+          "cs": "krevní oběh"
+        },
+        {
+          "fr": "poumon",
+          "cs": "plíce"
+        },
+        {
+          "fr": "rein",
+          "cs": "ledvina"
+        }
+      ],
+      "lesson": [
+        {
+          "title": "Transformer et absorber",
+          "body": "La digestion mécanique et enzymatique transforme les aliments. Une grande partie des nutriments absorbables traverse la paroi de l’intestin grêle vers les milieux intérieurs ; son importante surface favorise ces échanges."
+        },
+        {
+          "title": "Ventiler et transporter",
+          "body": "La ventilation renouvelle l’air des poumons ; les gaz diffusent entre alvéoles et capillaires. Le cœur propulse le sang, qui transporte notamment des nutriments et des gaz respiratoires.",
+          "pitfall": "Ventiler les poumons et réaliser la respiration cellulaire sont deux processus différents."
+        },
+        {
+          "title": "Approvisionner et réguler",
+          "body": "Pendant un effort, les besoins des muscles peuvent augmenter : ventilation et débit cardiaque s’ajustent. Les reins contribuent à l’élimination de déchets et à la régulation de l’eau et des ions. Une mesure isolée ne suffit pas à établir un diagnostic.",
+          "example": {
+            "question": "Pourquoi la ventilation et la fréquence cardiaque peuvent-elles augmenter pendant une course ?",
+            "steps": [
+              "Les cellules musculaires ont une demande énergétique plus élevée.",
+              "Les échanges pulmonaires et le transport sanguin contribuent à leur apporter du dioxygène et à évacuer du CO₂.",
+              "Relie donc la réponse de plusieurs organes aux besoins des tissus, sans déduire un diagnostic de cette seule observation."
+            ],
+            "answer": "Une réponse coordonnée à une demande métabolique accrue."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Pourquoi la ventilation et la fréquence cardiaque peuvent-elles augmenter pendant une course ?",
+        "steps": [
+          "Les cellules musculaires ont une demande énergétique plus élevée.",
+          "Les échanges pulmonaires et le transport sanguin contribuent à leur apporter du dioxygène et à évacuer du CO₂.",
+          "Relie donc la réponse de plusieurs organes aux besoins des tissus, sans déduire un diagnostic de cette seule observation."
+        ],
+        "answer": "Une réponse coordonnée à une demande métabolique accrue."
+      },
+      "formulas": [],
+      "exercises": [
+        {
+          "id": "b-corps-1",
+          "kind": "choice",
+          "question": "Où les échanges entre l’air alvéolaire et le sang ont-ils principalement lieu ?",
+          "answer": "Au niveau des alvéoles pulmonaires",
+          "choices": [
+            "Dans l’œsophage",
+            "Dans la vessie",
+            "Au niveau des alvéoles pulmonaires"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Les alvéoles offrent une grande surface d’échange à faible distance des capillaires."
+          ],
+          "difficulty": 1
+        },
+        {
+          "id": "b-corps-2",
+          "kind": "choice",
+          "question": "Pourquoi la respiration cellulaire exige-t-elle une coordination entre circulation et ventilation chez l’être humain ?",
+          "answer": "L’air apporte le dioxygène que le sang distribue aux tissus",
+          "choices": [
+            "Le sang transforme directement l’air en os",
+            "La ventilation remplace toute circulation",
+            "L’air apporte le dioxygène que le sang distribue aux tissus"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Les systèmes se complètent : échanges pulmonaires, transport sanguin et consommation cellulaire."
+          ],
+          "difficulty": 2
+        },
+        {
+          "id": "b-corps-3",
+          "kind": "choice",
+          "question": "Pendant un effort, les muscles consomment davantage de dioxygène. Quelle réponse coordonnée est cohérente ?",
+          "answer": "Une augmentation adaptée de la ventilation et du débit cardiaque",
+          "choices": [
+            "L’arrêt complet de la circulation musculaire",
+            "Le remplacement de toutes les cellules musculaires par de l’air",
+            "Une augmentation adaptée de la ventilation et du débit cardiaque"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Les apports et les échanges peuvent augmenter pour répondre à une demande métabolique accrue."
+          ],
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "b-ecologie",
+      "title": "Écosystèmes, réseaux alimentaires et biodiversité",
+      "czech": "Ekosystémy, potravní sítě a biodiverzita",
+      "cycle": "lower",
+      "domain": "Écologie",
+      "summary": "Lire un réseau alimentaire et distinguer producteurs, consommateurs et décomposeurs.",
+      "prerequisites": [
+        "b-plantes",
+        "b-animaux",
+        "b-microorganismes"
+      ],
+      "intro": "Un écosystème associe des organismes, un milieu physique et des interactions. Pour expliquer un changement, il faut suivre les transferts et comparer des observations.",
+      "takeaway": "La matière peut être recyclée dans les écosystèmes ; l’énergie se transfère et se dissipe. Un réseau permet des effets directs et indirects.",
+      "objectives": [
+        "Lire un réseau alimentaire et distinguer producteurs, consommateurs et décomposeurs.",
+        "Différencier flux d’énergie et recyclage de la matière.",
+        "Interpréter un échantillonnage et une composante de la biodiversité."
+      ],
+      "vocabulary": [
+        {
+          "fr": "écosystème",
+          "cs": "ekosystém"
+        },
+        {
+          "fr": "population",
+          "cs": "populace"
+        },
+        {
+          "fr": "réseau alimentaire",
+          "cs": "potravní síť"
+        },
+        {
+          "fr": "biodiversité",
+          "cs": "biologická rozmanitost"
+        }
+      ],
+      "lesson": [
+        {
+          "title": "Définir l’ensemble étudié",
+          "body": "Une population rassemble les individus d’une espèce dans un lieu et un temps donnés. Une communauté réunit plusieurs populations ; l’écosystème inclut aussi l’eau, la lumière, le sol et leurs interactions."
+        },
+        {
+          "title": "Suivre matière et énergie",
+          "body": "Avec une flèche de la nourriture vers son consommateur, le réseau représente des transferts de matière et d’énergie. Les décomposeurs participent au recyclage des éléments ; l’énergie disponible n’est pas intégralement transmise au niveau suivant.",
+          "pitfall": "Un flux d’énergie n’est pas un cycle intégralement fermé : de l’énergie se dissipe notamment sous forme de chaleur."
+        },
+        {
+          "title": "Comparer des données",
+          "body": "La richesse spécifique compte les espèces observées ; ce n’est qu’une composante de la biodiversité. Des relevés répétés et un effort d’échantillonnage comparable aident à distinguer une tendance de la variabilité du milieu.",
+          "example": {
+            "question": "Des renards diminuent ; les lapins augmentent et la végétation diminue. Quelle hypothèse proposer ?",
+            "steps": [
+              "Reconstitue les liens : les renards consomment des lapins, qui consomment des plantes.",
+              "Une diminution de la prédation pourrait permettre davantage d’herbivores et une consommation accrue des plantes.",
+              "Compare aussi d’autres facteurs, comme la sécheresse, avant d’attribuer toute la variation à une seule cause."
+            ],
+            "answer": "Un effet indirect possible des prédateurs sur la végétation."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Des renards diminuent ; les lapins augmentent et la végétation diminue. Quelle hypothèse proposer ?",
+        "steps": [
+          "Reconstitue les liens : les renards consomment des lapins, qui consomment des plantes.",
+          "Une diminution de la prédation pourrait permettre davantage d’herbivores et une consommation accrue des plantes.",
+          "Compare aussi d’autres facteurs, comme la sécheresse, avant d’attribuer toute la variation à une seule cause."
+        ],
+        "answer": "Un effet indirect possible des prédateurs sur la végétation."
+      },
+      "formulas": [],
+      "exercises": [
+        {
+          "id": "b-ecologie-1",
+          "kind": "choice",
+          "question": "Dans prairie → lapin → renard, quel organisme est un producteur primaire ?",
+          "answer": "L’herbe de la prairie",
+          "choices": [
+            "Le lapin",
+            "Le renard",
+            "L’herbe de la prairie"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Une plante photosynthétique produit de la matière organique à partir de matière minérale grâce à une source d’énergie lumineuse."
+          ],
+          "difficulty": 1
+        },
+        {
+          "id": "b-ecologie-2",
+          "kind": "choice",
+          "question": "Une flèche va de la graine vers le mulot dans un réseau alimentaire. Que représente-t-elle ici ?",
+          "answer": "Un transfert de matière et d’énergie de la nourriture vers son consommateur",
+          "choices": [
+            "Le désir de la graine de devenir un mulot",
+            "Le sens obligatoire du déplacement du mulot",
+            "Un transfert de matière et d’énergie de la nourriture vers son consommateur"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Avec cette convention, la flèche indique qui est consommé et vers quel consommateur passent matière et énergie."
+          ],
+          "difficulty": 2
+        },
+        {
+          "id": "b-ecologie-3",
+          "kind": "choice",
+          "question": "Après le retrait d’un prédateur, des herbivores augmentent et les plantes diminuent. Quelle hypothèse ces observations soutiennent-elles ?",
+          "answer": "Un effet indirect du prédateur sur les plantes via les herbivores",
+          "choices": [
+            "Une preuve que les plantes n’ont jamais besoin d’eau",
+            "La création de matière par le prédateur",
+            "Un effet indirect du prédateur sur les plantes via les herbivores"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Les interactions d’un réseau permettent des effets indirects ; il faut encore comparer d’autres facteurs avant de conclure à une cause unique."
+          ],
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "b-metabolisme",
+      "title": "Enzymes, respiration et photosynthèse",
+      "czech": "Enzymy, buněčné dýchání a fotosyntéza",
+      "cycle": "upper",
+      "domain": "Fonctionnement cellulaire",
+      "summary": "Relier activité enzymatique, structure et conditions du milieu.",
+      "prerequisites": [
+        "b-cellules",
+        "b-plantes"
+      ],
+      "intro": "Le métabolisme regroupe des transformations de matière et des transferts d’énergie. Les enzymes rendent certaines réactions plus rapides dans des conditions définies.",
+      "takeaway": "Une enzyme catalyse une réaction sans créer de matière ni d’énergie ; la cellule couple des transformations, notamment grâce à l’ATP.",
+      "objectives": [
+        "Relier activité enzymatique, structure et conditions du milieu.",
+        "Distinguer respiration, photosynthèse et bilan net.",
+        "Construire une comparaison contrôlée d’activités métaboliques."
+      ],
+      "vocabulary": [
+        {
+          "fr": "enzyme",
+          "cs": "enzym"
+        },
+        {
+          "fr": "substrat",
+          "cs": "substrát"
+        },
+        {
+          "fr": "métabolisme",
+          "cs": "metabolismus"
+        },
+        {
+          "fr": "respiration cellulaire",
+          "cs": "buněčné dýchání"
+        }
+      ],
+      "lesson": [
+        {
+          "title": "Catalyser sans créer",
+          "body": "Une enzyme accélère une réaction en réduisant son énergie d’activation. Son site actif interagit avec certains substrats ; sa structure dépend notamment des conditions du milieu. Une température excessive peut la dénaturer."
+        },
+        {
+          "title": "Coupler des transformations",
+          "body": "L’ATP participe à de nombreux transferts d’énergie utilisable. La respiration aérobie oxyde des molécules organiques ; la photosynthèse utilise une source d’énergie lumineuse pour fixer du carbone. Les cellules végétales peuvent réaliser les deux processus. Les deux bilans simplifiés conservent les atomes ; ils ne représentent ni une réaction unique ni un rendement fixe en ATP.",
+          "formula_refs": [
+            "Bilan simplifié de photosynthèse",
+            "Bilan simplifié de respiration aérobie"
+          ]
+        },
+        {
+          "title": "Identifier une limite",
+          "body": "L’activité enzymatique peut dépendre du pH, de la température, de la quantité d’enzyme et du substrat. À saturation, ajouter du substrat ne produit plus la même augmentation de vitesse.",
+          "pitfall": "Une baisse d’activité ne démontre pas à elle seule une cause : il faut contrôler les autres variables.",
+          "example": {
+            "question": "On veut tester l’effet du pH sur une enzyme. Comment rendre les résultats comparables ?",
+            "steps": [
+              "Choisis plusieurs valeurs de pH et une même grandeur d’activité à mesurer.",
+              "Maintiens la température, la durée et les quantités d’enzyme et de substrat aussi identiques que possible.",
+              "Répète les mesures pour évaluer leur dispersion avant d’interpréter la différence."
+            ],
+            "answer": "Un protocole contrôlant les variables autres que le pH."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "On veut tester l’effet du pH sur une enzyme. Comment rendre les résultats comparables ?",
+        "steps": [
+          "Choisis plusieurs valeurs de pH et une même grandeur d’activité à mesurer.",
+          "Maintiens la température, la durée et les quantités d’enzyme et de substrat aussi identiques que possible.",
+          "Répète les mesures pour évaluer leur dispersion avant d’interpréter la différence."
+        ],
+        "answer": "Un protocole contrôlant les variables autres que le pH."
+      },
+      "formulas": [
+        {
+          "label": "Bilan simplifié de photosynthèse",
+          "expression": "6 CO₂ + 6 H₂O + énergie lumineuse → C₆H₁₂O₆ + 6 O₂",
+          "conditions": "Bilan net simplifié pour la production d’une molécule de glucose : il résume de nombreuses étapes. Il ne décrit pas une réaction élémentaire et ne fixe pas la vitesse des échanges nets d’une plante qui respire aussi.",
+          "symbols": [
+            {
+              "symbol": "CO₂, H₂O",
+              "meaning": "dioxyde de carbone et eau"
+            },
+            {
+              "symbol": "C₆H₁₂O₆, O₂",
+              "meaning": "glucose et dioxygène"
+            },
+            {
+              "symbol": "6",
+              "meaning": "coefficient portant sur les entités, pas sur les masses"
+            }
+          ],
+          "tex": "\\begin{gathered}6\\,\\mathrm{CO_2}+6\\,\\mathrm{H_2O}+\\text{énergie lumineuse}\\\\ \\longrightarrow\\mathrm{C_6H_{12}O_6}+6\\,\\mathrm{O_2}\\end{gathered}"
+        },
+        {
+          "label": "Bilan simplifié de respiration aérobie",
+          "expression": "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + énergie transférée",
+          "conditions": "Bilan global de l’oxydation complète du glucose en présence de dioxygène ; une partie de l’énergie est transférée via l’ATP et une partie est dissipée. Ce bilan ne donne aucun nombre fixe d’ATP.",
+          "symbols": [
+            {
+              "symbol": "C₆H₁₂O₆, O₂",
+              "meaning": "glucose et dioxygène consommés"
+            },
+            {
+              "symbol": "CO₂, H₂O",
+              "meaning": "dioxyde de carbone et eau formés"
+            }
+          ],
+          "tex": "\\begin{gathered}\\mathrm{C_6H_{12}O_6}+6\\,\\mathrm{O_2}\\\\ \\longrightarrow 6\\,\\mathrm{CO_2}+6\\,\\mathrm{H_2O}+\\text{énergie transférée}\\end{gathered}"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b-metabolisme-1",
+          "kind": "choice",
+          "question": "Quel rôle joue une enzyme ?",
+          "answer": "Accélérer une réaction en abaissant son énergie d’activation",
+          "choices": [
+            "Créer les atomes des réactifs",
+            "Être consommée obligatoirement à chaque réaction",
+            "Accélérer une réaction en abaissant son énergie d’activation"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Une enzyme est un catalyseur biologique ; elle n’annule ni les bilans de matière ni les contraintes énergétiques."
+          ],
+          "difficulty": 1
+        },
+        {
+          "id": "b-metabolisme-2",
+          "kind": "choice",
+          "question": "Une enzyme perd son activité après un chauffage important. Quelle explication est plausible ?",
+          "answer": "Sa structure peut avoir été modifiée, perturbant son site actif",
+          "choices": [
+            "Elle a créé une nouvelle loi de conservation",
+            "Elle ne possède nécessairement aucun atome",
+            "Sa structure peut avoir été modifiée, perturbant son site actif"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Une température excessive peut dénaturer une protéine et modifier ses interactions avec le substrat."
+          ],
+          "difficulty": 2
+        },
+        {
+          "id": "b-metabolisme-3",
+          "kind": "choice",
+          "question": "Pour comparer une enzyme à pH 5 et à pH 7, quelle condition faut-il maintenir identique ?",
+          "answer": "La température, les quantités d’enzyme et de substrat, ainsi que la durée",
+          "choices": [
+            "Le pH uniquement",
+            "Aucune condition : les résultats sont toujours comparables",
+            "La température, les quantités d’enzyme et de substrat, ainsi que la durée"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Un protocole contrôlé isole l’effet du pH en maîtrisant les autres variables pertinentes."
+          ],
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "b-division",
+      "title": "ADN, chromosomes, mitose et méiose",
+      "czech": "DNA, chromozomy, mitóza a meióza",
+      "cycle": "upper",
+      "domain": "Information et hérédité",
+      "summary": "Distinguer réplication, mitose et méiose.",
+      "prerequisites": [
+        "b-cellules"
+      ],
+      "intro": "Copier l’ADN et séparer des chromosomes ne sont pas la même étape. Pour lire une division, indique toujours le moment et le nombre de lots chromosomiques.",
+      "takeaway": "La réplication copie l’ADN ; la mitose conserve normalement le nombre de chromosomes ; la méiose réduit le nombre de lots avant la fécondation.",
+      "objectives": [
+        "Distinguer réplication, mitose et méiose.",
+        "Séparer nombre de chromosomes, chromatides et quantité d’ADN.",
+        "Suivre les lots chromosomiques au cours d’un cycle sexué."
+      ],
+      "vocabulary": [
+        {
+          "fr": "chromosome",
+          "cs": "chromozom"
+        },
+        {
+          "fr": "chromatide",
+          "cs": "chromatida"
+        },
+        {
+          "fr": "mitose",
+          "cs": "mitóza"
+        },
+        {
+          "fr": "méiose",
+          "cs": "meióza"
+        }
+      ],
+      "lesson": [
+        {
+          "title": "Copier avant de répartir",
+          "body": "Lors de la phase S, l’ADN est répliqué. Chaque chromosome copié possède deux chromatides sœurs. Avant leur séparation, compter les centromères donne le même nombre de chromosomes, même si la quantité d’ADN a doublé."
+        },
+        {
+          "title": "Conserver ou réduire les lots",
+          "body": "La mitose répartit les chromatides dans deux noyaux et conserve normalement le nombre de chromosomes. La méiose comporte deux divisions après une réplication : les homologues se séparent d’abord, puis les chromatides sœurs.",
+          "pitfall": "Un chromosome à deux chromatides compte encore comme un chromosome avant leur séparation ; quantité d’ADN et nombre de lots ne sont pas synonymes."
+        },
+        {
+          "title": "Relier méiose et fécondation",
+          "body": "Un gamète haploïde porte un lot de chromosomes. La fécondation réunit deux lots et rétablit normalement la diploïdie. Une erreur de répartition peut donner un nombre inhabituel de chromosomes ; elle diffère d’une mutation ponctuelle.",
+          "example": {
+            "question": "Une espèce possède 2n = 8 chromosomes. Combien attend-on dans un gamète après une méiose normale ?",
+            "steps": [
+              "2n = 8 signifie deux lots comportant chacun quatre chromosomes.",
+              "La méiose réduit le nombre de lots de deux à un.",
+              "Un gamète contient donc n = 4 chromosomes ; ne divise pas encore ce nombre par deux lors de la séparation des chromatides."
+            ],
+            "answer": "4 chromosomes dans un gamète."
+          },
+          "formula": "Gamète : n = N/2 ; fécondation : n + n = 2n",
+          "formula_refs": [
+            "Réduire puis réunir les lots"
+          ],
+          "formula_tex": "\\begin{aligned}\\text{Gamète :}\\quad n&=\\frac N2\\\\\\text{Fécondation :}\\quad n+n&=2n\\end{aligned}"
+        }
+      ],
+      "worked_example": {
+        "question": "Une espèce possède 2n = 8 chromosomes. Combien attend-on dans un gamète après une méiose normale ?",
+        "steps": [
+          "2n = 8 signifie deux lots comportant chacun quatre chromosomes.",
+          "La méiose réduit le nombre de lots de deux à un.",
+          "Un gamète contient donc n = 4 chromosomes ; ne divise pas encore ce nombre par deux lors de la séparation des chromatides."
+        ],
+        "answer": "4 chromosomes dans un gamète."
+      },
+      "formulas": [
+        {
+          "label": "Réduire puis réunir les lots",
+          "expression": "Gamète : n = N/2 ; fécondation : n + n = 2n",
+          "conditions": "N = 2n est le nombre de chromosomes de la cellule diploïde avant méiose, comptés par centromères. Modèle d’une méiose normale et d’une fécondation entre gamètes de la même espèce ; ne pas diviser à nouveau n lors de la seconde division.",
+          "symbols": [
+            {
+              "symbol": "N = 2n",
+              "meaning": "nombre diploïde de chromosomes"
+            },
+            {
+              "symbol": "n",
+              "meaning": "nombre haploïde de chromosomes dans un gamète"
+            }
+          ],
+          "tex": "\\begin{aligned}\\text{Gamète :}\\quad n &= \\frac{N}{2} \\\\ \\text{Fécondation :}\\quad n+n &= 2n\\end{aligned}"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b-division-1",
+          "kind": "choice",
+          "question": "Quel processus produit normalement deux cellules filles au même nombre de chromosomes que la cellule initiale ?",
+          "answer": "La mitose suivie de la division cellulaire",
+          "choices": [
+            "La méiose complète",
+            "La fécondation",
+            "La mitose suivie de la division cellulaire"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "La mitose répartit les chromatides copiées entre deux noyaux ; la division cellulaire sépare ensuite les cellules filles."
+          ],
+          "difficulty": 1
+        },
+        {
+          "id": "b-division-2",
+          "kind": "choice",
+          "question": "Après réplication de l’ADN mais avant séparation des chromatides, le nombre de chromosomes d’un noyau change-t-il ?",
+          "answer": "Non, chaque chromosome est copié en deux chromatides",
+          "choices": [
+            "Oui, il est toujours divisé par deux",
+            "Oui, il devient nul",
+            "Non, chaque chromosome est copié en deux chromatides"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "On compte ici les chromosomes par leurs centromères : l’ADN double, mais le nombre de chromosomes reste le même avant séparation."
+          ],
+          "difficulty": 2
+        },
+        {
+          "id": "b-division-3",
+          "kind": "choice",
+          "question": "Dans un schéma, une division sépare les chromosomes homologues tandis que les chromatides restent réunies. Quelle étape est représentée ?",
+          "answer": "La première division de méiose",
+          "choices": [
+            "Une réplication de l’ADN",
+            "La traduction d’un ARN",
+            "La première division de méiose"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "La conservation des chromatides sœurs avec séparation des homologues identifie la première division méiotique."
+          ],
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "b-genetique",
+      "title": "Gènes, allèles et probabilités de transmission",
+      "czech": "Geny, alely a dědičnost",
+      "cycle": "upper",
+      "domain": "Information et hérédité",
+      "summary": "Distinguer gène, allèle, génotype et phénotype.",
+      "prerequisites": [
+        "b-division"
+      ],
+      "intro": "Un croisement est un modèle de transmission. Énonce ses hypothèses avant de calculer une probabilité, puis distingue une valeur attendue d’un résultat individuel.",
+      "takeaway": "Un modèle mendélien simple permet de prévoir des probabilités, pas de garantir les caractères de chaque descendant ; de nombreux caractères dépendent de plusieurs gènes et du milieu.",
+      "objectives": [
+        "Distinguer gène, allèle, génotype et phénotype.",
+        "Construire un croisement monohybride avec des hypothèses explicites.",
+        "Reconnaître les limites de la dominance simple et de l’assortiment indépendant."
+      ],
+      "vocabulary": [
+        {
+          "fr": "gène",
+          "cs": "gen"
+        },
+        {
+          "fr": "allèle",
+          "cs": "alela"
+        },
+        {
+          "fr": "génotype",
+          "cs": "genotyp"
+        },
+        {
+          "fr": "phénotype",
+          "cs": "fenotyp"
+        },
+        {
+          "fr": "hétérozygote",
+          "cs": "heterozygot"
+        }
+      ],
+      "lesson": [
+        {
+          "title": "Nommer sans confondre",
+          "body": "Un gène est une séquence participant à une fonction biologique ; un allèle est une version à un locus. Aa indique deux allèles différents. Le phénotype résulte de l’expression du génotype dans un environnement donné."
+        },
+        {
+          "title": "Construire les possibilités",
+          "body": "Dans un modèle diploïde mendélien à un locus, un parent Aa transmet A ou a avec la même probabilité. Un tableau de croisement combine les gamètes parentaux. Une dominance complète décrit l’expression d’un caractère, pas la fréquence ou la valeur d’un allèle.",
+          "pitfall": "Un rapport théorique comme 3:1 n’est valable que pour un croisement et des hypothèses définis.",
+          "formula": "P(aa) = P(a du parent 1) × P(a du parent 2)",
+          "formula_refs": [
+            "Combiner deux gamètes indépendants"
+          ],
+          "formula_tex": "P(\\mathrm{aa})=P(a_{\\text{parent 1}})\\times P(a_{\\text{parent 2}})"
+        },
+        {
+          "title": "Dire ce que le modèle ne prouve pas",
+          "body": "Les résultats de fécondations indépendantes ne se compensent pas. Plusieurs gènes, leurs interactions, la liaison génétique et le milieu peuvent modifier les attentes d’un modèle simple. Une mutation somatique n’est pas automatiquement transmise par les gamètes.",
+          "example": {
+            "question": "Dans un modèle à un locus autosomique, deux parents Aa se croisent. Quelle est la probabilité d’un descendant aa ?",
+            "steps": [
+              "Chaque parent produit des gamètes A ou a avec une probabilité de 1/2.",
+              "Le génotype aa exige de recevoir a des deux parents : (1/2) × (1/2).",
+              "La probabilité est 1/4, soit 25 % à chaque fécondation ; elle ne garantit pas un descendant aa parmi chaque groupe de quatre."
+            ],
+            "answer": "1/4, soit 25 % dans ce modèle."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Dans un modèle à un locus autosomique, deux parents Aa se croisent. Quelle est la probabilité d’un descendant aa ?",
+        "steps": [
+          "Chaque parent produit des gamètes A ou a avec une probabilité de 1/2.",
+          "Le génotype aa exige de recevoir a des deux parents : (1/2) × (1/2).",
+          "La probabilité est 1/4, soit 25 % à chaque fécondation ; elle ne garantit pas un descendant aa parmi chaque groupe de quatre."
+        ],
+        "answer": "1/4, soit 25 % dans ce modèle."
+      },
+      "formulas": [
+        {
+          "label": "Combiner deux gamètes indépendants",
+          "expression": "P(aa) = P(a du parent 1) × P(a du parent 2)",
+          "conditions": "Dans le modèle mendélien à un locus autosomique, les gamètes parentaux sont combinés indépendamment. Pour Aa × Aa sans biais de transmission : 1/2 × 1/2 = 1/4. Ce n’est pas une répartition garantie dans une fratrie.",
+          "symbols": [
+            {
+              "symbol": "P",
+              "meaning": "probabilité entre 0 et 1, sans unité"
+            },
+            {
+              "symbol": "a",
+              "meaning": "allèle récessif dans le modèle à dominance complète"
+            },
+            {
+              "symbol": "aa",
+              "meaning": "génotype portant deux allèles a"
+            }
+          ],
+          "tex": "P(\\mathrm{aa})=P(a_{\\text{parent 1}})\\times P(a_{\\text{parent 2}})"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b-genetique-1",
+          "kind": "choice",
+          "question": "Que désigne un allèle ?",
+          "answer": "Une version d’un même gène",
+          "choices": [
+            "Un organe qui produit tous les gamètes",
+            "Un lot complet d’espèces",
+            "Une version d’un même gène"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Les allèles sont des variantes d’une séquence à un même locus ; un organisme diploïde possède généralement deux copies à ce locus."
+          ],
+          "difficulty": 1
+        },
+        {
+          "id": "b-genetique-2",
+          "kind": "choice",
+          "question": "Pour un locus autosomique dans un modèle mendélien simple, quels allèles un parent Aa peut-il transmettre dans ses gamètes ?",
+          "answer": "A ou a",
+          "choices": [
+            "Uniquement Aa ensemble à chaque gamète",
+            "Toujours A seulement",
+            "A ou a"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "La ségrégation sépare les deux allèles ; chaque gamète reçoit un allèle pour ce locus."
+          ],
+          "difficulty": 2
+        },
+        {
+          "id": "b-genetique-3",
+          "kind": "choice",
+          "question": "Deux parents Aa ont un premier descendant aa. Le prochain descendant a-t-il une probabilité nécessairement différente d’être aa ?",
+          "answer": "Non, chaque fécondation a la même probabilité de 1/4 dans ce modèle",
+          "choices": [
+            "Oui, elle devient nulle pour compenser",
+            "Oui, elle devient forcément 1",
+            "Non, chaque fécondation a la même probabilité de 1/4 dans ce modèle"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Dans le modèle mendélien indépendant, les résultats précédents ne changent pas les probabilités du croisement suivant."
+          ],
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "b-evolution",
+      "title": "Évolution, sélection et parenté",
+      "czech": "Evoluce, přírodní výběr a příbuznost",
+      "cycle": "upper",
+      "domain": "Évolution",
+      "summary": "Expliquer sélection et dérive sans raisonnement finaliste.",
+      "prerequisites": [
+        "b-genetique",
+        "b-ecologie"
+      ],
+      "intro": "L’évolution concerne les populations entre générations. Elle combine variation héréditaire, histoire des lignées et mécanismes qui modifient les fréquences des variants.",
+      "takeaway": "La sélection dépend du succès de reproduction dans un milieu ; la dérive comporte une composante aléatoire. Aucun de ces mécanismes n’exige une intention des organismes.",
+      "objectives": [
+        "Expliquer sélection et dérive sans raisonnement finaliste.",
+        "Relier variation héréditaire et succès de reproduction.",
+        "Lire un arbre de parenté et distinguer divergence et progrès supposé."
+      ],
+      "vocabulary": [
+        {
+          "fr": "évolution",
+          "cs": "evoluce"
+        },
+        {
+          "fr": "sélection naturelle",
+          "cs": "přírodní výběr"
+        },
+        {
+          "fr": "dérive génétique",
+          "cs": "genetický drift"
+        },
+        {
+          "fr": "ancêtre commun",
+          "cs": "společný předek"
+        }
+      ],
+      "lesson": [
+        {
+          "title": "Partir de la variation",
+          "body": "Les populations possèdent des variations héréditaires ; mutations et recombinaisons contribuent à cette diversité. Une mutation n’apparaît pas parce qu’un organisme connaît ses besoins futurs. La croissance d’un individu n’est pas l’évolution d’une population."
+        },
+        {
+          "title": "Comparer des mécanismes",
+          "body": "La sélection peut favoriser certains variants dont les porteurs laissent davantage de descendants dans un milieu donné. La dérive modifie les fréquences par des effets aléatoires d’échantillonnage ; elle peut être importante dans une petite population.",
+          "pitfall": "Un caractère avantageux dans un milieu peut être neutre ou défavorable dans un autre ; la sélection et la dérive peuvent agir ensemble."
+        },
+        {
+          "title": "Reconstruire une histoire",
+          "body": "Un arbre représente une hypothèse de parenté : un ancêtre commun plus récent indique une parenté plus proche. Un isolement prolongé peut contribuer à la divergence et à la spéciation. Les espèces actuelles ne forment pas une échelle allant du moins au plus évolué.",
+          "example": {
+            "question": "Une population contient des variants sensibles et résistants à un traitement. La résistance devient plus fréquente après traitement. Comment raisonner ?",
+            "steps": [
+              "Identifie une variation héréditaire pouvant précéder le traitement ou apparaître par mutation.",
+              "Le traitement peut modifier la survie et la reproduction relatives des variants.",
+              "La fréquence de la résistance peut augmenter sans qu’aucun individu ait choisi volontairement de devenir résistant."
+            ],
+            "answer": "Une sélection de variants résistants est une hypothèse cohérente."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Une population contient des variants sensibles et résistants à un traitement. La résistance devient plus fréquente après traitement. Comment raisonner ?",
+        "steps": [
+          "Identifie une variation héréditaire pouvant précéder le traitement ou apparaître par mutation.",
+          "Le traitement peut modifier la survie et la reproduction relatives des variants.",
+          "La fréquence de la résistance peut augmenter sans qu’aucun individu ait choisi volontairement de devenir résistant."
+        ],
+        "answer": "Une sélection de variants résistants est une hypothèse cohérente."
+      },
+      "formulas": [],
+      "exercises": [
+        {
+          "id": "b-evolution-1",
+          "kind": "choice",
+          "question": "À quelle échelle décrit-on l’évolution biologique entre générations ?",
+          "answer": "À l’échelle des populations et de leurs caractères héréditaires",
+          "choices": [
+            "Seulement le changement de taille d’un individu au cours d’une journée",
+            "Uniquement la volonté individuelle",
+            "À l’échelle des populations et de leurs caractères héréditaires"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "L’évolution implique des changements héréditaires dans les populations au fil des générations ; la croissance individuelle est un autre processus."
+          ],
+          "difficulty": 1
+        },
+        {
+          "id": "b-evolution-2",
+          "kind": "choice",
+          "question": "Sur une île, une tempête élimine au hasard de nombreux individus. Quel mécanisme peut modifier les fréquences alléliques ?",
+          "answer": "La dérive génétique",
+          "choices": [
+            "Une adaptation volontaire de chaque survivant",
+            "Une reproduction impossible de tous les survivants",
+            "La dérive génétique"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Un changement aléatoire de l’échantillon reproducteur peut faire varier des fréquences, surtout dans une petite population."
+          ],
+          "difficulty": 2
+        },
+        {
+          "id": "b-evolution-3",
+          "kind": "choice",
+          "question": "Deux populations isolées ne se reproduisent plus entre elles après de nombreuses générations. Quelle hypothèse étudier ?",
+          "answer": "Une divergence pouvant contribuer à la spéciation",
+          "choices": [
+            "La preuve d’un changement volontaire de tous les individus",
+            "Une mitose à l’échelle du continent",
+            "Une divergence pouvant contribuer à la spéciation"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "L’isolement et l’accumulation de différences peuvent mener à une isolation reproductive ; la définition et les indices demandent à être précisés."
+          ],
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "b-regulation",
+      "title": "Messages nerveux, hormones et homéostasie",
+      "czech": "Nervové řízení, hormony a homeostáza",
+      "cycle": "upper",
+      "domain": "Fonctionnement humain",
+      "summary": "Distinguer messages nerveux et hormonaux.",
+      "prerequisites": [
+        "b-corps",
+        "b-cellules"
+      ],
+      "intro": "Un système de régulation détecte une variation, transmet un message et modifie une activité. Il faut préciser la variable et le sens de chaque effet.",
+      "takeaway": "Une régulation dépend du signal, de ses récepteurs et de la réponse des effecteurs ; un rétrocontrôle négatif s’oppose à une perturbation.",
+      "objectives": [
+        "Distinguer messages nerveux et hormonaux.",
+        "Lire une boucle de rétrocontrôle.",
+        "Interpréter une mesure dans un système dynamique sans poser de diagnostic."
+      ],
+      "vocabulary": [
+        {
+          "fr": "neurone",
+          "cs": "neuron"
+        },
+        {
+          "fr": "hormone",
+          "cs": "hormon"
+        },
+        {
+          "fr": "récepteur",
+          "cs": "receptor"
+        },
+        {
+          "fr": "homéostasie",
+          "cs": "homeostáza"
+        },
+        {
+          "fr": "rétrocontrôle",
+          "cs": "zpětná vazba"
+        }
+      ],
+      "lesson": [
+        {
+          "title": "Nommer la variable régulée",
+          "body": "L’homéostasie maintient dynamiquement des conditions internes dans des limites compatibles avec le fonctionnement. Les valeurs peuvent fluctuer : le maintien ne signifie pas immobilité absolue."
+        },
+        {
+          "title": "Transmettre et recevoir",
+          "body": "Les neurones transmettent des signaux et communiquent notamment aux synapses. Les hormones sont transportées vers des tissus cibles ; la réponse dépend de récepteurs et de mécanismes appropriés, pas de la seule présence d’un signal."
+        },
+        {
+          "title": "Vérifier le sens de la boucle",
+          "body": "Un rétrocontrôle négatif provoque une réponse qui s’oppose à une variation. Suis : variable, détection, message, effecteur, puis effet sur la variable. Une mesure unique n’explique pas toute une dynamique.",
+          "pitfall": "Une boucle scolaire décrit un mécanisme ; elle ne permet pas d’établir un diagnostic ou de choisir un traitement.",
+          "example": {
+            "question": "Après une augmentation de la glycémie, une réponse favorise l’utilisation et le stockage du glucose. Pourquoi est-ce un rétrocontrôle négatif ?",
+            "steps": [
+              "La variable est la concentration sanguine de glucose ; la perturbation est une hausse.",
+              "La réponse favorise une diminution de cette concentration vers une plage habituelle.",
+              "Le sens de la réponse s’oppose donc à la perturbation, ce qui définit ici le rétrocontrôle négatif."
+            ],
+            "answer": "Une réponse correctrice à la hausse de la variable."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Après une augmentation de la glycémie, une réponse favorise l’utilisation et le stockage du glucose. Pourquoi est-ce un rétrocontrôle négatif ?",
+        "steps": [
+          "La variable est la concentration sanguine de glucose ; la perturbation est une hausse.",
+          "La réponse favorise une diminution de cette concentration vers une plage habituelle.",
+          "Le sens de la réponse s’oppose donc à la perturbation, ce qui définit ici le rétrocontrôle négatif."
+        ],
+        "answer": "Une réponse correctrice à la hausse de la variable."
+      },
+      "formulas": [],
+      "exercises": [
+        {
+          "id": "b-regulation-1",
+          "kind": "choice",
+          "question": "Que désigne l’homéostasie ?",
+          "answer": "Le maintien dynamique de conditions internes dans des limites compatibles avec le fonctionnement",
+          "choices": [
+            "Une immobilité absolue de toutes les valeurs internes",
+            "La disparition de toute réponse au milieu",
+            "Le maintien dynamique de conditions internes dans des limites compatibles avec le fonctionnement"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Les variables internes fluctuent mais sont régulées ; maintien ne signifie pas valeur rigoureusement constante."
+          ],
+          "difficulty": 1
+        },
+        {
+          "id": "b-regulation-2",
+          "kind": "choice",
+          "question": "Une augmentation d’une variable déclenche une réponse qui la fait redescendre. Quel type de régulation est décrit ?",
+          "answer": "Un rétrocontrôle négatif",
+          "choices": [
+            "Une amplification obligatoire sans limite",
+            "Une absence complète de régulation",
+            "Un rétrocontrôle négatif"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Le rétrocontrôle négatif s’oppose à une variation ; négatif décrit le sens de l’effet, pas sa valeur morale."
+          ],
+          "difficulty": 2
+        },
+        {
+          "id": "b-regulation-3",
+          "kind": "choice",
+          "question": "Pour interpréter une boucle de régulation, quel ordre de raisonnement est le plus utile ?",
+          "answer": "Variable mesurée → détection → message → effecteur → effet sur la variable",
+          "choices": [
+            "Nom de l’organe → opinion → conclusion sans mesure",
+            "Résultat souhaité → suppression de toutes les données",
+            "Variable mesurée → détection → message → effecteur → effet sur la variable"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Identifier la variable et le sens des effets permet de vérifier si la boucle corrige ou amplifie la perturbation."
+          ],
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "b-reproduction",
+      "title": "Reproduction, développement et différenciation",
+      "czech": "Rozmnožování, vývoj a diferenciace",
+      "cycle": "upper",
+      "domain": "Cycles du vivant",
+      "summary": "Distinguer reproduction sexuée, asexuée et croissance.",
+      "prerequisites": [
+        "b-division",
+        "b-genetique"
+      ],
+      "intro": "Un cycle de vie relie reproduction, divisions, développement et spécialisation des cellules. Chaque étape répond à une question différente : produire, grandir ou se différencier.",
+      "takeaway": "La reproduction sexuée réunit des apports génétiques ; le développement organise des cellules dont l’expression des gènes peut différer. La reproduction asexuée n’exclut pas l’évolution.",
+      "objectives": [
+        "Distinguer reproduction sexuée, asexuée et croissance.",
+        "Relier méiose, fécondation et développement.",
+        "Expliquer diversification des cellules et limites de l’identité clonale."
+      ],
+      "vocabulary": [
+        {
+          "fr": "reproduction",
+          "cs": "rozmnožování"
+        },
+        {
+          "fr": "gamète",
+          "cs": "gameta"
+        },
+        {
+          "fr": "zygote",
+          "cs": "zygota"
+        },
+        {
+          "fr": "développement",
+          "cs": "vývoj"
+        },
+        {
+          "fr": "différenciation",
+          "cs": "diferenciace"
+        }
+      ],
+      "lesson": [
+        {
+          "title": "Identifier le mode de reproduction",
+          "body": "La reproduction asexuée produit de nouveaux organismes sans union de deux gamètes. La reproduction sexuée associe des gamètes lors de la fécondation. La croissance augmente la taille ou la masse d’un organisme ; elle ne suffit pas à définir une reproduction."
+        },
+        {
+          "title": "Suivre les étapes",
+          "body": "La méiose et la fécondation contribuent à de nouvelles combinaisons d’allèles. Le zygote se divise puis se développe. Chez les plantes à fleurs, le transfert du pollen et la fécondation sont deux étapes distinctes."
+        },
+        {
+          "title": "Différencier et varier",
+          "body": "Des cellules possédant un génome proche peuvent exprimer des ensembles de gènes différents et se spécialiser. Une lignée asexuée peut aussi subir des mutations et des changements de fréquences héréditaires.",
+          "pitfall": "Une origine clonale ne garantit pas des caractères absolument identiques : mutations et conditions du milieu comptent aussi.",
+          "example": {
+            "question": "Un embryon forme des cellules musculaires et nerveuses ayant un génome très proche. Comment expliquer leurs différences ?",
+            "steps": [
+              "Distingue le contenu génétique de l’utilisation de cette information.",
+              "Les programmes d’expression de certains gènes et les interactions cellulaires diffèrent au cours du développement.",
+              "Les cellules produisent alors des protéines et des structures adaptées à des fonctions différentes."
+            ],
+            "answer": "Une différenciation liée notamment à l’expression des gènes."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Un embryon forme des cellules musculaires et nerveuses ayant un génome très proche. Comment expliquer leurs différences ?",
+        "steps": [
+          "Distingue le contenu génétique de l’utilisation de cette information.",
+          "Les programmes d’expression de certains gènes et les interactions cellulaires diffèrent au cours du développement.",
+          "Les cellules produisent alors des protéines et des structures adaptées à des fonctions différentes."
+        ],
+        "answer": "Une différenciation liée notamment à l’expression des gènes."
+      },
+      "formulas": [],
+      "exercises": [
+        {
+          "id": "b-reproduction-1",
+          "kind": "choice",
+          "question": "Quel événement forme un zygote dans la reproduction sexuée ?",
+          "answer": "La fusion de deux gamètes",
+          "choices": [
+            "La division d’un ribosome",
+            "La digestion d’une protéine",
+            "La fusion de deux gamètes"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "La fécondation réunit les apports de deux gamètes et forme une première cellule du nouvel organisme."
+          ],
+          "difficulty": 1
+        },
+        {
+          "id": "b-reproduction-2",
+          "kind": "choice",
+          "question": "Pourquoi la reproduction sexuée peut-elle créer de nouvelles combinaisons d’allèles ?",
+          "answer": "La méiose et la fécondation recombinent les apports génétiques",
+          "choices": [
+            "Elle crée systématiquement tous les gènes à partir de rien",
+            "Elle empêche toutes les mutations",
+            "La méiose et la fécondation recombinent les apports génétiques"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "L’assortiment des chromosomes, la recombinaison et la rencontre des gamètes contribuent à de nouvelles combinaisons."
+          ],
+          "difficulty": 2
+        },
+        {
+          "id": "b-reproduction-3",
+          "kind": "choice",
+          "question": "Pourquoi des descendants issus d’une reproduction asexuée ne sont-ils pas nécessairement absolument identiques ?",
+          "answer": "Des mutations et des différences de milieu peuvent introduire des variations",
+          "choices": [
+            "Ils proviennent nécessairement de deux gamètes",
+            "Ils appartiennent toujours à des espèces différentes",
+            "Des mutations et des différences de milieu peuvent introduire des variations"
+          ],
+          "hints": [
+            "Repère le mécanisme biologique décrit, puis élimine une proposition incompatible.",
+            "Relie ta réponse à une observation ou à une fonction, pas seulement à un mot du cours."
+          ],
+          "solution": [
+            "Une origine clonale n’interdit ni mutation ni effets de l’environnement sur les caractères observables."
+          ],
+          "difficulty": 3
+        }
+      ]
+    }
+  ]
+}

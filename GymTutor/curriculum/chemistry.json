@@ -1,0 +1,1867 @@
+{
+  "subject": "chemistry",
+  "label": "Chimie",
+  "sources": [
+    {
+      "label": "MŠMT — RVP G : cadre officiel du gymnázium, domaine Chemie",
+      "url": "https://edu.gov.cz/dokumenty/rvp-ramcove-vzdelavaci-programy/rvp-g-ramcove-vzdelavaci-programy-pro-gymnazia/"
+    },
+    {
+      "label": "NPI / MŠMT — RVP ZV révisé, Člověk a příroda et Chemie",
+      "url": "https://prohlednout.rvp.cz/zakladni-vzdelavani/vzdelavaci-oblasti/cap"
+    },
+    {
+      "label": "OpenStax / Rice University — Chemistry 2e, atomes",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-summary"
+    },
+    {
+      "label": "OpenStax — bilans et stœchiométrie",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-summary"
+    },
+    {
+      "label": "OpenStax — mole et masse molaire",
+      "url": "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept"
+    },
+    {
+      "label": "OpenStax — concentration et dilution",
+      "url": "https://openstax.org/books/chemistry-2e/pages/3-3-molarity"
+    },
+    {
+      "label": "OpenStax — géométrie et polarité",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity"
+    },
+    {
+      "label": "OpenStax — pH et hypothèses du modèle",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh"
+    },
+    {
+      "label": "OpenStax — hydrocarbures et isomérie",
+      "url": "https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons"
+    },
+    {
+      "label": "OpenStax Biology 2e — protéines",
+      "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins"
+    },
+    {
+      "label": "OpenStax Biology 2e — enzymes",
+      "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "c-matiere",
+      "title": "Matière, mélanges et observations",
+      "czech": "Látky, směsi a pozorování",
+      "cycle": "lower",
+      "domain": "Observer et identifier",
+      "summary": "Reconnaître une espèce pure ou un mélange et choisir une séparation adaptée aux propriétés des constituants.",
+      "prerequisites": [],
+      "objectives": [
+        "Distinguer corps pur, composé et mélange.",
+        "Relier une méthode de séparation à une propriété.",
+        "Décrire une observation sans inventer une conclusion."
+      ],
+      "vocabulary": [
+        {
+          "fr": "corps pur",
+          "cs": "čistá látka"
+        },
+        {
+          "fr": "mélange",
+          "cs": "směs"
+        },
+        {
+          "fr": "solution",
+          "cs": "roztok"
+        },
+        {
+          "fr": "filtration",
+          "cs": "filtrace"
+        }
+      ],
+      "intro": "Reconnaître une espèce pure ou un mélange et choisir une séparation adaptée aux propriétés des constituants.",
+      "lesson": [
+        {
+          "title": "Distinguer espèce et aspect",
+          "body": "Un corps pur contient une seule espèce chimique ; un composé réunit plusieurs éléments dans une structure définie. Un mélange contient plusieurs espèces. Il est homogène si une seule phase est observable à l’échelle étudiée.",
+          "pitfall": "Un liquide limpide peut contenir plusieurs espèces dissoutes."
+        },
+        {
+          "title": "Séparer sans transformer",
+          "body": "La filtration retient un solide insoluble ; elle ne retire pas un sel dissous. La distillation associe vaporisation et condensation pour récupérer une espèce volatile. La chromatographie exploite des affinités différentes pour un support et un solvant."
+        },
+        {
+          "title": "Observer avec méthode",
+          "body": "Distingue ce que tu observes de ce que tu en déduis. Un produit sans étiquette ne s’identifie ni par le goût ni par une odeur directe : une activité pratique exige un encadrement et les consignes du produit.",
+          "pitfall": "Ne mélange jamais des produits inconnus pour chercher leur identité."
+        },
+        {
+          "title": "Appliquer la démarche",
+          "body": "Identifier les espèces et les données, choisir le modèle adapté, puis justifier la réponse avec ses conditions.",
+          "example": {
+            "question": "Comment séparer du sable et du sel dissous dans l’eau, et récupérer l’eau ?",
+            "steps": [
+              "Identifier le sable insoluble et la solution salée.",
+              "Filtrer : le sable est retenu, mais le sel dissous traverse.",
+              "Distiller le filtrat dans un dispositif de laboratoire encadré : récupérer l’eau condensée ; le sel non volatil reste principalement dans le récipient."
+            ],
+            "answer": "La filtration puis la distillation exploitent deux propriétés différentes."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Comment séparer du sable et du sel dissous dans l’eau, et récupérer l’eau ?",
+        "steps": [
+          "Identifier le sable insoluble et la solution salée.",
+          "Filtrer : le sable est retenu, mais le sel dissous traverse.",
+          "Distiller le filtrat dans un dispositif de laboratoire encadré : récupérer l’eau condensée ; le sel non volatil reste principalement dans le récipient."
+        ],
+        "answer": "La filtration puis la distillation exploitent deux propriétés différentes."
+      },
+      "takeaway": "Choisir la séparation selon la taille, la solubilité ou la volatilité ; la transparence ne prouve pas la pureté.",
+      "formulas": [],
+      "exercises": [
+        {
+          "kind": "choice",
+          "question": "Un échantillon contient de l’eau liquide et des cristaux de sel encore visibles. Comment le classer ?",
+          "choices": [
+            "Corps pur",
+            "Mélange homogène",
+            "Élément chimique",
+            "Mélange hétérogène"
+          ],
+          "answer": "Mélange hétérogène",
+          "hints": [
+            "Observe si plusieurs phases sont distinguables."
+          ],
+          "solution": [
+            "Le solide et le liquide forment deux phases visibles."
+          ],
+          "difficulty": 1,
+          "id": "c-matiere-1"
+        },
+        {
+          "kind": "choice",
+          "question": "Quelle méthode sépare un sable insoluble de l’eau ?",
+          "choices": [
+            "Évaporation de l’oxygène",
+            "Chromatographie des gaz",
+            "Aimantation de l’eau",
+            "Filtration"
+          ],
+          "answer": "Filtration",
+          "hints": [
+            "Le solide est retenu par une barrière poreuse."
+          ],
+          "solution": [
+            "La filtration retient les grains ; l’eau traverse le filtre."
+          ],
+          "difficulty": 2,
+          "id": "c-matiere-2"
+        },
+        {
+          "kind": "choice",
+          "question": "Un liquide paraît limpide. Quelle conclusion est justifiée ?",
+          "choices": [
+            "Il contient forcément une seule espèce",
+            "Il ne contient aucun ion",
+            "Il est nécessairement potable",
+            "Son aspect seul ne prouve pas qu’il est pur"
+          ],
+          "answer": "Son aspect seul ne prouve pas qu’il est pur",
+          "hints": [
+            "Une solution est souvent transparente."
+          ],
+          "solution": [
+            "Des espèces dissoutes peuvent être invisibles ; il faut d’autres observations pour établir la composition."
+          ],
+          "difficulty": 3,
+          "id": "c-matiere-3"
+        }
+      ]
+    },
+    {
+      "id": "c-atome",
+      "title": "Atomes, ions et isotopes",
+      "czech": "Atomy, ionty a izotopy",
+      "cycle": "lower",
+      "domain": "Structure de la matière",
+      "summary": "Lire une notation atomique et distinguer changement de noyau, isotope et charge électrique.",
+      "prerequisites": [],
+      "objectives": [
+        "Calculer protons, neutrons et électrons.",
+        "Reconnaître des isotopes.",
+        "Interpréter une masse atomique moyenne."
+      ],
+      "vocabulary": [
+        {
+          "fr": "numéro atomique",
+          "cs": "protonové číslo"
+        },
+        {
+          "fr": "nombre de masse",
+          "cs": "nukleonové číslo"
+        },
+        {
+          "fr": "isotope",
+          "cs": "izotop"
+        },
+        {
+          "fr": "ion",
+          "cs": "ion"
+        }
+      ],
+      "intro": "Lire une notation atomique et distinguer changement de noyau, isotope et charge électrique.",
+      "lesson": [
+        {
+          "title": "Identifier le noyau",
+          "body": "Le numéro atomique Z compte les protons et identifie l’élément. Le nombre de masse A compte protons et neutrons : le noyau contient donc A − Z neutrons. Des isotopes ont le même Z mais des nombres de neutrons différents.",
+          "pitfall": "Le nombre de masse A n’est pas la masse atomique moyenne du tableau.",
+          "formula": "N = A − Z",
+          "formula_refs": [
+            "Neutrons"
+          ],
+          "formula_tex": "N=A-Z"
+        },
+        {
+          "title": "Suivre les électrons",
+          "body": "Un atome neutre a autant d’électrons que de protons. Perdre des électrons forme un cation ; en gagner forme un anion. Une transformation chimique ordinaire ne change pas le noyau.",
+          "pitfall": "Dans Cl⁻, le signe moins indique un électron supplémentaire, pas un proton de moins.",
+          "formula_refs": [
+            "Charge et nombre d’électrons"
+          ]
+        },
+        {
+          "title": "Lire une moyenne isotopique",
+          "body": "La masse atomique d’un échantillon dépend de ses proportions isotopiques. On pondère chaque masse isotopique par la fraction d’atomes correspondante. La valeur moyenne peut ne correspondre à aucun isotope individuel.",
+          "formula_refs": [
+            "Moyenne isotopique"
+          ]
+        },
+        {
+          "title": "Appliquer la démarche",
+          "body": "Identifier les espèces et les données, choisir le modèle adapté, puis justifier la réponse avec ses conditions.",
+          "example": {
+            "question": "L’ion Na⁺ issu du sodium 23 a Z = 11 et A = 23. Compte ses particules.",
+            "steps": [
+              "Z = 11 : le noyau contient 11 protons.",
+              "Les neutrons sont A − Z = 23 − 11 = 12.",
+              "La charge +1 correspond à la perte d’un électron : 11 − 1 = 10 électrons."
+            ],
+            "answer": "11 protons, 12 neutrons et 10 électrons."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "L’ion Na⁺ issu du sodium 23 a Z = 11 et A = 23. Compte ses particules.",
+        "steps": [
+          "Z = 11 : le noyau contient 11 protons.",
+          "Les neutrons sont A − Z = 23 − 11 = 12.",
+          "La charge +1 correspond à la perte d’un électron : 11 − 1 = 10 électrons."
+        ],
+        "answer": "11 protons, 12 neutrons et 10 électrons."
+      },
+      "takeaway": "Le noyau fixe l’élément ; la charge d’un ion vient d’un déséquilibre entre protons et électrons.",
+      "formulas": [
+        {
+          "label": "Neutrons",
+          "expression": "N = A − Z",
+          "conditions": "Noyau décrit par un nombre de masse A et un numéro atomique Z.",
+          "symbols": [
+            {
+              "symbol": "N",
+              "meaning": "nombre de neutrons"
+            },
+            {
+              "symbol": "A",
+              "meaning": "nombre de nucléons"
+            },
+            {
+              "symbol": "Z",
+              "meaning": "nombre de protons"
+            }
+          ],
+          "tex": "N = A-Z"
+        },
+        {
+          "label": "Charge et nombre d’électrons",
+          "expression": "q = Z − Nₑ ; Nₑ = Z − q",
+          "conditions": "q est le nombre algébrique de charges élémentaires de l’atome ou de l’ion, pas une charge exprimée en coulombs. Le noyau ne change pas dans ce bilan électronique.",
+          "symbols": [
+            {
+              "symbol": "q",
+              "meaning": "charge relative entière : +1 pour Na⁺, −1 pour Cl⁻"
+            },
+            {
+              "symbol": "Z",
+              "meaning": "nombre de protons"
+            },
+            {
+              "symbol": "Nₑ",
+              "meaning": "nombre d’électrons"
+            }
+          ],
+          "tex": "\\begin{aligned}q &= Z-N_{\\mathrm e} \\\\ N_{\\mathrm e} &= Z-q\\end{aligned}"
+        },
+        {
+          "label": "Moyenne isotopique",
+          "expression": "m moyenne = Σ(fᵢmᵢ) ; Σfᵢ = 1",
+          "conditions": "Les fractions fᵢ sont des proportions d’atomes, pas des fractions massiques. Utiliser les masses isotopiques fournies ; les nombres de masse A ne sont qu’une approximation annoncée.",
+          "symbols": [
+            {
+              "symbol": "fᵢ",
+              "meaning": "fraction d’atomes de l’isotope i, sans unité"
+            },
+            {
+              "symbol": "mᵢ, m moyenne",
+              "meaning": "masses isotopiques et masse moyenne, dans une même unité, par exemple u"
+            }
+          ],
+          "tex": "\\begin{aligned}m_{\\text{moyenne}} &= \\sum_i f_i m_i \\\\ \\sum_i f_i &= 1\\end{aligned}"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "numeric",
+          "question": "L’isotope carbone 12 possède Z = 6 et A = 12. Combien de neutrons contient son noyau ?",
+          "answer": 6,
+          "unit": "neutrons",
+          "tolerance": 1e-9,
+          "hints": [
+            "Le nombre de masse compte protons et neutrons."
+          ],
+          "solution": [
+            "N = A − Z = 12 − 6 = 6."
+          ],
+          "difficulty": 1,
+          "id": "c-atome-1"
+        },
+        {
+          "kind": "numeric",
+          "question": "L’ion Na⁺ a Z = 11. Combien possède-t-il d’électrons ?",
+          "answer": 10,
+          "unit": "électrons",
+          "tolerance": 1e-9,
+          "hints": [
+            "Charge positive : électrons perdus ; charge négative : électrons gagnés."
+          ],
+          "solution": [
+            "Nombre d’électrons = Z − charge algébrique = 11 − (1) = 10."
+          ],
+          "difficulty": 2,
+          "id": "c-atome-2"
+        },
+        {
+          "kind": "numeric",
+          "question": "Un échantillon de carbone contient 10 % d’atomes de masse 12 u et 90 % d’atomes de masse 13 u. Quelle est sa masse atomique moyenne en u ? Utilise les masses indiquées.",
+          "answer": 12.9,
+          "unit": "u",
+          "tolerance": 1.29e-9,
+          "hints": [
+            "Fais une moyenne pondérée par les proportions d’atomes."
+          ],
+          "solution": [
+            "Moyenne = (10 × 12 + 90 × 13)/100 = 12,9 u."
+          ],
+          "difficulty": 3,
+          "id": "c-atome-3"
+        }
+      ]
+    },
+    {
+      "id": "c-periodique",
+      "title": "Lire le tableau périodique",
+      "czech": "Periodická soustava prvků",
+      "cycle": "lower",
+      "domain": "Structure de la matière",
+      "summary": "Utiliser groupes et périodes pour relier la structure électronique aux ressemblances entre éléments.",
+      "prerequisites": [
+        "c-atome"
+      ],
+      "objectives": [
+        "Repérer groupes et périodes.",
+        "Relier famille et électrons de valence.",
+        "Formuler une tendance avec ses limites."
+      ],
+      "vocabulary": [
+        {
+          "fr": "groupe",
+          "cs": "skupina"
+        },
+        {
+          "fr": "période",
+          "cs": "perioda"
+        },
+        {
+          "fr": "électrons de valence",
+          "cs": "valenční elektrony"
+        },
+        {
+          "fr": "halogènes",
+          "cs": "halogeny"
+        }
+      ],
+      "intro": "Utiliser groupes et périodes pour relier la structure électronique aux ressemblances entre éléments.",
+      "lesson": [
+        {
+          "title": "Se repérer dans le tableau",
+          "body": "Les éléments sont classés par Z croissant. Les lignes sont les périodes et les colonnes les groupes. Les éléments d’un groupe possèdent souvent une organisation externe voisine, ce qui aide à prévoir leurs comportements."
+        },
+        {
+          "title": "Relier famille et couche externe",
+          "body": "Les alcalins du groupe 1, sauf la place particulière de l’hydrogène, possèdent un électron de valence. Les halogènes du groupe 17 en possèdent sept dans le modèle scolaire. Les gaz nobles ont une couche externe complète.",
+          "pitfall": "Un groupe ne rassemble pas des isotopes : les éléments ont des Z différents."
+        },
+        {
+          "title": "Lire des tendances, pas des certitudes",
+          "body": "Le rayon atomique augmente généralement en descendant un groupe et diminue globalement à travers une période. L’électronégativité suit globalement la tendance opposée. Les configurations électroniques introduisent des exceptions : annoncer le contexte de la comparaison."
+        },
+        {
+          "title": "Appliquer la démarche",
+          "body": "Identifier les espèces et les données, choisir le modèle adapté, puis justifier la réponse avec ses conditions.",
+          "example": {
+            "question": "Pourquoi Na et K ont-ils des propriétés communes sans être le même élément ?",
+            "steps": [
+              "Repérer Na et K dans la même colonne, le groupe 1.",
+              "Identifier leur électron de valence unique dans le modèle usuel.",
+              "Conclure à une tendance commune à former des cations +1, tout en rappelant leurs Z et nombres de couches différents."
+            ],
+            "answer": "Même famille et structure externe voisine ; éléments distincts."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Pourquoi Na et K ont-ils des propriétés communes sans être le même élément ?",
+        "steps": [
+          "Repérer Na et K dans la même colonne, le groupe 1.",
+          "Identifier leur électron de valence unique dans le modèle usuel.",
+          "Conclure à une tendance commune à former des cations +1, tout en rappelant leurs Z et nombres de couches différents."
+        ],
+        "answer": "Même famille et structure externe voisine ; éléments distincts."
+      },
+      "takeaway": "Le groupe renseigne sur les électrons externes ; une tendance périodique ne remplace pas l’étude du cas précis.",
+      "formulas": [],
+      "exercises": [
+        {
+          "kind": "choice",
+          "question": "Quel critère ordonne les éléments dans le tableau périodique moderne ?",
+          "choices": [
+            "La masse de chaque échantillon",
+            "L’ordre alphabétique",
+            "Le nombre de neutrons uniquement",
+            "Le numéro atomique croissant"
+          ],
+          "answer": "Le numéro atomique croissant",
+          "hints": [
+            "Le critère identifie le noyau de l’élément."
+          ],
+          "solution": [
+            "Le numéro atomique Z est le nombre de protons."
+          ],
+          "difficulty": 1,
+          "id": "c-periodique-1"
+        },
+        {
+          "kind": "choice",
+          "question": "Pourquoi sodium et potassium présentent-ils des ressemblances chimiques ?",
+          "choices": [
+            "Ils ont le même nombre de protons",
+            "Ils ont la même masse atomique",
+            "Ils sont des isotopes du même élément",
+            "Leur couche externe possède un électron de valence"
+          ],
+          "answer": "Leur couche externe possède un électron de valence",
+          "hints": [
+            "Ils appartiennent au groupe 1."
+          ],
+          "solution": [
+            "Leur structure électronique externe explique leur tendance à former des cations de charge +1."
+          ],
+          "difficulty": 2,
+          "id": "c-periodique-2"
+        },
+        {
+          "kind": "choice",
+          "question": "De Na à Cl dans la même période, comment évolue généralement le rayon atomique ?",
+          "choices": [
+            "Il augmente toujours",
+            "Il reste identique",
+            "Il devient nul",
+            "Il diminue"
+          ],
+          "answer": "Il diminue",
+          "hints": [
+            "L’attraction nucléaire augmente sans ajouter une nouvelle couche occupée."
+          ],
+          "solution": [
+            "La charge nucléaire effective augmente globalement à travers la période, ce qui contracte les atomes."
+          ],
+          "difficulty": 3,
+          "id": "c-periodique-3"
+        }
+      ]
+    },
+    {
+      "id": "c-liaisons",
+      "title": "Liaisons, forme et polarité",
+      "czech": "Chemická vazba, tvar a polarita",
+      "cycle": "upper",
+      "domain": "Structure et propriétés",
+      "summary": "Relier électrons de valence, organisation des liaisons et propriétés d’une substance.",
+      "prerequisites": [
+        "c-periodique"
+      ],
+      "objectives": [
+        "Distinguer réseau ionique et molécule.",
+        "Identifier un doublet liant.",
+        "Combiner polarité des liaisons et géométrie."
+      ],
+      "vocabulary": [
+        {
+          "fr": "liaison covalente",
+          "cs": "kovalentní vazba"
+        },
+        {
+          "fr": "liaison ionique",
+          "cs": "iontová vazba"
+        },
+        {
+          "fr": "électronégativité",
+          "cs": "elektronegativita"
+        },
+        {
+          "fr": "liaison hydrogène",
+          "cs": "vodíková vazba"
+        }
+      ],
+      "intro": "Relier électrons de valence, organisation des liaisons et propriétés d’une substance.",
+      "lesson": [
+        {
+          "title": "Partager ou organiser des charges",
+          "body": "Une liaison covalente simple représente une paire d’électrons partagée. Dans un cristal ionique comme NaCl, des cations et des anions forment un réseau : NaCl exprime un rapport d’ions, pas une molécule isolée.",
+          "pitfall": "La règle de l’octet est un modèle utile pour de nombreuses espèces simples, avec des exceptions."
+        },
+        {
+          "title": "Combiner liaison et forme",
+          "body": "Une différence d’électronégativité rend une liaison polaire. La polarité d’une molécule dépend aussi de sa géométrie : les dipôles peuvent s’additionner ou se compenser. CO₂ linéaire est globalement apolaire ; H₂O coudée est polaire."
+        },
+        {
+          "title": "Distinguer les interactions",
+          "body": "Les attractions entre molécules ne sont pas les liaisons qui unissent les atomes dans une molécule. Les liaisons hydrogène contribuent aux propriétés de l’eau. Conduire un courant exige des porteurs de charge mobiles.",
+          "pitfall": "Faire bouillir de l’eau ne la décompose pas en H₂ et O₂."
+        },
+        {
+          "title": "Appliquer la démarche",
+          "body": "Identifier les espèces et les données, choisir le modèle adapté, puis justifier la réponse avec ses conditions.",
+          "example": {
+            "question": "CO₂ et H₂O possèdent des liaisons polaires. Sont-elles toutes deux des molécules polaires ?",
+            "steps": [
+              "Repérer le dipôle de chacune des liaisons.",
+              "Utiliser la géométrie : CO₂ est linéaire et symétrique ; H₂O est coudée.",
+              "Additionner qualitativement les dipôles : ils se compensent dans CO₂, mais pas dans H₂O."
+            ],
+            "answer": "CO₂ est globalement apolaire ; H₂O est polaire."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "CO₂ et H₂O possèdent des liaisons polaires. Sont-elles toutes deux des molécules polaires ?",
+        "steps": [
+          "Repérer le dipôle de chacune des liaisons.",
+          "Utiliser la géométrie : CO₂ est linéaire et symétrique ; H₂O est coudée.",
+          "Additionner qualitativement les dipôles : ils se compensent dans CO₂, mais pas dans H₂O."
+        ],
+        "answer": "CO₂ est globalement apolaire ; H₂O est polaire."
+      },
+      "takeaway": "Une molécule polaire exige une répartition des charges non compensée par sa géométrie.",
+      "formulas": [],
+      "exercises": [
+        {
+          "kind": "choice",
+          "question": "Dans le modèle de Lewis, que partage une liaison covalente simple ?",
+          "choices": [
+            "Deux noyaux complets",
+            "Un proton",
+            "Une paire de neutrons",
+            "Une paire d’électrons"
+          ],
+          "answer": "Une paire d’électrons",
+          "hints": [
+            "La liaison concerne les électrons de valence."
+          ],
+          "solution": [
+            "Une liaison simple correspond à un doublet liant partagé entre deux atomes."
+          ],
+          "difficulty": 1,
+          "id": "c-liaisons-1"
+        },
+        {
+          "kind": "choice",
+          "question": "Pourquoi la molécule d’eau est-elle polaire ?",
+          "choices": [
+            "Toute molécule contenant H est apolaire",
+            "Ses électrons sont absents",
+            "Les deux liaisons s’annulent exactement sur une ligne",
+            "Les liaisons O–H sont polaires et la géométrie est coudée"
+          ],
+          "answer": "Les liaisons O–H sont polaires et la géométrie est coudée",
+          "hints": [
+            "Combine polarité des liaisons et forme moléculaire."
+          ],
+          "solution": [
+            "Les moments dipolaires des liaisons O–H ne se compensent pas dans la géométrie coudée."
+          ],
+          "difficulty": 2,
+          "id": "c-liaisons-2"
+        },
+        {
+          "kind": "choice",
+          "question": "Pourquoi NaCl solide conduit-il mal le courant, alors que NaCl fondu le conduit ?",
+          "choices": [
+            "Les électrons sont créés par la fusion",
+            "Les noyaux disparaissent",
+            "Le liquide ne contient plus de charges",
+            "Les ions deviennent mobiles dans le liquide"
+          ],
+          "answer": "Les ions deviennent mobiles dans le liquide",
+          "hints": [
+            "Conduire exige des porteurs de charge mobiles."
+          ],
+          "solution": [
+            "Les ions sont fixés dans le cristal et se déplacent dans le liquide fondu."
+          ],
+          "difficulty": 3,
+          "id": "c-liaisons-3"
+        }
+      ]
+    },
+    {
+      "id": "c-reactions",
+      "title": "Réactions et conservation",
+      "czech": "Chemické reakce a zákony zachování",
+      "cycle": "lower",
+      "domain": "Transformations chimiques",
+      "summary": "Équilibrer un bilan et relier ses coefficients aux quantités de réactifs et de produits.",
+      "prerequisites": [
+        "c-atome",
+        "c-matiere"
+      ],
+      "objectives": [
+        "Conserver chaque type d’atome.",
+        "Distinguer coefficient et indice.",
+        "Repérer le réactif limitant."
+      ],
+      "vocabulary": [
+        {
+          "fr": "réactif",
+          "cs": "reaktant"
+        },
+        {
+          "fr": "produit",
+          "cs": "produkt"
+        },
+        {
+          "fr": "équation chimique",
+          "cs": "chemická rovnice"
+        },
+        {
+          "fr": "réactif limitant",
+          "cs": "limitující reaktant"
+        }
+      ],
+      "intro": "Équilibrer un bilan et relier ses coefficients aux quantités de réactifs et de produits.",
+      "lesson": [
+        {
+          "title": "Décrire une transformation",
+          "body": "Une réaction chimique réorganise les atomes des réactifs en produits. Les espèces changent, mais chaque type d’atome et la charge totale se conservent. Dans un système fermé, la masse totale se conserve aussi.",
+          "formula_refs": [
+            "Conservation de masse"
+          ]
+        },
+        {
+          "title": "Équilibrer les coefficients",
+          "body": "On change les coefficients placés devant les formules, jamais les indices dans une formule. Dans 2 H₂ + O₂ → 2 H₂O, on compte quatre H et deux O de chaque côté.",
+          "pitfall": "Modifier H₂O en H₂O₂ change l’espèce : ce n’est pas équilibrer une équation.",
+          "formula": "2 H₂ + O₂ → 2 H₂O",
+          "formula_refs": [
+            "Équation équilibrée de référence"
+          ],
+          "formula_tex": "2\\,\\mathrm{H_2}+\\mathrm{O_2}\\longrightarrow2\\,\\mathrm{H_2O}"
+        },
+        {
+          "title": "Repérer ce qui s’épuise",
+          "body": "Les coefficients expriment des rapports d’entités ou de moles, pas des rapports de masses. Le réactif limitant est celui qui permet le plus petit avancement. Les autres peuvent rester en excès.",
+          "pitfall": "Un bilan théorique de réaction ne constitue pas une consigne d’expérience.",
+          "formula_refs": [
+            "Réactif limitant et produit formé"
+          ]
+        },
+        {
+          "title": "Appliquer la démarche",
+          "body": "Identifier les espèces et les données, choisir le modèle adapté, puis justifier la réponse avec ses conditions.",
+          "example": {
+            "question": "Pour 2 H₂ + O₂ → 2 H₂O, on dispose de 3 mol de H₂ et 1 mol de O₂. Quelle quantité maximale d’eau obtient-on ?",
+            "steps": [
+              "Comparer n/coefficient : 3/2 = 1,5 pour H₂ et 1/1 = 1 pour O₂.",
+              "Choisir le plus petit rapport : O₂ est limitant et l’avancement maximal vaut 1 mol.",
+              "Multiplier par le coefficient de H₂O : 2 × 1 = 2 mol. Il reste 1 mol de H₂."
+            ],
+            "answer": "2 mol de H₂O au maximum."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Pour 2 H₂ + O₂ → 2 H₂O, on dispose de 3 mol de H₂ et 1 mol de O₂. Quelle quantité maximale d’eau obtient-on ?",
+        "steps": [
+          "Comparer n/coefficient : 3/2 = 1,5 pour H₂ et 1/1 = 1 pour O₂.",
+          "Choisir le plus petit rapport : O₂ est limitant et l’avancement maximal vaut 1 mol.",
+          "Multiplier par le coefficient de H₂O : 2 × 1 = 2 mol. Il reste 1 mol de H₂."
+        ],
+        "answer": "2 mol de H₂O au maximum."
+      },
+      "takeaway": "Équilibrer les atomes avant de comparer les quantités ; le réactif limitant fixe le maximum théorique.",
+      "formulas": [
+        {
+          "label": "Conservation de masse",
+          "expression": "m totale avant = m totale après",
+          "conditions": "Réaction chimique dans un système fermé, sans perte ni apport de matière.",
+          "symbols": [
+            {
+              "symbol": "m",
+              "meaning": "masse totale du système"
+            }
+          ],
+          "tex": "m_{\\text{totale avant}} = m_{\\text{totale après}}"
+        },
+        {
+          "label": "Équation équilibrée de référence",
+          "expression": "2 H₂ + O₂ → 2 H₂O",
+          "conditions": "Ce bilan conserve quatre atomes H et deux atomes O. Les coefficients multiplient les formules entières ; les indices des molécules ne changent pas.",
+          "symbols": [
+            {
+              "symbol": "H₂, O₂, H₂O",
+              "meaning": "dihydrogène, dioxygène et eau"
+            },
+            {
+              "symbol": "2, 1, 2",
+              "meaning": "rapports d’entités ou de quantités de matière, pas de masses"
+            }
+          ],
+          "tex": "2\\,\\mathrm{H_2}+\\mathrm{O_2}\\longrightarrow 2\\,\\mathrm{H_2O}"
+        },
+        {
+          "label": "Réactif limitant et produit formé",
+          "expression": "ξ max = min(nᵢ initial/νᵢ) ; n produit formé = ν produit × ξ max",
+          "conditions": "Réaction unique menée à son avancement maximal théorique, sans réaction secondaire ; les νᵢ sont les coefficients positifs des réactifs. La seconde relation compte la quantité nouvellement formée.",
+          "symbols": [
+            {
+              "symbol": "ξ max",
+              "meaning": "avancement maximal, en mol"
+            },
+            {
+              "symbol": "nᵢ initial",
+              "meaning": "quantité initiale du réactif i, en mol"
+            },
+            {
+              "symbol": "νᵢ, ν produit",
+              "meaning": "coefficients stœchiométriques positifs, sans unité"
+            }
+          ],
+          "tex": "\\begin{aligned}\\xi_{\\max} &= \\min_i\\left(\\frac{n_{i,\\text{initial}}}{\\nu_i}\\right) \\\\ n_{\\text{produit formé}} &= \\nu_{\\text{produit}}\\,\\xi_{\\max}\\end{aligned}"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "numeric",
+          "question": "Dans un système fermé, une réaction transforme entièrement 10 g d’un réactif et 5 g d’un autre. Quelle masse totale de produits obtient-on ?",
+          "answer": 15,
+          "unit": "g",
+          "tolerance": 1.5e-9,
+          "hints": [
+            "La masse totale se conserve si aucune matière ne s’échappe."
+          ],
+          "solution": [
+            "Masse des produits = 10 + 5 = 15 g."
+          ],
+          "difficulty": 1,
+          "id": "c-reactions-1"
+        },
+        {
+          "kind": "numeric",
+          "question": "Pour le bilan 2 H₂ + O₂ → 2 H₂O, 1 mol de O₂ réagissent avec assez de H₂. Quelle quantité de H₂O est formée ?",
+          "answer": 2,
+          "unit": "mol",
+          "tolerance": 1e-9,
+          "hints": [
+            "Un coefficient donne un rapport de quantités de matière."
+          ],
+          "solution": [
+            "1 mol de O₂ donne 2 mol de H₂O ; n(H₂O) = 2 × 1 = 2 mol."
+          ],
+          "difficulty": 2,
+          "id": "c-reactions-2"
+        },
+        {
+          "kind": "numeric",
+          "question": "Pour 2 H₂ + O₂ → 2 H₂O, on dispose de 2 mol de H₂ et 1 mol de O₂. Quelle quantité maximale de H₂O peut se former ? Bilan théorique, sans expérience.",
+          "answer": 2,
+          "unit": "mol",
+          "tolerance": 1e-9,
+          "hints": [
+            "Compare n(H₂)/2 et n(O₂)/1 pour identifier le réactif limitant."
+          ],
+          "solution": [
+            "Avancement maximal = min(2/2 ; 1) = 1 mol.",
+            "n(H₂O) = 2 × avancement = 2 mol."
+          ],
+          "difficulty": 3,
+          "id": "c-reactions-3"
+        }
+      ]
+    },
+    {
+      "id": "c-mole",
+      "title": "Mole et masse molaire",
+      "czech": "Látkové množství a molární hmotnost",
+      "cycle": "upper",
+      "domain": "Quantifier la matière",
+      "summary": "Passer d’une masse à une quantité de matière, puis au nombre d’entités adaptées à la substance.",
+      "prerequisites": [
+        "c-atome",
+        "c-reactions"
+      ],
+      "objectives": [
+        "Utiliser n = m/M.",
+        "Choisir l’entité comptée.",
+        "Contrôler les unités et l’ordre de grandeur."
+      ],
+      "vocabulary": [
+        {
+          "fr": "quantité de matière",
+          "cs": "látkové množství"
+        },
+        {
+          "fr": "masse molaire",
+          "cs": "molární hmotnost"
+        },
+        {
+          "fr": "constante d’Avogadro",
+          "cs": "Avogadrova konstanta"
+        },
+        {
+          "fr": "molécule",
+          "cs": "molekula"
+        }
+      ],
+      "intro": "Passer d’une masse à une quantité de matière, puis au nombre d’entités adaptées à la substance.",
+      "lesson": [
+        {
+          "title": "Préciser ce que l’on compte",
+          "body": "La mole est une unité de quantité de matière. Une mole contient exactement 6,02214076 × 10²³ entités spécifiées. Ces entités peuvent être des atomes, des molécules, des ions ou des entités formulaires.",
+          "pitfall": "Pour un solide ionique NaCl, on compte des entités formulaires, pas des molécules isolées."
+        },
+        {
+          "title": "Relier masse et mole",
+          "body": "La masse molaire M est la masse par mole d’entités. Avec m en g et M en g/mol, n = m/M s’exprime en mol. Une masse molaire de composé se calcule en additionnant les masses molaires atomiques selon les indices.",
+          "pitfall": "Une mole n’est ni un gramme, ni une masse identique pour toutes les espèces.",
+          "formula": "n = m/M",
+          "formula_refs": [
+            "Masse et quantité"
+          ],
+          "formula_tex": "n=\\frac mM"
+        },
+        {
+          "title": "Contrôler le résultat",
+          "body": "Le nombre d’entités est N = nNₐ. Une constante arrondie doit être annoncée dans l’énoncé. Vérifie que la quantité d’entités est très grande même pour un petit échantillon macroscopique.",
+          "pitfall": "Distingue N, un nombre d’entités sans unité, de n, exprimé en mol."
+        },
+        {
+          "title": "Appliquer la démarche",
+          "body": "Identifier les espèces et les données, choisir le modèle adapté, puis justifier la réponse avec ses conditions.",
+          "example": {
+            "question": "Quelle quantité de matière correspond à 9,0 g d’eau avec M(H₂O) = 18,0 g/mol ?",
+            "steps": [
+              "Identifier m = 9,0 g et M = 18,0 g/mol.",
+              "Appliquer n = m/M avec ces unités compatibles.",
+              "Calculer 9,0/18,0 = 0,50 ; le quotient g/(g/mol) donne des mol."
+            ],
+            "answer": "n = 0,50 mol de molécules H₂O."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Quelle quantité de matière correspond à 9,0 g d’eau avec M(H₂O) = 18,0 g/mol ?",
+        "steps": [
+          "Identifier m = 9,0 g et M = 18,0 g/mol.",
+          "Appliquer n = m/M avec ces unités compatibles.",
+          "Calculer 9,0/18,0 = 0,50 ; le quotient g/(g/mol) donne des mol."
+        ],
+        "answer": "n = 0,50 mol de molécules H₂O."
+      },
+      "takeaway": "Choisir l’entité, puis utiliser une relation entre masse, quantité et nombre d’entités.",
+      "formulas": [
+        {
+          "label": "Masse et quantité",
+          "expression": "n = m/M",
+          "conditions": "La masse m et la masse molaire M doivent utiliser la même unité de masse.",
+          "symbols": [
+            {
+              "symbol": "n",
+              "meaning": "quantité en mol"
+            },
+            {
+              "symbol": "m",
+              "meaning": "masse en g"
+            },
+            {
+              "symbol": "M",
+              "meaning": "masse molaire en g/mol"
+            }
+          ],
+          "tex": "n = \\frac{m}{M}"
+        },
+        {
+          "label": "Nombre d’entités",
+          "expression": "N = nNₐ",
+          "conditions": "L’entité comptée est précisée et la valeur de Nₐ est annoncée.",
+          "symbols": [
+            {
+              "symbol": "N",
+              "meaning": "nombre d’entités"
+            },
+            {
+              "symbol": "Nₐ",
+              "meaning": "constante d’Avogadro, en mol⁻¹"
+            }
+          ],
+          "tex": "N = nN_{\\mathrm A}"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "numeric",
+          "question": "Un échantillon de eau (H₂O) a une masse m = 9 g. Avec M = 18 g/mol, calcule sa quantité de matière.",
+          "answer": 0.5,
+          "unit": "mol",
+          "tolerance": 1e-9,
+          "hints": [
+            "Utilise n = m/M avec des unités compatibles."
+          ],
+          "solution": [
+            "n = 9/18 = 0,5 mol."
+          ],
+          "difficulty": 1,
+          "id": "c-mole-1"
+        },
+        {
+          "kind": "numeric",
+          "question": "Quelle masse de eau (H₂O) correspond à n = 0,25 mol ? Prends M = 18 g/mol.",
+          "answer": 4.5,
+          "unit": "g",
+          "tolerance": 1e-9,
+          "hints": [
+            "Isole la masse dans n = m/M."
+          ],
+          "solution": [
+            "m = nM = 0,25 × 18 = 4,5 g."
+          ],
+          "difficulty": 2,
+          "id": "c-mole-2"
+        },
+        {
+          "kind": "numeric",
+          "question": "Un échantillon contient n = 0,1 mol de eau (H₂O). Avec Nₐ = 6,022 × 10²³ mol⁻¹, combien de molécules contient-il ? Une notation comme 1e23 est acceptée.",
+          "answer": 6.022000000000001e+22,
+          "unit": "molécules",
+          "tolerance": 6022000000000.001,
+          "hints": [
+            "Le nombre d’entités vaut n fois la constante d’Avogadro."
+          ],
+          "solution": [
+            "N = nNₐ = 0,1 × 6,022 × 10²³ = 6,022e+22 molécules."
+          ],
+          "difficulty": 3,
+          "id": "c-mole-3"
+        }
+      ]
+    },
+    {
+      "id": "c-solutions",
+      "title": "Solutions, concentration et dilution",
+      "czech": "Roztoky, koncentrace a ředění",
+      "cycle": "upper",
+      "domain": "Quantifier la matière",
+      "summary": "Distinguer quantité de soluté, volume final et concentration, puis décrire une dilution sans réaction.",
+      "prerequisites": [
+        "c-mole",
+        "c-matiere"
+      ],
+      "objectives": [
+        "Calculer une fraction massique.",
+        "Utiliser la concentration molaire.",
+        "Appliquer la conservation du soluté en dilution."
+      ],
+      "vocabulary": [
+        {
+          "fr": "soluté",
+          "cs": "rozpuštěná látka"
+        },
+        {
+          "fr": "solvant",
+          "cs": "rozpouštědlo"
+        },
+        {
+          "fr": "concentration",
+          "cs": "koncentrace"
+        },
+        {
+          "fr": "dilution",
+          "cs": "ředění"
+        }
+      ],
+      "intro": "Distinguer quantité de soluté, volume final et concentration, puis décrire une dilution sans réaction.",
+      "lesson": [
+        {
+          "title": "Identifier soluté et solution",
+          "body": "Le soluté est l’espèce dissoute ; le solvant est le milieu qui la dissout. La masse de solution inclut soluté et solvant. La fraction massique compare la masse de soluté à la masse totale.",
+          "pitfall": "10 g de sel dans 100 g d’eau donnent 110 g de solution, pas 100 g.",
+          "formula": "w = m soluté / m solution",
+          "formula_refs": [
+            "Fraction et pourcentage massiques"
+          ],
+          "formula_tex": "w=\\frac{m_{\\text{soluté}}}{m_{\\text{solution}}}"
+        },
+        {
+          "title": "Relier quantité et volume final",
+          "body": "La concentration molaire vaut c = n/V. Le volume est celui de la solution finale, généralement exprimé en L avec c en mol/L. La concentration massique, exprimée en g/L, est une autre grandeur.",
+          "pitfall": "Ne confonds pas g/L et mol/L ; la masse molaire permet de passer de l’une à l’autre.",
+          "formula": "c = n/V",
+          "formula_refs": [
+            "Concentration molaire"
+          ],
+          "formula_tex": "c=\\frac nV"
+        },
+        {
+          "title": "Suivre une dilution",
+          "body": "Diluer ajoute du solvant et diminue la concentration. Sans réaction ni perte, la quantité de soluté se conserve : c₁V₁ = c₂V₂. On emploie des volumes dans une même unité.",
+          "pitfall": "Le volume final inclut le volume initial ; ce n’est pas seulement le volume de solvant ajouté.",
+          "formula_refs": [
+            "Dilution"
+          ]
+        },
+        {
+          "title": "Appliquer la démarche",
+          "body": "Identifier les espèces et les données, choisir le modèle adapté, puis justifier la réponse avec ses conditions.",
+          "example": {
+            "question": "Une solution à 0,40 mol/L, de volume 25 mL, est diluée jusqu’à 100 mL, sans réaction ni perte de soluté. Quelle est la concentration finale ?",
+            "steps": [
+              "Reconnaître que le soluté est conservé : c₁V₁ = c₂V₂.",
+              "Isoler c₂ = c₁V₁/V₂ ; les deux volumes sont en mL.",
+              "Calculer 0,40 × 25/100 = 0,10 mol/L et vérifier que la concentration a diminué."
+            ],
+            "answer": "c₂ = 0,10 mol/L."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Une solution à 0,40 mol/L, de volume 25 mL, est diluée jusqu’à 100 mL, sans réaction ni perte de soluté. Quelle est la concentration finale ?",
+        "steps": [
+          "Reconnaître que le soluté est conservé : c₁V₁ = c₂V₂.",
+          "Isoler c₂ = c₁V₁/V₂ ; les deux volumes sont en mL.",
+          "Calculer 0,40 × 25/100 = 0,10 mol/L et vérifier que la concentration a diminué."
+        ],
+        "answer": "c₂ = 0,10 mol/L."
+      },
+      "takeaway": "Une concentration compare une quantité au volume final ; diluer conserve le soluté, pas la concentration.",
+      "formulas": [
+        {
+          "label": "Concentration molaire",
+          "expression": "c = n/V",
+          "conditions": "Volume final de solution ; c en mol/L si n est en mol et V en L.",
+          "symbols": [
+            {
+              "symbol": "c",
+              "meaning": "concentration molaire"
+            },
+            {
+              "symbol": "n",
+              "meaning": "quantité de soluté"
+            },
+            {
+              "symbol": "V",
+              "meaning": "volume de solution"
+            }
+          ],
+          "tex": "c = \\frac{n}{V}"
+        },
+        {
+          "label": "Dilution",
+          "expression": "c₁V₁ = c₂V₂",
+          "conditions": "Même soluté, sans réaction ni perte ; volumes exprimés dans la même unité.",
+          "symbols": [
+            {
+              "symbol": "1, 2",
+              "meaning": "états initial et final"
+            }
+          ],
+          "tex": "c_1V_1 = c_2V_2"
+        },
+        {
+          "label": "Fraction et pourcentage massiques",
+          "expression": "w = m soluté / m solution ; pourcentage massique = 100w",
+          "conditions": "La masse totale de solution est non nulle et comprend soluté et solvant. Les deux masses sont exprimées dans une même unité.",
+          "symbols": [
+            {
+              "symbol": "w",
+              "meaning": "fraction massique, sans unité, entre 0 et 1"
+            },
+            {
+              "symbol": "m soluté, m solution",
+              "meaning": "masse du soluté et masse totale de la solution"
+            }
+          ],
+          "tex": "\\begin{aligned}w &= \\frac{m_{\\text{soluté}}}{m_{\\text{solution}}} \\\\ \\text{Pourcentage massique} &= 100w\\end{aligned}"
+        },
+        {
+          "label": "Concentration massique",
+          "expression": "cₘ = m soluté / V solution",
+          "conditions": "Le volume est celui de la solution finale, non celui du solvant avant dissolution ; V > 0.",
+          "symbols": [
+            {
+              "symbol": "cₘ",
+              "meaning": "concentration massique, par exemple en g/L"
+            },
+            {
+              "symbol": "m soluté",
+              "meaning": "masse de soluté, par exemple en g"
+            },
+            {
+              "symbol": "V solution",
+              "meaning": "volume final, par exemple en L"
+            }
+          ],
+          "tex": "c_{\\mathrm m} = \\frac{m_{\\text{soluté}}}{V_{\\text{solution}}}"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "numeric",
+          "question": "Une solution de masse totale 100 g contient 5 g de soluté. Quel est son pourcentage massique de soluté ?",
+          "answer": 5,
+          "unit": "%",
+          "tolerance": 1e-9,
+          "hints": [
+            "La masse au dénominateur est celle de toute la solution."
+          ],
+          "solution": [
+            "Pourcentage = 5/100 × 100 = 5 %."
+          ],
+          "difficulty": 1,
+          "id": "c-solutions-1"
+        },
+        {
+          "kind": "numeric",
+          "question": "Une solution contient n = 0,01 mol de soluté dans un volume final V = 100 mL. Calcule sa concentration en mol/L.",
+          "answer": 0.1,
+          "unit": "mol/L",
+          "tolerance": 1e-9,
+          "hints": [
+            "Convertis les mL en L, puis utilise c = n/V."
+          ],
+          "solution": [
+            "V = 0,1 L ; c = 0,01/0,1 = 0,1 mol/L."
+          ],
+          "difficulty": 2,
+          "id": "c-solutions-2"
+        },
+        {
+          "kind": "numeric",
+          "question": "Une solution de concentration c₁ = 0,2 mol/L et de volume V₁ = 10 mL est diluée jusqu’au volume final V₂ = 20 mL, sans réaction ni perte de soluté. Quelle est c₂ ?",
+          "answer": 0.1,
+          "unit": "mol/L",
+          "tolerance": 1e-9,
+          "hints": [
+            "La quantité de soluté reste constante : c₁V₁ = c₂V₂."
+          ],
+          "solution": [
+            "c₂ = c₁V₁/V₂ = 0,2 × 10/20 = 0,1 mol/L."
+          ],
+          "difficulty": 3,
+          "id": "c-solutions-3"
+        }
+      ]
+    },
+    {
+      "id": "c-acides-bases",
+      "title": "Acides, bases et pH",
+      "czech": "Kyseliny, zásady a pH",
+      "cycle": "upper",
+      "domain": "Transformations chimiques",
+      "summary": "Décrire un transfert de proton et interpréter un pH avec les hypothèses du modèle utilisé.",
+      "prerequisites": [
+        "c-solutions"
+      ],
+      "objectives": [
+        "Distinguer acide et base de Brønsted.",
+        "Interpréter l’échelle logarithmique du pH.",
+        "Relier équivalence et coefficients du bilan."
+      ],
+      "vocabulary": [
+        {
+          "fr": "acide",
+          "cs": "kyselina"
+        },
+        {
+          "fr": "base",
+          "cs": "zásada"
+        },
+        {
+          "fr": "proton",
+          "cs": "proton"
+        },
+        {
+          "fr": "neutralisation",
+          "cs": "neutralizace"
+        }
+      ],
+      "intro": "Décrire un transfert de proton et interpréter un pH avec les hypothèses du modèle utilisé.",
+      "lesson": [
+        {
+          "title": "Suivre un proton",
+          "body": "Un acide de Brønsted peut céder un proton H⁺ ; une base peut en capter un. En solution aqueuse, on représente habituellement le proton par H₃O⁺. Deux espèces qui diffèrent d’un proton forment un couple acide-base."
+        },
+        {
+          "title": "Lire une échelle logarithmique",
+          "body": "Dans une solution aqueuse suffisamment diluée, pH ≈ −log₁₀([H₃O⁺]/1 mol/L). Une baisse d’une unité multiplie la concentration en H₃O⁺ par dix. La définition rigoureuse utilise l’activité.",
+          "pitfall": "Une solution neutre a [H₃O⁺] = [OH⁻] ; pH = 7 est le repère usuel à 25 °C, pas à toute température.",
+          "formula": "pH ≈ −log₁₀([H₃O⁺]/1 mol/L)",
+          "formula_refs": [
+            "pH dans le modèle dilué",
+            "Comparer deux pH"
+          ],
+          "formula_tex": "\\mathrm{pH}\\approx-\\log_{10}\\left(\\frac{[\\mathrm{H_3O}^{+}]}{1\\,\\mathrm{mol}/\\mathrm L}\\right)"
+        },
+        {
+          "title": "Raisonner à l’équivalence",
+          "body": "À l’équivalence, réactifs acide et basique ont été introduits dans les proportions de leur équation. Pour H₃O⁺ + OH⁻ → 2 H₂O, le rapport est 1:1. Le pH à l’équivalence dépend des espèces.",
+          "pitfall": "Ne suppose pas pH = 7 à toute équivalence ni [H₃O⁺] égal à toute concentration initiale d’acide.",
+          "formula_refs": [
+            "Neutralisation ionique",
+            "Équivalence pour la neutralisation 1:1"
+          ]
+        },
+        {
+          "title": "Appliquer la démarche",
+          "body": "Identifier les espèces et les données, choisir le modèle adapté, puis justifier la réponse avec ses conditions.",
+          "example": {
+            "question": "Dans le modèle idéal dilué, une solution a [H₃O⁺] = 1 × 10⁻³ mol/L. Quel est son pH ?",
+            "steps": [
+              "Identifier la concentration en H₃O⁺, déjà en mol/L.",
+              "Appliquer l’approximation pH = −log₁₀(10⁻³).",
+              "Calculer pH = 3 : à 25 °C, cette solution est acide."
+            ],
+            "answer": "pH = 3, grandeur sans unité."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Dans le modèle idéal dilué, une solution a [H₃O⁺] = 1 × 10⁻³ mol/L. Quel est son pH ?",
+        "steps": [
+          "Identifier la concentration en H₃O⁺, déjà en mol/L.",
+          "Appliquer l’approximation pH = −log₁₀(10⁻³).",
+          "Calculer pH = 3 : à 25 °C, cette solution est acide."
+        ],
+        "answer": "pH = 3, grandeur sans unité."
+      },
+      "takeaway": "Le pH est logarithmique ; préciser les espèces et le modèle avant de calculer.",
+      "formulas": [
+        {
+          "label": "pH dans le modèle dilué",
+          "expression": "pH ≈ −log₁₀([H₃O⁺]/1 mol/L)",
+          "conditions": "Solution aqueuse assez diluée pour assimiler activité et concentration.",
+          "symbols": [
+            {
+              "symbol": "[H₃O⁺]",
+              "meaning": "concentration molaire en ions oxonium"
+            }
+          ],
+          "tex": "\\mathrm{pH}\\approx -\\log_{10}\\left(\\frac{[\\mathrm{H_3O}^{+}]}{1\\,\\mathrm{mol}/\\mathrm L}\\right)"
+        },
+        {
+          "label": "Neutralisation ionique",
+          "expression": "H₃O⁺ + OH⁻ → 2 H₂O",
+          "conditions": "Rapport stœchiométrique 1:1 entre les deux ions ; ne décrit pas tous les détails d’un titrage.",
+          "symbols": [
+            {
+              "symbol": "H₃O⁺",
+              "meaning": "ion oxonium, représentant le proton solvaté dans ce bilan aqueux"
+            },
+            {
+              "symbol": "OH⁻",
+              "meaning": "ion hydroxyde"
+            },
+            {
+              "symbol": "H₂O",
+              "meaning": "molécule d’eau ; le coefficient 2 multiplie toute la formule"
+            }
+          ],
+          "tex": "\\mathrm{H_3O}^{+}+\\mathrm{OH}^{-}\\longrightarrow 2\\,\\mathrm{H_2O}"
+        },
+        {
+          "label": "Comparer deux pH",
+          "expression": "[H₃O⁺]₁/[H₃O⁺]₂ ≈ 10^(pH₂ − pH₁)",
+          "conditions": "Même approximation d’une solution aqueuse suffisamment diluée que pour la relation entre pH et concentration ; le rapport est sans unité.",
+          "symbols": [
+            {
+              "symbol": "[H₃O⁺]₁, [H₃O⁺]₂",
+              "meaning": "concentrations positives, dans la même unité"
+            },
+            {
+              "symbol": "pH₁, pH₂",
+              "meaning": "pH des deux solutions, sans unité"
+            }
+          ],
+          "tex": "\\frac{[\\mathrm{H_3O}^{+}]_1}{[\\mathrm{H_3O}^{+}]_2}\\approx 10^{\\mathrm{pH}_2-\\mathrm{pH}_1}"
+        },
+        {
+          "label": "Équivalence pour la neutralisation 1:1",
+          "expression": "c acide × V acide = c base × V base",
+          "conditions": "Uniquement pour le bilan H₃O⁺ + OH⁻ → 2 H₂O avec des concentrations des ions réactifs. Employer la même unité pour les deux volumes ; ne pas généraliser à toute réaction acido-basique.",
+          "symbols": [
+            {
+              "symbol": "c acide, c base",
+              "meaning": "concentrations en H₃O⁺ et OH⁻, dans une même unité"
+            },
+            {
+              "symbol": "V acide, V base",
+              "meaning": "volumes introduits à l’équivalence, dans une même unité"
+            }
+          ],
+          "tex": "c_{\\text{acide}}V_{\\text{acide}} = c_{\\text{base}}V_{\\text{base}}"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "numeric",
+          "question": "Deux solutions diluées ont des pH de 2 et 3. Combien de fois la concentration en H₃O⁺ de la première est-elle plus grande ? Utilise le modèle pH = −log₁₀([H₃O⁺]/1 mol/L).",
+          "answer": 10,
+          "unit": "fois",
+          "tolerance": 1e-9,
+          "hints": [
+            "Une différence de 1 unité de pH correspond à un facteur 10."
+          ],
+          "solution": [
+            "Rapport = 10^(3 − 2) = 10."
+          ],
+          "difficulty": 1,
+          "id": "c-acides-bases-1"
+        },
+        {
+          "kind": "numeric",
+          "question": "Une solution aqueuse diluée possède [H₃O⁺] = 1e-2 mol/L. Dans le modèle idéal, quel est son pH ?",
+          "answer": 2,
+          "unit": "",
+          "tolerance": 1e-9,
+          "hints": [
+            "Le logarithme décimal de 10 puissance −k est −k."
+          ],
+          "solution": [
+            "pH = −log₁₀(10^−2) = 2."
+          ],
+          "difficulty": 2,
+          "id": "c-acides-bases-2"
+        },
+        {
+          "kind": "numeric",
+          "question": "Dans le bilan H₃O⁺ + OH⁻ → 2 H₂O, une solution acide de concentration 0,1 mol/L a un volume de 10 mL. Quel volume de base à 0,1 mol/L est nécessaire à l’équivalence ? Les concentrations sont celles des ions réactifs.",
+          "answer": 10,
+          "unit": "mL",
+          "tolerance": 1e-9,
+          "hints": [
+            "À l’équivalence, les quantités de H₃O⁺ et OH⁻ sont égales."
+          ],
+          "solution": [
+            "c acide × V acide = c base × V base.",
+            "V base = 0,1 × 10/0,1 = 10 mL."
+          ],
+          "difficulty": 3,
+          "id": "c-acides-bases-3"
+        }
+      ]
+    },
+    {
+      "id": "c-redox",
+      "title": "Oxydation, réduction et électrons",
+      "czech": "Oxidace, redukce a elektrony",
+      "cycle": "upper",
+      "domain": "Transformations chimiques",
+      "summary": "Suivre un échange d’électrons et utiliser les nombres d’oxydation comme outil de bilan.",
+      "prerequisites": [
+        "c-atome",
+        "c-reactions"
+      ],
+      "objectives": [
+        "Identifier perte et gain d’électrons.",
+        "Calculer un nombre d’oxydation simple.",
+        "Vérifier la conservation des charges."
+      ],
+      "vocabulary": [
+        {
+          "fr": "oxydation",
+          "cs": "oxidace"
+        },
+        {
+          "fr": "réduction",
+          "cs": "redukce"
+        },
+        {
+          "fr": "oxydant",
+          "cs": "oxidační činidlo"
+        },
+        {
+          "fr": "nombre d’oxydation",
+          "cs": "oxidační číslo"
+        }
+      ],
+      "intro": "Suivre un échange d’électrons et utiliser les nombres d’oxydation comme outil de bilan.",
+      "lesson": [
+        {
+          "title": "Identifier le transfert",
+          "body": "Une oxydation correspond à une perte d’électrons ; une réduction à un gain. Le réducteur fournit les électrons et s’oxyde ; l’oxydant les capte et se réduit. Les deux processus sont couplés.",
+          "pitfall": "L’oxydant n’est pas l’espèce qui perd les électrons."
+        },
+        {
+          "title": "Attribuer des nombres d’oxydation",
+          "body": "La somme des nombres d’oxydation, pondérée par les indices, égale la charge de l’espèce. Dans beaucoup de composés, O vaut −II et H vaut +I. Ce sont des conventions de bilan, avec des exceptions.",
+          "pitfall": "L’oxygène vaut −I dans un peroxyde ; un nombre d’oxydation n’est pas toujours une charge réelle.",
+          "formula": "Σ(nombre d’oxydation × nombre d’atomes) = charge totale",
+          "formula_refs": [
+            "Bilan des nombres d’oxydation"
+          ],
+          "formula_tex": "\\sum_i\\left(\\text{n.o.}_i\\times\\text{nombre d’atomes}_i\\right)=\\text{charge totale}"
+        },
+        {
+          "title": "Équilibrer atomes et charges",
+          "body": "Une demi-équation fait apparaître les électrons perdus ou gagnés. Pour combiner deux demi-équations, le nombre d’électrons libérés doit égaler celui capté. Vérifier ensuite les atomes et la charge totale.",
+          "pitfall": "Un simple comptage d’atomes ne garantit pas la conservation de charge.",
+          "formula_refs": [
+            "Demi-équation d’oxydation du fer",
+            "Quantité d’électrons échangés"
+          ]
+        },
+        {
+          "title": "Appliquer la démarche",
+          "body": "Identifier les espèces et les données, choisir le modèle adapté, puis justifier la réponse avec ses conditions.",
+          "example": {
+            "question": "Écrire l’oxydation de Fe²⁺ en Fe³⁺ et vérifier la charge.",
+            "steps": [
+              "Le fer passe de +II à +III : il perd un électron.",
+              "Écrire Fe²⁺ → Fe³⁺ + e⁻.",
+              "Vérifier : un Fe de chaque côté ; à droite, +3 − 1 = +2 comme à gauche."
+            ],
+            "answer": "Fe²⁺ → Fe³⁺ + e⁻ ; il s’agit d’une oxydation."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Écrire l’oxydation de Fe²⁺ en Fe³⁺ et vérifier la charge.",
+        "steps": [
+          "Le fer passe de +II à +III : il perd un électron.",
+          "Écrire Fe²⁺ → Fe³⁺ + e⁻.",
+          "Vérifier : un Fe de chaque côté ; à droite, +3 − 1 = +2 comme à gauche."
+        ],
+        "answer": "Fe²⁺ → Fe³⁺ + e⁻ ; il s’agit d’une oxydation."
+      },
+      "takeaway": "Perdre des électrons oxyde ; gagner des électrons réduit. Un bilan conserve les atomes et la charge.",
+      "formulas": [
+        {
+          "label": "Bilan des nombres d’oxydation",
+          "expression": "Σ(nombre d’oxydation × nombre d’atomes) = charge totale",
+          "conditions": "Appliquer les règles et leurs exceptions à une espèce précisément identifiée.",
+          "symbols": [
+            {
+              "symbol": "Σ",
+              "meaning": "somme des contributions de tous les atomes de l’espèce"
+            },
+            {
+              "symbol": "nombre d’atomes",
+              "meaning": "indice de l’élément dans la formule"
+            },
+            {
+              "symbol": "charge totale",
+              "meaning": "charge relative algébrique de l’espèce, en unités de charge élémentaire"
+            }
+          ],
+          "tex": "\\sum_i\\left(\\text{n.o.}_i\\times\\text{nombre d’atomes}_i\\right)=\\text{charge totale}"
+        },
+        {
+          "label": "Demi-équation d’oxydation du fer",
+          "expression": "Fe²⁺ → Fe³⁺ + e⁻",
+          "conditions": "Écriture formelle de l’oxydation de Fe²⁺ : un atome Fe et une charge totale +2 de chaque côté. Une réaction globale doit aussi comporter la réduction qui capte l’électron.",
+          "symbols": [
+            {
+              "symbol": "e⁻",
+              "meaning": "électron de charge relative −1"
+            },
+            {
+              "symbol": "Fe²⁺, Fe³⁺",
+              "meaning": "ions fer aux nombres d’oxydation +II et +III"
+            }
+          ],
+          "tex": "\\mathrm{Fe}^{2+}\\longrightarrow\\mathrm{Fe}^{3+}+\\mathrm e^{-}"
+        },
+        {
+          "label": "Quantité d’électrons échangés",
+          "expression": "n(e⁻) = |Δz| × n(espèce)",
+          "conditions": "Pour la transformation simple d’une espèce dont chaque entité change son nombre d’oxydation de Δz ; utiliser le bilan équilibré lorsqu’il y a plusieurs atomes concernés.",
+          "symbols": [
+            {
+              "symbol": "n(e⁻), n(espèce)",
+              "meaning": "quantités de matière, en mol"
+            },
+            {
+              "symbol": "|Δz|",
+              "meaning": "nombre d’électrons échangés par entité concernée"
+            }
+          ],
+          "tex": "n(\\mathrm e^{-})=|\\Delta z|\\,n(\\text{espèce})"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "numeric",
+          "question": "Dans NaCl, le nombre d’oxydation de Cl vaut −I. Quel est celui de Na ? Réponds par un entier signé.",
+          "answer": 1,
+          "unit": "",
+          "tolerance": 1e-9,
+          "hints": [
+            "La somme des nombres d’oxydation est nulle dans un composé neutre."
+          ],
+          "solution": [
+            "x + 1 × (−1) = 0, donc x = +1."
+          ],
+          "difficulty": 1,
+          "id": "c-redox-1"
+        },
+        {
+          "kind": "numeric",
+          "question": "Dans l’ion SO₄²⁻, O a le nombre d’oxydation −II. Quel est le nombre d’oxydation de S ?",
+          "answer": 6,
+          "unit": "",
+          "tolerance": 1e-9,
+          "hints": [
+            "La somme algébrique correspond à la charge totale de l’ion."
+          ],
+          "solution": [
+            "x − 2 × 4 = -2, donc x = +6."
+          ],
+          "difficulty": 2,
+          "id": "c-redox-2"
+        },
+        {
+          "kind": "numeric",
+          "question": "Au bilan d’une oxydation de 0,1 mol de Fe²⁺ en Fe³⁺, quelle quantité d’électrons est libérée ?",
+          "answer": 0.1,
+          "unit": "mol",
+          "tolerance": 1e-9,
+          "hints": [
+            "Chaque entité libère autant d’électrons que l’augmentation de sa charge."
+          ],
+          "solution": [
+            "Chaque entité libère 1 électron(s).",
+            "n(e⁻) = 0,1 × 1 = 0,1 mol."
+          ],
+          "difficulty": 3,
+          "id": "c-redox-3"
+        }
+      ]
+    },
+    {
+      "id": "c-organique",
+      "title": "Carbone et familles organiques",
+      "czech": "Uhlík a organické sloučeniny",
+      "cycle": "upper",
+      "domain": "Chimie du carbone",
+      "summary": "Lire une structure carbonée et relier un groupe fonctionnel à une famille de molécules.",
+      "prerequisites": [
+        "c-liaisons"
+      ],
+      "objectives": [
+        "Reconnaître un hydrocarbure.",
+        "Distinguer alcool et acide carboxylique.",
+        "Lire les limites d’une formule générale."
+      ],
+      "vocabulary": [
+        {
+          "fr": "hydrocarbure",
+          "cs": "uhlovodík"
+        },
+        {
+          "fr": "alcool",
+          "cs": "alkohol"
+        },
+        {
+          "fr": "acide carboxylique",
+          "cs": "karboxylová kyselina"
+        },
+        {
+          "fr": "isomère",
+          "cs": "izomer"
+        }
+      ],
+      "intro": "Lire une structure carbonée et relier un groupe fonctionnel à une famille de molécules.",
+      "lesson": [
+        {
+          "title": "Construire le squelette carboné",
+          "body": "Dans les molécules organiques usuelles neutres, le carbone forme quatre liaisons au sens du compte des ordres de liaison. Des chaînes, branches, cycles et liaisons multiples expliquent la diversité. Un hydrocarbure contient seulement C et H."
+        },
+        {
+          "title": "Repérer les groupes fonctionnels",
+          "body": "Un groupe alcool comporte –OH sur un carbone saturé ; un acide carboxylique contient –COOH. Un ester contient le motif –COO– entre deux groupes carbonés. Ces motifs aident à prévoir les propriétés et les réactions.",
+          "pitfall": "Une même formule brute peut correspondre à plusieurs structures : ce sont des isomères."
+        },
+        {
+          "title": "Utiliser une formule avec ses conditions",
+          "body": "Les alcanes acycliques saturés suivent CₙH₂ₙ₊₂. Un cycle ou une liaison multiple modifie ce compte. La polymérisation d’addition assemble des unités insaturées en une chaîne sans changer le nombre total d’atomes.",
+          "pitfall": "Une formule d’alcane ne s’applique pas à tout composé contenant du carbone.",
+          "formula": "Alcane acyclique saturé : CₙH₂ₙ₊₂",
+          "formula_refs": [
+            "Alcane"
+          ],
+          "formula_tex": "\\mathrm C_n\\mathrm H_{2n+2}\\quad\\text{(alcane acyclique saturé)}"
+        },
+        {
+          "title": "Appliquer la démarche",
+          "body": "Identifier les espèces et les données, choisir le modèle adapté, puis justifier la réponse avec ses conditions.",
+          "example": {
+            "question": "Quelle formule brute attend-on pour un alcane acyclique saturé à quatre carbones ?",
+            "steps": [
+              "Vérifier les conditions : seulement C et H, aucune boucle ni liaison multiple.",
+              "Utiliser CₙH₂ₙ₊₂ avec n = 4.",
+              "Calculer 2 × 4 + 2 = 10 hydrogènes ; plusieurs enchaînements peuvent partager cette formule."
+            ],
+            "answer": "C₄H₁₀, avec des isomères possibles."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Quelle formule brute attend-on pour un alcane acyclique saturé à quatre carbones ?",
+        "steps": [
+          "Vérifier les conditions : seulement C et H, aucune boucle ni liaison multiple.",
+          "Utiliser CₙH₂ₙ₊₂ avec n = 4.",
+          "Calculer 2 × 4 + 2 = 10 hydrogènes ; plusieurs enchaînements peuvent partager cette formule."
+        ],
+        "answer": "C₄H₁₀, avec des isomères possibles."
+      },
+      "takeaway": "Le squelette et les groupes fonctionnels apportent plus d’information qu’une formule brute seule.",
+      "formulas": [
+        {
+          "label": "Alcane",
+          "expression": "CₙH₂ₙ₊₂",
+          "conditions": "Hydrocarbure acyclique saturé ; n entier positif.",
+          "symbols": [
+            {
+              "symbol": "n",
+              "meaning": "nombre d’atomes de carbone"
+            }
+          ],
+          "tex": "\\mathrm C_n\\mathrm H_{2n+2}"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "choice",
+          "question": "Quel composé est un hydrocarbure ?",
+          "choices": [
+            "CH₃OH",
+            "CO₂",
+            "NaCl",
+            "CH₄"
+          ],
+          "answer": "CH₄",
+          "hints": [
+            "Un hydrocarbure ne contient que C et H."
+          ],
+          "solution": [
+            "CH₄ contient uniquement du carbone et de l’hydrogène."
+          ],
+          "difficulty": 1,
+          "id": "c-organique-1"
+        },
+        {
+          "kind": "choice",
+          "question": "Quelle formule brute correspond à un alcane acyclique saturé à trois carbones ?",
+          "choices": [
+            "C₃H₆",
+            "C₃H₄",
+            "C₃H₁₂",
+            "C₃H₈"
+          ],
+          "answer": "C₃H₈",
+          "hints": [
+            "Pour ces alcanes, H = 2n + 2."
+          ],
+          "solution": [
+            "Avec n = 3, on obtient 2 × 3 + 2 = 8 hydrogènes : propane."
+          ],
+          "difficulty": 2,
+          "id": "c-organique-2"
+        },
+        {
+          "kind": "choice",
+          "question": "Quelle condition rend applicable CₙH₂ₙ₊₂ ?",
+          "choices": [
+            "Tout composé contenant du carbone",
+            "Tout cycle aromatique",
+            "Toute molécule avec une double liaison",
+            "Hydrocarbure acyclique à liaisons C–C simples"
+          ],
+          "answer": "Hydrocarbure acyclique à liaisons C–C simples",
+          "hints": [
+            "Les cycles ou liaisons multiples diminuent le nombre de H."
+          ],
+          "solution": [
+            "La formule des alcanes suppose l’absence de cycle et de liaison multiple."
+          ],
+          "difficulty": 3,
+          "id": "c-organique-3"
+        }
+      ]
+    },
+    {
+      "id": "c-biochimie",
+      "title": "Biomolécules et enzymes",
+      "czech": "Přírodní látky a enzymy",
+      "cycle": "upper",
+      "domain": "Chimie du vivant",
+      "summary": "Relier structure chimique et fonction des glucides, lipides, protéines et enzymes.",
+      "prerequisites": [
+        "c-organique"
+      ],
+      "objectives": [
+        "Identifier les grandes familles de biomolécules.",
+        "Relier acides aminés et protéines.",
+        "Distinguer effet cinétique et bilan énergétique."
+      ],
+      "vocabulary": [
+        {
+          "fr": "glucide",
+          "cs": "sacharid"
+        },
+        {
+          "fr": "lipide",
+          "cs": "lipid"
+        },
+        {
+          "fr": "protéine",
+          "cs": "bílkovina"
+        },
+        {
+          "fr": "enzyme",
+          "cs": "enzym"
+        }
+      ],
+      "intro": "Relier structure chimique et fonction des glucides, lipides, protéines et enzymes.",
+      "lesson": [
+        {
+          "title": "Repérer les grandes familles",
+          "body": "Les glucides comprennent les sucres simples et des assemblages plus grands. Les lipides participent notamment aux membranes et au stockage d’énergie. Les protéines sont des chaînes d’acides aminés dont le repliement contribue à la fonction.",
+          "pitfall": "Tous les lipides ne sont pas des polymères ; toutes les biomolécules ne servent pas seulement de carburant."
+        },
+        {
+          "title": "Comprendre une enzyme",
+          "body": "Une enzyme est un catalyseur biologique, généralement une protéine ; certains ARN sont aussi catalytiques. Son site actif facilite une transformation particulière. Elle est régénérée au bilan et abaisse la barrière d’activation.",
+          "pitfall": "Accélérer une réaction ne signifie pas modifier sa position d’équilibre."
+        },
+        {
+          "title": "Relier structure et conditions",
+          "body": "La température, le pH et le milieu peuvent modifier la structure ou le fonctionnement d’une enzyme. Une forte perturbation peut dénaturer une protéine. On distingue une observation d’activité et une hypothèse sur son mécanisme.",
+          "pitfall": "La catalyse modifie la voie et la vitesse, pas le bilan global d’énergie libre."
+        },
+        {
+          "title": "Appliquer la démarche",
+          "body": "Identifier les espèces et les données, choisir le modèle adapté, puis justifier la réponse avec ses conditions.",
+          "example": {
+            "question": "Une enzyme accélère une réaction. Peut-on en déduire qu’elle change l’équilibre chimique ?",
+            "steps": [
+              "Séparer la question de vitesse de celle des proportions à l’équilibre.",
+              "Identifier le rôle catalytique : une voie avec une barrière d’activation plus faible.",
+              "Conclure qu’elle accélère l’approche de l’équilibre sans en changer, à elle seule, la position."
+            ],
+            "answer": "Non : catalyse et déplacement d’équilibre sont deux notions distinctes."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Une enzyme accélère une réaction. Peut-on en déduire qu’elle change l’équilibre chimique ?",
+        "steps": [
+          "Séparer la question de vitesse de celle des proportions à l’équilibre.",
+          "Identifier le rôle catalytique : une voie avec une barrière d’activation plus faible.",
+          "Conclure qu’elle accélère l’approche de l’équilibre sans en changer, à elle seule, la position."
+        ],
+        "answer": "Non : catalyse et déplacement d’équilibre sont deux notions distinctes."
+      },
+      "takeaway": "La fonction d’une biomolécule dépend de sa structure et du milieu ; une enzyme agit sur la vitesse, pas sur le bilan global.",
+      "formulas": [],
+      "exercises": [
+        {
+          "kind": "choice",
+          "question": "Quelles petites unités forment les protéines ?",
+          "choices": [
+            "Les atomes d’hélium",
+            "Les ions sodium seuls",
+            "Les nucléotides uniquement",
+            "Les acides aminés"
+          ],
+          "answer": "Les acides aminés",
+          "hints": [
+            "La liaison peptidique relie ces unités."
+          ],
+          "solution": [
+            "Une protéine est une chaîne d’acides aminés repliée en une structure fonctionnelle."
+          ],
+          "difficulty": 1,
+          "id": "c-biochimie-1"
+        },
+        {
+          "kind": "choice",
+          "question": "Quel effet un catalyseur enzymatique produit-il sur une réaction donnée ?",
+          "choices": [
+            "Il crée des atomes",
+            "Il déplace toujours l’équilibre vers les produits",
+            "Il augmente nécessairement l’énergie d’activation",
+            "Il accélère la réaction sans être consommé au bilan"
+          ],
+          "answer": "Il accélère la réaction sans être consommé au bilan",
+          "hints": [
+            "Un catalyseur fournit une voie de réaction plus accessible."
+          ],
+          "solution": [
+            "L’enzyme abaisse l’énergie d’activation ; elle ne change pas à elle seule la position de l’équilibre."
+          ],
+          "difficulty": 2,
+          "id": "c-biochimie-2"
+        },
+        {
+          "kind": "choice",
+          "question": "Une enzyme perd son activité après une forte modification de température. Quelle hypothèse est raisonnable ?",
+          "choices": [
+            "Ses atomes ont disparu",
+            "Toutes les réactions ont atteint leur équilibre",
+            "Elle est nécessairement devenue un lipide",
+            "Sa structure a été altérée par dénaturation"
+          ],
+          "answer": "Sa structure a été altérée par dénaturation",
+          "hints": [
+            "L’activité dépend de l’organisation spatiale."
+          ],
+          "solution": [
+            "Une dénaturation peut modifier le site actif ; l’observation seule ne prouve pas tous les détails du mécanisme."
+          ],
+          "difficulty": 3,
+          "id": "c-biochimie-3"
+        }
+      ]
+    }
+  ]
+}

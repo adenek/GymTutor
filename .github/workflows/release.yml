@@ -1,0 +1,52 @@
+name: Test and publish GymTutor
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gymtutor-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: GymTutor
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - name: Verify the application and progress-preserving updater
+        run: npm test
+      - name: Build update files without personal data
+        run: npm run release
+      - name: Publish this version if it is new
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          version=$(node -p "JSON.parse(require('node:fs').readFileSync('package.json', 'utf8')).version")
+          tag="v$version"
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release $tag already exists; increase package.json version for the next update."
+            exit 0
+          fi
+          gh release create "$tag" \
+            "releases/$version/gymtutor-update.json" \
+            "releases/$version/gymtutor-$version.json" \
+            --repo "$GITHUB_REPOSITORY" \
+            --target "$GITHUB_SHA" \
+            --title "GymTutor $version" \
+            --notes "Install the source ZIP for a first installation. Existing installations with the update button can update directly in GymTutor. Updates preserve progress, settings and API keys." \
+            --latest

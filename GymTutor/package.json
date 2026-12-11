@@ -1,0 +1,15 @@
+{
+  "name": "gymtutor",
+  "version": "2.0.1",
+  "updateSource": "https://github.com/adenek/GymTutor",
+  "private": true,
+  "type": "module",
+  "description": "Tuteur adaptatif local : maths, physique, chimie, biologie et littérature tchèque, en français avec vocabulaire tchèque",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "start": "node launcher.mjs",
+    "release": "node tools/build-release.mjs",
+    "dev": "node --watch server.mjs --dev --port 3000 --no-browser",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

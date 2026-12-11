@@ -1,0 +1,11 @@
+.app-update-dialog { width: min(94vw, 660px); }
+.app-update-content { display: grid; gap: 16px; }
+.app-update-content p { margin: 0; }
+.app-update-content details { border-top: 1px solid #d5d5dc; padding-top: 16px; }
+.app-update-content summary { cursor: pointer; font-weight: 700; }
+.app-update-content form { display: grid; gap: 12px; margin-top: 16px; }
+.app-update-content input { width: 100%; min-width: 0; padding: 12px; border: 1px solid #777; border-radius: 8px; font: inherit; }
+.app-update-content button { justify-self: start; }
+.app-update-content .update-status { padding: 12px; background: #e9f4ed; border-radius: 8px; }
+.app-update-content .update-notes { white-space: pre-wrap; overflow-wrap: anywhere; }
+.app-update-content .bottom-note { font-size: .9rem; line-height: 1.5; }

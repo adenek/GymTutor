@@ -1,0 +1,1601 @@
+{
+  "subject": "czech-literature",
+  "label": "Littérature tchèque",
+  "sources": [
+    {
+      "label": "MŠMT — RVP G : langue et littérature tchèques",
+      "url": "https://edu.gov.cz/wp-content/uploads/2021/09/001_RVP_GYM_uplne_zneni.pdf"
+    },
+    {
+      "label": "NPI — langue et communication, lecture et interprétation au cycle inférieur",
+      "url": "https://prohlednout.rvp.cz/zakladni-vzdelavani/vzdelavaci-oblasti/jjk"
+    },
+    {
+      "label": "ÚČL AV ČR — édition critique de Máj et chronologie de Mácha",
+      "url": "https://khe.ucl.cas.cz/macha/"
+    },
+    {
+      "label": "Muzeum Boženy Němcové — vie et publication de Babička",
+      "url": "https://www.muzeumbn.cz/bozena-nemcova/zivot/zivot-bozeny-nemcove-381cs.html"
+    },
+    {
+      "label": "Université d’Oxford — Dalimilova kronika",
+      "url": "https://czech.mml.ox.ac.uk/dalimilova-kronika"
+    },
+    {
+      "label": "Bibliothèques tchèques — Labyrint světa a ráj srdce",
+      "url": "https://komensky.knihovny.cz/labyrint-sveta.html"
+    },
+    {
+      "label": "Franz Kafka Museum — écrivain pragois de langue allemande",
+      "url": "https://kafkamuseum.cz/en"
+    },
+    {
+      "label": "Institut des arts et du théâtre — Karel Čapek",
+      "url": "https://encyklopedie.idu.cz/index.php?Itemid=297&catid=11%3Aceska-cinohra-1900-1945-osobnosti&id=163%3Acapek-karel&lang=cs&option=com_content&view=article"
+    },
+    {
+      "label": "Ústav pro soudobé dějiny AV ČR — Samizdat v českých zemích",
+      "url": "https://usd.cas.cz/wp-content/uploads/CS_dejiny_web_komplet.pdf"
+    },
+    {
+      "label": "Université Masaryk — littérature après 1945, samizdat et exil",
+      "url": "https://is.muni.cz/predmet/ped/podzim2022/CJp043"
+    },
+    {
+      "label": "Knihovna Jiřího Mahena — Ostře sledované vlaky, notice bibliographique",
+      "url": "https://katalog.kjm.cz/arl-kjm/en/detail-kjm_us_cat-0093215-Ostre-sledovane-vlaky/"
+    },
+    {
+      "label": "Bibliothèque Václav Havel — Vyrozumění et le langage qui bloque la communication",
+      "url": "https://edu.vaclavhavel.cz/cs/00113"
+    },
+    {
+      "label": "CzechLit / Moravská zemská knihovna — Radka Denemarková",
+      "url": "https://www.czechlit.cz/wp-content/uploads/2020/01/Radka-Denemarkov%C3%A1-CZ1.pdf"
+    },
+    {
+      "label": "CzechLit / Moravská zemská knihovna — Kateřina Tučková",
+      "url": "https://www.czechlit.cz/wp-content/uploads/2020/01/Kate%C5%99ina-Tu%C4%8Dkov%C3%A1-CZ1.pdf"
+    },
+    {
+      "label": "Moravská galerie — Devětsil et les formes de l’avant-garde",
+      "url": "https://moravska-galerie.cz/vystavy/archiv-vystav/brnensky-devetsil-multimedialni-presahy-umelecke-avantgardy/"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "l-lire",
+      "title": "Lire, comprendre et justifier",
+      "czech": "Čtení, porozumění a interpretace",
+      "cycle": "lower",
+      "domain": "Lire les textes",
+      "prerequisites": [],
+      "summary": "Distinguer ce qui est écrit, ce que l’on déduit et les preuves qui soutiennent une lecture.",
+      "intro": "Lire un texte littéraire ne consiste pas seulement à raconter son intrigue. On apprend à observer une voix, à formuler une hypothèse et à la justifier.",
+      "takeaway": "Observe un indice précis, propose une interprétation, puis vérifie-la dans le texte.",
+      "objectives": [
+        "Distinguer auteur et narrateur",
+        "Séparer fait explicite et hypothèse",
+        "Justifier une lecture par un indice"
+      ],
+      "vocabulary": [
+        {
+          "fr": "narrateur",
+          "cs": "vypravěč"
+        },
+        {
+          "fr": "thème",
+          "cs": "téma"
+        },
+        {
+          "fr": "interprétation",
+          "cs": "interpretace"
+        }
+      ],
+      "formulas": [],
+      "lesson": [
+        {
+          "title": "Qui parle ?",
+          "body": "L’auteur est la personne réelle qui écrit ; le narrateur est la voix construite dans le récit. Un « je » narratif ne prouve donc pas que l’auteur raconte sa propre vie.",
+          "pitfall": "Ne confonds pas auteur, narrateur et personnage."
+        },
+        {
+          "title": "Que sait-on ?",
+          "body": "Commence par relever les faits explicitement donnés. Distingue ensuite ce que tu en déduis et indique ce qui reste incertain ; une émotion ou une intention peut être suggérée sans être nommée."
+        },
+        {
+          "title": "Défendre une lecture",
+          "body": "Formule une idée courte et rattache-la à un mot, un geste ou une opposition du texte. Plusieurs lectures peuvent se discuter si elles sont cohérentes et étayées ; le questionnaire vérifie des indices précis, pas une interprétation universelle.",
+          "example": {
+            "question": "Texte original : « Lea zavřela okno a přestala se třást. » Que peut-on affirmer et que peut-on seulement supposer ?",
+            "steps": [
+              "Repère les actions : Lea ferme la fenêtre, puis cesse de trembler.",
+              "Distingue l’observation de l’explication : le texte ne nomme pas directement le froid.",
+              "Propose une hypothèse limitée : fermer la fenêtre peut avoir amélioré son confort ; le contexte permettrait de vérifier."
+            ],
+            "answer": "Les gestes sont explicites ; l’explication par le froid est une hypothèse plausible, pas un fait certain."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Texte original : « Lea zavřela okno a přestala se třást. » Que peut-on affirmer et que peut-on seulement supposer ?",
+        "steps": [
+          "Repère les actions : Lea ferme la fenêtre, puis cesse de trembler.",
+          "Distingue l’observation de l’explication : le texte ne nomme pas directement le froid.",
+          "Propose une hypothèse limitée : fermer la fenêtre peut avoir amélioré son confort ; le contexte permettrait de vérifier."
+        ],
+        "answer": "Les gestes sont explicites ; l’explication par le froid est une hypothèse plausible, pas un fait certain."
+      },
+      "exercises": [
+        {
+          "id": "l-lire-1",
+          "kind": "choice",
+          "difficulty": 1,
+          "question": "Dans un récit, comment nomme-t-on la voix qui raconte les événements ?",
+          "answer": "Le narrateur (vypravěč)",
+          "choices": [
+            "L’auteur réel dans tous les cas",
+            "L’éditeur",
+            "Le narrateur (vypravěč)"
+          ],
+          "hints": [
+            "Distingue la personne qui écrit de la voix construite dans le récit.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Le narrateur est une instance du récit ; il ne se confond pas automatiquement avec son auteur."
+          ]
+        },
+        {
+          "id": "l-lire-2",
+          "kind": "choice",
+          "difficulty": 2,
+          "question": "Texte original : « Petr zavřel dopis. Ruce se mu třásly. » Quel indice soutient le mieux l’idée que Petr est ému ?",
+          "answer": "Ses mains tremblent",
+          "choices": [
+            "Le texte donne son âge",
+            "Une lettre est nécessairement heureuse",
+            "Ses mains tremblent"
+          ],
+          "hints": [
+            "Ruce signifie mains ; třást se signifie trembler.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Ruce se mu třásly signifie que ses mains tremblaient : c’est un indice observable, sans préciser à lui seul l’émotion exacte."
+          ]
+        },
+        {
+          "id": "l-lire-3",
+          "kind": "choice",
+          "difficulty": 3,
+          "question": "Texte original : « Tvrdil, že se nebojí. Přesto třikrát zkontroloval zámek. » Quelle lecture est la mieux étayée ?",
+          "answer": "Le geste peut contredire son assurance affichée",
+          "choices": [
+            "Il est prouvé qu’il ment sur tout",
+            "Le narrateur connaît sûrement tout son passé",
+            "Le geste peut contredire son assurance affichée"
+          ],
+          "hints": [
+            "Compare la parole déclarée et le geste décrit.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Le contraste entre absence de peur déclarée et vérifications répétées soutient un doute limité ; il ne prouve pas une personnalité entière."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l-genres",
+      "title": "Récit, poésie et théâtre",
+      "czech": "Literární druhy a žánry",
+      "cycle": "lower",
+      "domain": "Lire les textes",
+      "prerequisites": [
+        "l-lire"
+      ],
+      "summary": "Reconnaître la forme d’un texte et expliquer ce qu’elle permet de raconter, d’exprimer ou de jouer.",
+      "intro": "Un récit raconte, une voix lyrique exprime et une scène met des personnages en présence. Ces fonctions peuvent se combiner dans une même œuvre.",
+      "takeaway": "Classe à partir de plusieurs indices ; la présence de vers ne signifie pas automatiquement « lyrisme seulement ». ",
+      "objectives": [
+        "Reconnaître epika, lyrika et drama",
+        "Repérer répliques et didascalies",
+        "Expliquer une forme mixte"
+      ],
+      "vocabulary": [
+        {
+          "fr": "récit / catégorie épique",
+          "cs": "epika"
+        },
+        {
+          "fr": "lyrique",
+          "cs": "lyrika"
+        },
+        {
+          "fr": "théâtre",
+          "cs": "drama"
+        },
+        {
+          "fr": "indication scénique",
+          "cs": "scénická poznámka"
+        }
+      ],
+      "formulas": [],
+      "lesson": [
+        {
+          "title": "Raconter",
+          "body": "L’epika présente des événements reliés dans un récit : roman (román), nouvelle (povídka) ou conte (pohádka). Dans ce classement, « épique » ne veut pas forcément dire héroïque."
+        },
+        {
+          "title": "Exprimer et composer",
+          "body": "La lyrika met souvent au premier plan une expérience, une émotion ou une perception. Une ballade peut mêler une histoire et une expression lyrique ; forme en vers et catégorie littéraire sont deux questions différentes."
+        },
+        {
+          "title": "Faire jouer une action",
+          "body": "Le drama organise l’action pour la scène, notamment par des répliques et des indications scéniques. Demande ce que les personnages veulent obtenir et ce qui les oppose.",
+          "example": {
+            "question": "Texte original : « LENA: Zůstaň. (Podá mu dopis.) ADAM: Nemohu. » Quels indices donnent sa forme ?",
+            "steps": [
+              "Repère les noms placés avant les paroles : ce sont des répliques attribuées.",
+              "Repère l’indication entre parenthèses : elle précise un geste à jouer.",
+              "Relie paroles et geste : une demande de rester se heurte à un refus."
+            ],
+            "answer": "C’est une courte scène théâtrale ; le conflit passe par le dialogue et par un geste indiqué."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Texte original : « LENA: Zůstaň. (Podá mu dopis.) ADAM: Nemohu. » Quels indices donnent sa forme ?",
+        "steps": [
+          "Repère les noms placés avant les paroles : ce sont des répliques attribuées.",
+          "Repère l’indication entre parenthèses : elle précise un geste à jouer.",
+          "Relie paroles et geste : une demande de rester se heurte à un refus."
+        ],
+        "answer": "C’est une courte scène théâtrale ; le conflit passe par le dialogue et par un geste indiqué."
+      },
+      "exercises": [
+        {
+          "id": "l-genres-1",
+          "kind": "choice",
+          "difficulty": 1,
+          "question": "Quel terme tchèque désigne principalement une œuvre destinée à être jouée par des acteurs ?",
+          "answer": "Drama",
+          "choices": [
+            "Lyrika",
+            "Kronika",
+            "Drama"
+          ],
+          "hints": [
+            "Cherche le genre associé à la scène.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Le théâtre (drama) organise généralement une action par dialogues et indications scéniques."
+          ]
+        },
+        {
+          "id": "l-genres-2",
+          "kind": "choice",
+          "difficulty": 2,
+          "question": "Texte original : « EVA: Otevři. (Za dveřmi zazní kroky.) TOMÁŠ: Počkej. » Quel indice signale le théâtre ?",
+          "answer": "Noms des personnages, répliques et indication scénique",
+          "choices": [
+            "La présence d’un prénom suffit à prouver un roman",
+            "Tout texte court est un poème",
+            "Noms des personnages, répliques et indication scénique"
+          ],
+          "hints": [
+            "Observe l’organisation du texte, pas seulement sa longueur.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Les répliques attribuées et la didascalie entre parenthèses construisent une scène."
+          ]
+        },
+        {
+          "id": "l-genres-3",
+          "kind": "choice",
+          "difficulty": 3,
+          "question": "Un texte en vers raconte une action tout en développant fortement les émotions. Quelle analyse évite une fausse opposition ?",
+          "answer": "Il peut combiner dimensions lyrique et épique",
+          "choices": [
+            "Tout texte en vers est exclusivement lyrique",
+            "Un récit ne peut jamais contenir des émotions",
+            "Il peut combiner dimensions lyrique et épique"
+          ],
+          "hints": [
+            "Distingue la forme du texte et ses fonctions.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "La forme en vers n’impose pas à elle seule une catégorie ; des œuvres sont lyrico-épiques."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l-poesie",
+      "title": "Lire un poème sans le réduire",
+      "czech": "Verš, obraznost a lyrický subjekt",
+      "cycle": "lower",
+      "domain": "Lire les textes",
+      "prerequisites": [
+        "l-lire",
+        "l-genres"
+      ],
+      "summary": "Observer vers, répétitions et images, puis relier ces choix à un effet de lecture.",
+      "intro": "Un poème ne se lit pas comme un code où chaque image aurait une réponse unique. Sa disposition, ses sons et ses rapprochements participent au sens.",
+      "takeaway": "Nomme le procédé, montre où il apparaît, puis explique son effet dans ce poème.",
+      "objectives": [
+        "Distinguer vers et strophe",
+        "Reconnaître comparaison et personnification",
+        "Relier une répétition à un effet"
+      ],
+      "vocabulary": [
+        {
+          "fr": "vers",
+          "cs": "verš"
+        },
+        {
+          "fr": "strophe",
+          "cs": "sloka"
+        },
+        {
+          "fr": "rime",
+          "cs": "rým"
+        },
+        {
+          "fr": "sujet lyrique",
+          "cs": "lyrický subjekt"
+        }
+      ],
+      "formulas": [],
+      "lesson": [
+        {
+          "title": "Entendre une organisation",
+          "body": "Un vers est une ligne ; une strophe regroupe des vers. Le rythme peut venir des accents, de la syntaxe, des pauses et des répétitions : la rime n’est pas obligatoire."
+        },
+        {
+          "title": "Observer les images",
+          "body": "La comparaison rapproche explicitement deux éléments, souvent avec jako (« comme »). La métaphore propose un rapprochement sans ce marqueur ; la personnification prête des traits humains à une chose."
+        },
+        {
+          "title": "Relier forme et sens",
+          "body": "Une anaphore reprend un élément en début de segment et peut créer insistance ou rythme. Explique son effet avec les autres indices du passage ; le « je » du poème est un sujet lyrique, pas une preuve biographique.",
+          "example": {
+            "question": "Vers originaux : « Čekám u dveří. / Čekám, až ztichne déšť. » Que fait la répétition ?",
+            "steps": [
+              "Repère Čekám (« j’attends ») au début des deux vers.",
+              "Nomme la reprise initiale : une anaphore.",
+              "Relie-la à la situation : la reprise peut prolonger et souligner l’attente."
+            ],
+            "answer": "L’anaphore de Čekám insiste sur l’attente ; l’effet doit être discuté avec le rythme et le contexte."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Vers originaux : « Čekám u dveří. / Čekám, až ztichne déšť. » Que fait la répétition ?",
+        "steps": [
+          "Repère Čekám (« j’attends ») au début des deux vers.",
+          "Nomme la reprise initiale : une anaphore.",
+          "Relie-la à la situation : la reprise peut prolonger et souligner l’attente."
+        ],
+        "answer": "L’anaphore de Čekám insiste sur l’attente ; l’effet doit être discuté avec le rythme et le contexte."
+      },
+      "exercises": [
+        {
+          "id": "l-poesie-1",
+          "kind": "choice",
+          "difficulty": 1,
+          "question": "Comment appelle-t-on une ligne de poème ?",
+          "answer": "Un vers (verš)",
+          "choices": [
+            "Une strophe dans tous les cas",
+            "Une préface",
+            "Un vers (verš)"
+          ],
+          "hints": [
+            "Distingue une ligne d’un groupe de lignes.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Un vers est une ligne poétique ; une strophe regroupe plusieurs vers."
+          ]
+        },
+        {
+          "id": "l-poesie-2",
+          "kind": "choice",
+          "difficulty": 2,
+          "question": "Image originale : « Město spí. » Quelle figure attribue à la ville une activité humaine ?",
+          "answer": "La personnification (personifikace)",
+          "choices": [
+            "Une date historique",
+            "Une définition scientifique",
+            "La personnification (personifikace)"
+          ],
+          "hints": [
+            "Město signifie ville ; spí signifie dort.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "La ville est présentée comme un être qui dort ; cette attribution produit une personnification."
+          ]
+        },
+        {
+          "id": "l-poesie-3",
+          "kind": "choice",
+          "difficulty": 3,
+          "question": "Vers originaux : « V pokoji tikají hodiny. / V pokoji čeká prázdná židle. » Quel effet l’ouverture répétée soutient-elle le mieux ?",
+          "answer": "Une insistance sur le lieu de l’attente",
+          "choices": [
+            "La preuve d’un événement politique précis",
+            "L’absence de tout effet de rythme",
+            "Une insistance sur le lieu de l’attente"
+          ],
+          "hints": [
+            "Relie la répétition aux autres images, sans inventer un contexte.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "La reprise V pokoji au début des vers est une anaphore ; avec l’horloge et la chaise vide, elle peut renforcer l’attente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l-moyen-age",
+      "title": "Chroniques et légendes médiévales",
+      "czech": "Středověké kroniky a legendy",
+      "cycle": "upper",
+      "domain": "Parcours historiques",
+      "prerequisites": [
+        "l-lire",
+        "l-genres"
+      ],
+      "summary": "Lire les premiers repères de la littérature des pays tchèques en distinguant langue, fonction et source.",
+      "intro": "L’histoire littéraire de la Bohême est plurilingue. Lire une chronique exige de considérer son auteur, son destinataire et sa manière de construire la mémoire.",
+      "takeaway": "Le lieu, la langue et la fonction sont trois repères différents ; une chronique se compare à d’autres sources.",
+      "objectives": [
+        "Distinguer latin et tchèque dans les repères médiévaux",
+        "Expliquer la fonction d’une légende",
+        "Lire une chronique avec distance critique"
+      ],
+      "vocabulary": [
+        {
+          "fr": "chronique",
+          "cs": "kronika"
+        },
+        {
+          "fr": "légende de saint",
+          "cs": "legenda"
+        },
+        {
+          "fr": "manuscrit",
+          "cs": "rukopis"
+        }
+      ],
+      "formulas": [],
+      "lesson": [
+        {
+          "title": "Plusieurs langues",
+          "body": "Kosmas écrit sa chronique de Bohême en latin au début du XIIe siècle. La Dalimilova kronika, du début du XIVe siècle, est une chronique en vers tchèques dont l’auteur reste inconnu.",
+          "pitfall": "Le nom traditionnel « Dalimil » ne constitue pas une attribution certaine."
+        },
+        {
+          "title": "Raconter pour transmettre",
+          "body": "La chronique ordonne une mémoire des événements et exprime aussi des valeurs. La légende de saint propose notamment un exemple religieux ; elle ne se lit pas comme un compte rendu scientifique."
+        },
+        {
+          "title": "Questionner la source",
+          "body": "Demande qui écrit, quand, pour quel public et dans quel but. Distingue un événement, un jugement et un récit légendaire, puis compare d’autres documents quand la question est historique.",
+          "example": {
+            "question": "Une chronique médiévale présente un souverain comme parfait ; un autre texte le critique. Comment travailler cette divergence ?",
+            "steps": [
+              "Relève ce que chaque texte affirme et les mots qui portent un jugement.",
+              "Compare auteur, date, destinataire et objectif des deux écrits.",
+              "Cherche d’autres sources pour les faits ; conserve la différence de regard dans ton analyse littéraire."
+            ],
+            "answer": "La divergence devient un objet d’étude : elle invite à confronter les sources et leurs perspectives."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Une chronique médiévale présente un souverain comme parfait ; un autre texte le critique. Comment travailler cette divergence ?",
+        "steps": [
+          "Relève ce que chaque texte affirme et les mots qui portent un jugement.",
+          "Compare auteur, date, destinataire et objectif des deux écrits.",
+          "Cherche d’autres sources pour les faits ; conserve la différence de regard dans ton analyse littéraire."
+        ],
+        "answer": "La divergence devient un objet d’étude : elle invite à confronter les sources et leurs perspectives."
+      },
+      "exercises": [
+        {
+          "id": "l-moyen-age-1",
+          "kind": "choice",
+          "difficulty": 1,
+          "question": "Dans quelle langue Kosmas a-t-il écrit sa chronique de Bohême ?",
+          "answer": "En latin",
+          "choices": [
+            "En français moderne",
+            "Exclusivement en tchèque moderne",
+            "En latin"
+          ],
+          "hints": [
+            "Distingue le territoire raconté et la langue d’écriture.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "La chronique de Kosmas est en latin ; une œuvre de Bohême n’est donc pas nécessairement de langue tchèque."
+          ]
+        },
+        {
+          "id": "l-moyen-age-2",
+          "kind": "choice",
+          "difficulty": 2,
+          "question": "Une légende médiévale raconte des miracles d’un saint. Quelle fonction faut-il examiner ?",
+          "answer": "Le modèle religieux proposé au lecteur",
+          "choices": [
+            "Une expérience de laboratoire contrôlée",
+            "Un relevé neutre de toutes les populations",
+            "Le modèle religieux proposé au lecteur"
+          ],
+          "hints": [
+            "Interroge le but du récit et le public auquel il s’adresse.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "La légende construit notamment un modèle spirituel ; sa lecture tient compte de cette visée."
+          ]
+        },
+        {
+          "id": "l-moyen-age-3",
+          "kind": "choice",
+          "difficulty": 3,
+          "question": "Deux chroniques donnent des portraits opposés du même souverain. Quelle démarche est la plus solide ?",
+          "answer": "Comparer dates, auteurs, destinataires et autres sources",
+          "choices": [
+            "Retenir automatiquement le portrait le plus flatteur",
+            "Conclure qu’aucun fait n’a jamais existé",
+            "Comparer dates, auteurs, destinataires et autres sources"
+          ],
+          "hints": [
+            "Demande qui écrit, quand et pour qui.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "La comparaison des conditions de production permet d’évaluer les divergences et de distinguer fait et jugement."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l-humanisme-baroque",
+      "title": "Humanisme, baroque et allégorie",
+      "czech": "Humanismus, baroko a alegorie",
+      "cycle": "upper",
+      "domain": "Parcours historiques",
+      "prerequisites": [
+        "l-moyen-age"
+      ],
+      "summary": "Utiliser les périodes comme repères et comprendre comment un récit concret peut porter une réflexion morale.",
+      "intro": "Entre humanisme, réformes religieuses et baroque, les textes associent savoir, foi, critique et recherche d’un sens. Une période éclaire une œuvre sans décider seule de son interprétation.",
+      "takeaway": "Dans une allégorie, relie les éléments du récit à un second niveau de sens, avec des indices.",
+      "objectives": [
+        "Définir une allégorie",
+        "Situer Komenský et son Labyrint",
+        "Expliquer un contraste sans généraliser toute une époque"
+      ],
+      "vocabulary": [
+        {
+          "fr": "humanisme",
+          "cs": "humanismus"
+        },
+        {
+          "fr": "baroque",
+          "cs": "baroko"
+        },
+        {
+          "fr": "allégorie",
+          "cs": "alegorie"
+        },
+        {
+          "fr": "pèlerin",
+          "cs": "poutník"
+        }
+      ],
+      "formulas": [],
+      "lesson": [
+        {
+          "title": "Des contextes à distinguer",
+          "body": "L’humanisme valorise notamment l’étude des textes et le travail sur le savoir ; le baroque explore souvent les tensions de l’existence et de la foi. Ces repères ne rendent pas tous les auteurs identiques."
+        },
+        {
+          "title": "Un monde à traverser",
+          "body": "Dans Labyrint světa a ráj srdce, Jan Amos Komenský met en scène un pèlerin et un parcours à travers le monde. Le voyage sert aussi une interrogation morale et spirituelle."
+        },
+        {
+          "title": "Lire à deux niveaux",
+          "body": "Une allégorie organise un premier sens concret et un autre sens, plus abstrait. Pour la justifier, montre comment les lieux, les figures et les actions forment un ensemble cohérent.",
+          "example": {
+            "question": "Allégorie originale : un voyageur entre dans une ville où chacun porte un masque portant le mot « pravda » (« vérité »). Quelle lecture peut-on soutenir ?",
+            "steps": [
+              "Décris le niveau concret : une ville, des masques et un mot affiché.",
+              "Observe la tension entre masque et proclamation de vérité.",
+              "Propose une lecture prudente : l’image peut interroger la sincérité des apparences sociales."
+            ],
+            "answer": "Le décor concret peut soutenir une critique des apparences ; cette lecture doit rester cohérente avec la suite du récit."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Allégorie originale : un voyageur entre dans une ville où chacun porte un masque portant le mot « pravda » (« vérité »). Quelle lecture peut-on soutenir ?",
+        "steps": [
+          "Décris le niveau concret : une ville, des masques et un mot affiché.",
+          "Observe la tension entre masque et proclamation de vérité.",
+          "Propose une lecture prudente : l’image peut interroger la sincérité des apparences sociales."
+        ],
+        "answer": "Le décor concret peut soutenir une critique des apparences ; cette lecture doit rester cohérente avec la suite du récit."
+      },
+      "exercises": [
+        {
+          "id": "l-humanisme-baroque-1",
+          "kind": "choice",
+          "difficulty": 1,
+          "question": "Qui a écrit Labyrint světa a ráj srdce ?",
+          "answer": "Jan Amos Komenský",
+          "choices": [
+            "Karel Hynek Mácha",
+            "Jan Neruda",
+            "Jan Amos Komenský"
+          ],
+          "hints": [
+            "Pense à l’auteur également connu pour sa réflexion pédagogique.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "L’œuvre est de Jan Amos Komenský ; on y suit notamment un pèlerin observant le monde."
+          ]
+        },
+        {
+          "id": "l-humanisme-baroque-2",
+          "kind": "choice",
+          "difficulty": 2,
+          "question": "Dans une allégorie inventée, une ville représente le monde et ses métiers. Que faut-il analyser ?",
+          "answer": "Le lien entre les lieux visités et la critique portée sur la société",
+          "choices": [
+            "Seulement la distance réelle entre les maisons",
+            "La biographie d’un voyageur supposé réel",
+            "Le lien entre les lieux visités et la critique portée sur la société"
+          ],
+          "hints": [
+            "Cherche ce que chaque lieu fait comprendre au-delà de lui-même.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Le décor peut fonctionner comme une représentation des comportements sociaux."
+          ]
+        },
+        {
+          "id": "l-humanisme-baroque-3",
+          "kind": "choice",
+          "difficulty": 3,
+          "question": "Un lecteur interprète un pèlerin comme une image de l’être humain en recherche. Que doit-il fournir ?",
+          "answer": "Des indices qui relient son voyage à une quête morale ou spirituelle",
+          "choices": [
+            "La certitude que tout voyage littéraire est identique",
+            "Une intention de l’auteur inventée sans preuve",
+            "Des indices qui relient son voyage à une quête morale ou spirituelle"
+          ],
+          "hints": [
+            "Une étiquette ne remplace pas une démonstration à partir du texte.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Une lecture allégorique se défend par la cohérence des figures et du parcours."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l-renouveau",
+      "title": "Le renouveau national et la langue",
+      "czech": "Národní obrození a český jazyk",
+      "cycle": "upper",
+      "domain": "Parcours historiques",
+      "prerequisites": [
+        "l-humanisme-baroque"
+      ],
+      "summary": "Relier langue, traduction, dictionnaires et théâtre au renouveau culturel tchèque.",
+      "intro": "Le národní obrození se développe surtout de la fin du XVIIIe siècle au XIXe siècle. Il transforme la place de la langue et des institutions culturelles ; il n’invente pas le tchèque à partir de rien.",
+      "takeaway": "Explique ce que les outils linguistiques et les œuvres rendent possible pour leurs lecteurs et leurs publics.",
+      "objectives": [
+        "Définir le renouveau national",
+        "Associer Dobrovský et Jungmann au travail linguistique",
+        "Articuler rôle culturel et forme littéraire"
+      ],
+      "vocabulary": [
+        {
+          "fr": "renouveau national",
+          "cs": "národní obrození"
+        },
+        {
+          "fr": "dictionnaire",
+          "cs": "slovník"
+        },
+        {
+          "fr": "traduction",
+          "cs": "překlad"
+        }
+      ],
+      "formulas": [],
+      "lesson": [
+        {
+          "title": "Développer les usages",
+          "body": "Le renouveau associe travaux linguistiques, traductions, presse, théâtre et création. Des textes tchèques existaient déjà ; les nouvelles initiatives développent leurs moyens et leurs publics."
+        },
+        {
+          "title": "Des repères linguistiques",
+          "body": "Josef Dobrovský est une figure importante de l’étude savante de la langue. Josef Jungmann contribue au développement du vocabulaire et au Slovník česko-německý en cinq volumes."
+        },
+        {
+          "title": "Lire aussi la forme",
+          "body": "Une œuvre peut avoir un rôle patriotique et une construction littéraire propre. Examine son récit, son ton et sa langue en plus de sa fonction dans l’histoire culturelle.",
+          "example": {
+            "question": "Une traduction en tchèque introduit de nouveaux usages de vocabulaire. Comment expliquer son intérêt culturel ?",
+            "steps": [
+              "Identifie ce que la traduction permet de lire dans cette langue.",
+              "Observe les choix de mots et les moyens d’exprimer les idées du texte.",
+              "Relie ces choix à l’élargissement des usages sans supposer une fermeture aux autres cultures."
+            ],
+            "answer": "La traduction peut développer les ressources et les usages du tchèque par un échange entre cultures."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Une traduction en tchèque introduit de nouveaux usages de vocabulaire. Comment expliquer son intérêt culturel ?",
+        "steps": [
+          "Identifie ce que la traduction permet de lire dans cette langue.",
+          "Observe les choix de mots et les moyens d’exprimer les idées du texte.",
+          "Relie ces choix à l’élargissement des usages sans supposer une fermeture aux autres cultures."
+        ],
+        "answer": "La traduction peut développer les ressources et les usages du tchèque par un échange entre cultures."
+      },
+      "exercises": [
+        {
+          "id": "l-renouveau-1",
+          "kind": "choice",
+          "difficulty": 1,
+          "question": "Que désigne národní obrození dans l’histoire culturelle tchèque ?",
+          "answer": "Le renouveau national, notamment linguistique et culturel",
+          "choices": [
+            "La découverte de l’imprimerie au XXe siècle",
+            "Un seul mouvement de poésie sans dimension linguistique",
+            "Le renouveau national, notamment linguistique et culturel"
+          ],
+          "hints": [
+            "Pense à la place publique de la langue et de la culture.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Le renouveau associe développement de la langue, publications, théâtre et construction culturelle ; ce n’est pas un événement unique."
+          ]
+        },
+        {
+          "id": "l-renouveau-2",
+          "kind": "choice",
+          "difficulty": 2,
+          "question": "Pourquoi les dictionnaires et les traductions comptent-ils dans le renouveau national ?",
+          "answer": "Ils étendent les usages écrits et les ressources de la langue",
+          "choices": [
+            "Ils suppriment toute influence étrangère",
+            "Ils remplacent le besoin de lecteurs",
+            "Ils étendent les usages écrits et les ressources de la langue"
+          ],
+          "hints": [
+            "Relie les outils linguistiques aux œuvres qu’ils rendent possibles.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Dictionnaires et traductions enrichissent des usages ; une langue se développe aussi dans les échanges."
+          ]
+        },
+        {
+          "id": "l-renouveau-3",
+          "kind": "choice",
+          "difficulty": 3,
+          "question": "Un récit est admiré pour son intérêt patriotique. Quel complément d’analyse littéraire reste nécessaire ?",
+          "answer": "Étudier sa composition, sa langue et ses effets sur le lecteur",
+          "choices": [
+            "Arrêter toute lecture dès que le contexte est connu",
+            "Supposer que l’intention patriotique garantit la qualité de chaque phrase",
+            "Étudier sa composition, sa langue et ses effets sur le lecteur"
+          ],
+          "hints": [
+            "Le rôle culturel et le fonctionnement littéraire sont liés mais distincts.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Le contexte éclaire la réception d’une œuvre ; il ne remplace pas l’étude de ses formes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l-romantisme",
+      "title": "Mácha, Erben et les tensions romantiques",
+      "czech": "Romantismus, Mácha a Erben",
+      "cycle": "upper",
+      "domain": "Parcours historiques",
+      "prerequisites": [
+        "l-poesie",
+        "l-renouveau"
+      ],
+      "summary": "Relier paysages, voix, récit et destin dans les repères du romantisme tchèque.",
+      "intro": "Les tensions entre désir et limite, individu et monde, vie et mort traversent de nombreux textes romantiques. Leur sens se construit par des voix, des paysages et une composition, pas seulement par un résumé.",
+      "takeaway": "Lis ensemble la situation, les images et la voix ; n’attribue pas automatiquement leurs paroles à l’auteur.",
+      "objectives": [
+        "Associer Mácha à Máj et Erben à Kytice",
+        "Expliquer la dimension lyrico-épique",
+        "Analyser un rapport entre paysage et expérience intérieure"
+      ],
+      "vocabulary": [
+        {
+          "fr": "romantisme",
+          "cs": "romantismus"
+        },
+        {
+          "fr": "ballade",
+          "cs": "balada"
+        },
+        {
+          "fr": "destin",
+          "cs": "osud"
+        },
+        {
+          "fr": "lyrico-épique",
+          "cs": "lyrickoepický"
+        }
+      ],
+      "formulas": [],
+      "lesson": [
+        {
+          "title": "Le repère de Máj",
+          "body": "Máj de Karel Hynek Mácha paraît en 1836. Cette œuvre lyrico-épique associe une histoire tragique à une forte expression lyrique, des voix et des paysages."
+        },
+        {
+          "title": "Lire les contrastes",
+          "body": "Une nature lumineuse peut contraster avec une expérience douloureuse. Ne transforme pas le paysage en symbole fixe : regarde ses mots et sa place dans le passage."
+        },
+        {
+          "title": "Les ballades d’Erben",
+          "body": "Kytice de Karel Jaromír Erben s’appuie sur des motifs et des traditions populaires. Dans une ballade, étudie comment actes, conséquences, répétitions et voix construisent une tension.",
+          "example": {
+            "question": "Passage original : un personnage évoque une perte devant un paysage printanier lumineux. Que faut-il comparer ?",
+            "steps": [
+              "Relève les mots qui donnent au paysage son aspect vivant ou lumineux.",
+              "Relève ceux qui expriment la perte et la douleur du personnage.",
+              "Explique leur rapprochement : le contraste peut accentuer le sentiment de séparation."
+            ],
+            "answer": "Le paysage n’exprime pas forcément le même sentiment que le personnage ; le contraste peut être l’effet central."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Passage original : un personnage évoque une perte devant un paysage printanier lumineux. Que faut-il comparer ?",
+        "steps": [
+          "Relève les mots qui donnent au paysage son aspect vivant ou lumineux.",
+          "Relève ceux qui expriment la perte et la douleur du personnage.",
+          "Explique leur rapprochement : le contraste peut accentuer le sentiment de séparation."
+        ],
+        "answer": "Le paysage n’exprime pas forcément le même sentiment que le personnage ; le contraste peut être l’effet central."
+      },
+      "exercises": [
+        {
+          "id": "l-romantisme-1",
+          "kind": "choice",
+          "difficulty": 1,
+          "question": "Qui a écrit Máj, paru en 1836 ?",
+          "answer": "Karel Hynek Mácha",
+          "choices": [
+            "Karel Čapek",
+            "Božena Němcová",
+            "Karel Hynek Mácha"
+          ],
+          "hints": [
+            "Associe le titre au poète romantique.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Máj est une œuvre majeure de Karel Hynek Mácha, publiée en 1836."
+          ]
+        },
+        {
+          "id": "l-romantisme-2",
+          "kind": "choice",
+          "difficulty": 2,
+          "question": "Image originale : un personnage solitaire observe un paysage immense pendant qu’il songe à son destin. Quel lien faut-il étudier ?",
+          "answer": "Le rapport entre le paysage et l’expérience intérieure",
+          "choices": [
+            "La preuve que l’auteur a vécu exactement la scène",
+            "Seulement une classification botanique",
+            "Le rapport entre le paysage et l’expérience intérieure"
+          ],
+          "hints": [
+            "Dans une lecture romantique, extérieur et intérieur peuvent dialoguer.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Le paysage peut faire écho aux émotions ou leur opposer un contraste ; il faut vérifier les mots du passage."
+          ]
+        },
+        {
+          "id": "l-romantisme-3",
+          "kind": "choice",
+          "difficulty": 3,
+          "question": "Une ballade fait suivre une transgression d’une catastrophe. Quelle question ouvre une analyse solide ?",
+          "answer": "Comment le récit construit-il le lien entre faute, conséquence et destin ?",
+          "choices": [
+            "Quelle règle juridique actuelle suffit à expliquer tout le texte ?",
+            "Pourquoi tous les personnages sont-ils l’auteur lui-même ?",
+            "Comment le récit construit-il le lien entre faute, conséquence et destin ?"
+          ],
+          "hints": [
+            "Observe l’enchaînement des actes, les voix et les motifs répétés.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "La construction du lien compte autant que le résumé ; une œuvre n’est pas une règle morale à appliquer mécaniquement."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l-realisme",
+      "title": "Němcová, Neruda et les mondes sociaux",
+      "czech": "Němcová, Neruda a obraz společnosti",
+      "cycle": "upper",
+      "domain": "Parcours historiques",
+      "prerequisites": [
+        "l-lire",
+        "l-renouveau"
+      ],
+      "summary": "Observer milieu social, point de vue, idéalisation et critique dans la prose du XIXe siècle.",
+      "intro": "Les détails du quotidien aident à construire un monde reconnaissable. Ils restent sélectionnés et organisés : l’effet de réalité ne transforme pas une œuvre en photographie de la société.",
+      "takeaway": "Décris le milieu, identifie le regard et explique le rôle des détails, de l’empathie ou de l’ironie.",
+      "objectives": [
+        "Associer Němcová et Neruda à leurs œuvres",
+        "Distinguer représentation et document brut",
+        "Justifier une lecture d’un préjugé social"
+      ],
+      "vocabulary": [
+        {
+          "fr": "réalisme",
+          "cs": "realismus"
+        },
+        {
+          "fr": "nouvelle",
+          "cs": "povídka"
+        },
+        {
+          "fr": "milieu social",
+          "cs": "společenské prostředí"
+        },
+        {
+          "fr": "ironie",
+          "cs": "ironie"
+        }
+      ],
+      "formulas": [],
+      "lesson": [
+        {
+          "title": "Le monde de Babička",
+          "body": "Babička de Božena Němcová paraît en 1855. Le sous-titre Obrazy venkovského života annonce des scènes de vie rurale ; souvenirs, valeurs et idéalisation participent à leur construction."
+        },
+        {
+          "title": "Le quartier de Neruda",
+          "body": "Dans Povídky malostranské, Jan Neruda met en scène les relations des habitants de Malá Strana à Prague. Les regards, les habitudes et les préjugés peuvent être observés avec une distance critique."
+        },
+        {
+          "title": "Un regard composé",
+          "body": "L’ironie peut faire apparaître un écart entre ce que les personnages prétendent et ce que le récit montre. Sympathie et critique peuvent coexister ; appuie ton interprétation sur des détails précis.",
+          "example": {
+            "question": "Texte original : « Říkali mu líný. Nikdo však neviděl, jak v noci pracuje. » Quelle tension relève-t-on ?",
+            "steps": [
+              "Repère le jugement collectif : les gens le qualifient de paresseux.",
+              "Repère l’information ajoutée : ils ne voient pas son travail de nuit.",
+              "Explique l’écart : le récit peut remettre en cause ce jugement trop rapide."
+            ],
+            "answer": "Le contraste met en question un préjugé ; il faut distinguer l’opinion du groupe des informations du récit."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Texte original : « Říkali mu líný. Nikdo však neviděl, jak v noci pracuje. » Quelle tension relève-t-on ?",
+        "steps": [
+          "Repère le jugement collectif : les gens le qualifient de paresseux.",
+          "Repère l’information ajoutée : ils ne voient pas son travail de nuit.",
+          "Explique l’écart : le récit peut remettre en cause ce jugement trop rapide."
+        ],
+        "answer": "Le contraste met en question un préjugé ; il faut distinguer l’opinion du groupe des informations du récit."
+      },
+      "exercises": [
+        {
+          "id": "l-realisme-1",
+          "kind": "choice",
+          "difficulty": 1,
+          "question": "Qui est l’autrice de Babička, publiée en 1855 ?",
+          "answer": "Božena Němcová",
+          "choices": [
+            "Karolina Světlá comme seule autrice de cette œuvre",
+            "Karel Hynek Mácha",
+            "Božena Němcová"
+          ],
+          "hints": [
+            "Associe l’autrice à son œuvre, sans confondre les écrivaines du siècle.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Babička est de Božena Němcová ; la date de 1855 correspond à sa première publication."
+          ]
+        },
+        {
+          "id": "l-realisme-2",
+          "kind": "choice",
+          "difficulty": 2,
+          "question": "Texte original : « Nikdo s novým sousedem nemluvil. Všichni už věděli, jaký je. » Quelle critique est soutenue par le contraste ?",
+          "answer": "Le jugement collectif sans rencontre réelle",
+          "choices": [
+            "La preuve que le voisin est coupable",
+            "La disparition de tout préjugé",
+            "Le jugement collectif sans rencontre réelle"
+          ],
+          "hints": [
+            "Compare nikdo nemluvil et všichni věděli.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Les habitants pensent savoir sans avoir parlé : le contraste permet de critiquer un préjugé."
+          ]
+        },
+        {
+          "id": "l-realisme-3",
+          "kind": "choice",
+          "difficulty": 3,
+          "question": "Pourquoi faut-il éviter de présenter Babička comme une simple photographie du village ?",
+          "answer": "L’œuvre sélectionne, organise et peut idéaliser les souvenirs et les relations",
+          "choices": [
+            "Aucune œuvre ne peut évoquer une société réelle",
+            "Tout passage doit être lu comme une date exacte",
+            "L’œuvre sélectionne, organise et peut idéaliser les souvenirs et les relations"
+          ],
+          "hints": [
+            "Compare représentation construite et reproduction exhaustive.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Une œuvre peut offrir un monde reconnaissable tout en le composant selon une perspective et des valeurs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l-modernites",
+      "title": "Modernités et Prague plurilingue",
+      "czech": "Moderna a vícejazyčná Praha",
+      "cycle": "upper",
+      "domain": "Le XXe siècle et ses voix",
+      "prerequisites": [
+        "l-poesie",
+        "l-romantisme",
+        "l-realisme"
+      ],
+      "summary": "Lire suggestion, images et incertitude tout en distinguant langue d’écriture et contexte culturel.",
+      "intro": "Les modernités littéraires renouvellent voix, images et formes. Prague accueille plusieurs langues et cultures : cette pluralité demande des repères précis, pas une étiquette nationale unique.",
+      "takeaway": "Distingue langue et contexte ; décris ce que le texte fait percevoir et ce qu’il laisse incertain.",
+      "objectives": [
+        "Expliquer une image suggestive",
+        "Distinguer lieu et langue chez Kafka",
+        "Évaluer les limites d’une hypothèse de lecture"
+      ],
+      "vocabulary": [
+        {
+          "fr": "modernité littéraire",
+          "cs": "literární moderna"
+        },
+        {
+          "fr": "symbolisme",
+          "cs": "symbolismus"
+        },
+        {
+          "fr": "symbole",
+          "cs": "symbol"
+        },
+        {
+          "fr": "incertitude",
+          "cs": "nejistota"
+        }
+      ],
+      "formulas": [],
+      "lesson": [
+        {
+          "title": "Renouveler la perception",
+          "body": "Le symbolisme travaille notamment les suggestions et les réseaux d’images ; d’autres écritures explorent impressions, tensions et nouvelles formes. Un mouvement est un repère à confronter à l’œuvre étudiée."
+        },
+        {
+          "title": "Préciser le cas de Kafka",
+          "body": "Franz Kafka est un écrivain pragois de langue allemande. Son étude peut entrer dans le contexte culturel des pays tchèques sans présenter ses œuvres comme écrites en tchèque.",
+          "pitfall": "Pragois ne signifie pas automatiquement écrivain de langue tchèque."
+        },
+        {
+          "title": "Lire les manques",
+          "body": "Un récit peut laisser inexpliquée une règle ou une menace. Décris ce que sait le lecteur, ce qu’il ignore et l’effet de cette incertitude avant de proposer un sens général.",
+          "example": {
+            "question": "Passage original : un personnage reçoit une convocation sans motif et ne peut obtenir d’explication. Quelle analyse reste prudente ?",
+            "steps": [
+              "Établis les faits donnés : convocation reçue, motif absent, démarches sans réponse.",
+              "Décris l’effet sur le lecteur : incertitude et sentiment d’impuissance possibles.",
+              "Propose une hypothèse sur un pouvoir opaque sans inventer une règle absente du texte."
+            ],
+            "answer": "L’analyse part du manque d’information et de ses effets ; elle ne remplit pas arbitrairement les blancs."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Passage original : un personnage reçoit une convocation sans motif et ne peut obtenir d’explication. Quelle analyse reste prudente ?",
+        "steps": [
+          "Établis les faits donnés : convocation reçue, motif absent, démarches sans réponse.",
+          "Décris l’effet sur le lecteur : incertitude et sentiment d’impuissance possibles.",
+          "Propose une hypothèse sur un pouvoir opaque sans inventer une règle absente du texte."
+        ],
+        "answer": "L’analyse part du manque d’information et de ses effets ; elle ne remplit pas arbitrairement les blancs."
+      },
+      "exercises": [
+        {
+          "id": "l-modernites-1",
+          "kind": "choice",
+          "difficulty": 1,
+          "question": "Quelle précision décrit correctement Franz Kafka ?",
+          "answer": "Un écrivain pragois de langue allemande",
+          "choices": [
+            "Un auteur ayant écrit tous ses livres en tchèque",
+            "Un poète médiéval latin",
+            "Un écrivain pragois de langue allemande"
+          ],
+          "hints": [
+            "Distingue lieu de naissance et langue des œuvres.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Kafka appartient au contexte culturel de Prague, mais ses œuvres littéraires sont de langue allemande."
+          ]
+        },
+        {
+          "id": "l-modernites-2",
+          "kind": "choice",
+          "difficulty": 2,
+          "question": "Passage original : une porte reste fermée sans que le récit explique pourquoi. Quelle méthode évite de surinterpréter ?",
+          "answer": "Distinguer les faits donnés des hypothèses et examiner l’effet d’incertitude",
+          "choices": [
+            "Inventer une règle administrative absente du texte",
+            "Décider que l’absence d’explication est une erreur de copie",
+            "Distinguer les faits donnés des hypothèses et examiner l’effet d’incertitude"
+          ],
+          "hints": [
+            "Note ce que le lecteur sait et ce qui lui manque.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Le manque d’explication peut faire partie du fonctionnement du récit ; les hypothèses doivent rester signalées."
+          ]
+        },
+        {
+          "id": "l-modernites-3",
+          "kind": "choice",
+          "difficulty": 3,
+          "question": "Peut-on classer une œuvre de Kafka dans la littérature de langue tchèque au seul motif qu’il vivait à Prague ?",
+          "answer": "Non ; il faut préciser son écriture en allemand et le contexte pragois plurilingue",
+          "choices": [
+            "Oui ; toute personne de Prague écrit en tchèque",
+            "Non ; il faut supprimer Prague de son contexte",
+            "Non ; il faut préciser son écriture en allemand et le contexte pragois plurilingue"
+          ],
+          "hints": [
+            "Deux appartenances culturelles ne se ramènent pas à une seule étiquette.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "La précision permet d’étudier à la fois la langue des œuvres et les échanges culturels de Prague."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l-entre-deux-guerres",
+      "title": "Čapek, théâtre et avant-gardes",
+      "czech": "Čapek, drama a meziválečná avantgarda",
+      "cycle": "upper",
+      "domain": "Le XXe siècle et ses voix",
+      "prerequisites": [
+        "l-genres",
+        "l-modernites"
+      ],
+      "summary": "Relier conflit dramatique, hypothèse de fiction et choix formels dans l’entre-deux-guerres.",
+      "intro": "Le théâtre de Čapek interroge les conséquences des choix humains ; les avant-gardes explorent de nouvelles perceptions. Dans les deux cas, il faut expliquer la forme et ses effets plutôt que réciter une étiquette.",
+      "takeaway": "Pour une scène, demande qui veut quoi ; pour une invention fictive, demande quel problème humain elle met à l’épreuve.",
+      "objectives": [
+        "Associer Čapek à R.U.R. et Bílá nemoc",
+        "Analyser les enjeux d’un dialogue",
+        "Décrire un effet d’association poétique"
+      ],
+      "vocabulary": [
+        {
+          "fr": "anticipation",
+          "cs": "vědeckofantastická literatura"
+        },
+        {
+          "fr": "conflit dramatique",
+          "cs": "dramatický konflikt"
+        },
+        {
+          "fr": "avant-garde",
+          "cs": "avantgarda"
+        },
+        {
+          "fr": "poétisme",
+          "cs": "poetismus"
+        }
+      ],
+      "formulas": [],
+      "lesson": [
+        {
+          "title": "Une hypothèse à éprouver",
+          "body": "R.U.R. de Karel Čapek met en scène la fabrication d’êtres artificiels et les conséquences de leur exploitation. La situation fictive permet d’interroger travail, responsabilité et dignité ; ce n’est pas un mode d’emploi technique."
+        },
+        {
+          "title": "Des paroles qui agissent",
+          "body": "Dans Bílá nemoc, le conflit associe notamment soin, pouvoir et guerre. Observe les objectifs des personnages, les conditions qu’ils posent et leurs moyens d’agir dans la scène."
+        },
+        {
+          "title": "Explorer d’autres formes",
+          "body": "Le poetismus, lié notamment au milieu de Devětsil, valorise invention, jeu et perception du quotidien. Étudie les rapprochements d’images et leur rythme sans exiger de tout poème un récit linéaire.",
+          "example": {
+            "question": "Scène originale : une chercheuse veut suspendre une invention dangereuse ; un directeur exige sa vente immédiate. Comment analyser le conflit ?",
+            "steps": [
+              "Énonce les objectifs opposés : prévenir un danger et vendre sans délai.",
+              "Repère les arguments et les moyens de pouvoir de chaque personnage.",
+              "Explique comment leurs répliques mettent en tension responsabilité et intérêt économique."
+            ],
+            "answer": "Le conflit se construit par des intérêts, des arguments et des capacités d’agir ; son effet dépend du dialogue."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Scène originale : une chercheuse veut suspendre une invention dangereuse ; un directeur exige sa vente immédiate. Comment analyser le conflit ?",
+        "steps": [
+          "Énonce les objectifs opposés : prévenir un danger et vendre sans délai.",
+          "Repère les arguments et les moyens de pouvoir de chaque personnage.",
+          "Explique comment leurs répliques mettent en tension responsabilité et intérêt économique."
+        ],
+        "answer": "Le conflit se construit par des intérêts, des arguments et des capacités d’agir ; son effet dépend du dialogue."
+      },
+      "exercises": [
+        {
+          "id": "l-entre-deux-guerres-1",
+          "kind": "choice",
+          "difficulty": 1,
+          "question": "Qui est l’auteur de la pièce R.U.R. ?",
+          "answer": "Karel Čapek",
+          "choices": [
+            "Jan Neruda",
+            "Josef Dobrovský",
+            "Karel Čapek"
+          ],
+          "hints": [
+            "Associe le titre au dramaturge du XXe siècle.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "R.U.R. est une pièce de Karel Čapek, et non un roman de Neruda."
+          ]
+        },
+        {
+          "id": "l-entre-deux-guerres-2",
+          "kind": "choice",
+          "difficulty": 2,
+          "question": "Dans une scène inventée, un industriel traite des êtres pensants comme de simples outils. Quelle question de lecture est pertinente ?",
+          "answer": "Comment les répliques mettent-elles en conflit efficacité et dignité ?",
+          "choices": [
+            "Quelle est la marque réelle de chaque machine ?",
+            "Pourquoi toute technique serait-elle forcément mauvaise ?",
+            "Comment les répliques mettent-elles en conflit efficacité et dignité ?"
+          ],
+          "hints": [
+            "Observe ce que chaque personnage considère comme une fin ou un moyen.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "La scène permet d’interroger un choix éthique ; elle n’impose pas une condamnation générale de toute technique."
+          ]
+        },
+        {
+          "id": "l-entre-deux-guerres-3",
+          "kind": "choice",
+          "difficulty": 3,
+          "question": "Une œuvre d’anticipation montre les conséquences d’une invention. Quelle lecture dépasse le simple résumé ?",
+          "answer": "Relier l’hypothèse fictive aux choix humains et aux conséquences montrées",
+          "choices": [
+            "La traiter comme une prédiction technique exacte",
+            "Ignorer les personnages car seule l’invention compte",
+            "Relier l’hypothèse fictive aux choix humains et aux conséquences montrées"
+          ],
+          "hints": [
+            "Pose la question : que permet de tester cette situation imaginaire ?",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "La fiction d’anticipation expérimente un problème ; ses conséquences éclairent des responsabilités humaines."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l-memoire",
+      "title": "Guerre, quotidien et mémoire",
+      "czech": "Válka, každodennost a paměť",
+      "cycle": "upper",
+      "domain": "Le XXe siècle et ses voix",
+      "prerequisites": [
+        "l-lire",
+        "l-entre-deux-guerres"
+      ],
+      "summary": "Distinguer témoignage et fiction, puis analyser le regard rétrospectif et les contrastes de ton.",
+      "intro": "Les récits de guerre et de l’après-guerre peuvent mêler quotidien, humour, violence et mémoire. Un même événement historique ne produit pas une seule manière d’écrire.",
+      "takeaway": "Précise le statut du texte, identifie la voix et relie les contrastes à leurs effets.",
+      "objectives": [
+        "Distinguer témoignage, souvenir et fiction",
+        "Identifier le regard rétrospectif",
+        "Analyser un contraste entre humour et menace"
+      ],
+      "vocabulary": [
+        {
+          "fr": "mémoire",
+          "cs": "paměť"
+        },
+        {
+          "fr": "témoignage",
+          "cs": "svědectví"
+        },
+        {
+          "fr": "recul rétrospectif",
+          "cs": "časový odstup"
+        },
+        {
+          "fr": "narrateur",
+          "cs": "vypravěč"
+        }
+      ],
+      "formulas": [],
+      "lesson": [
+        {
+          "title": "Un statut de lecture",
+          "body": "Une œuvre de fiction et un témoignage ne font pas les mêmes promesses au lecteur. Dans les deux cas, examine la voix, la composition et le contexte ; pour une question historique, confronte aussi des sources."
+        },
+        {
+          "title": "Le quotidien sous menace",
+          "body": "Bohumil Hrabal, notamment dans Ostře sledované vlaky, fait du quotidien une matière littéraire au contact de l’histoire. L’humour peut coexister avec la gravité ; il ne signifie pas que la violence est niée."
+        },
+        {
+          "title": "Raconter après",
+          "body": "Un narrateur adulte peut regarder une expérience ancienne autrement que le personnage qu’il était. Distingue l’événement raconté, le temps de narration et le moment de publication.",
+          "example": {
+            "question": "Texte original : « Tehdy jsem tomu nerozuměl. Dnes slyším v jeho žertu strach. » Quels regards faut-il distinguer ?",
+            "steps": [
+              "Repère Tehdy (« alors ») : le narrateur évoque son incompréhension passée.",
+              "Repère Dnes (« aujourd’hui ») : il propose une nouvelle lecture d’une plaisanterie.",
+              "Explique la distance : le regard rétrospectif transforme le sens de la scène pour le narrateur."
+            ],
+            "answer": "Le récit articule une expérience passée et une interprétation présente ; elles ne doivent pas être confondues."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Texte original : « Tehdy jsem tomu nerozuměl. Dnes slyším v jeho žertu strach. » Quels regards faut-il distinguer ?",
+        "steps": [
+          "Repère Tehdy (« alors ») : le narrateur évoque son incompréhension passée.",
+          "Repère Dnes (« aujourd’hui ») : il propose une nouvelle lecture d’une plaisanterie.",
+          "Explique la distance : le regard rétrospectif transforme le sens de la scène pour le narrateur."
+        ],
+        "answer": "Le récit articule une expérience passée et une interprétation présente ; elles ne doivent pas être confondues."
+      },
+      "exercises": [
+        {
+          "id": "l-memoire-1",
+          "kind": "choice",
+          "difficulty": 1,
+          "question": "Quel écrivain est associé à Ostře sledované vlaky ?",
+          "answer": "Bohumil Hrabal",
+          "choices": [
+            "Josef Jungmann",
+            "Karel Hynek Mácha",
+            "Bohumil Hrabal"
+          ],
+          "hints": [
+            "Pense à la prose tchèque de l’après-guerre.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Ostře sledované vlaky est une œuvre de Hrabal ; son étude articule quotidien, guerre et expérience des personnages."
+          ]
+        },
+        {
+          "id": "l-memoire-2",
+          "kind": "choice",
+          "difficulty": 2,
+          "question": "Texte original : « Smáli se, ale za oknem projel vojenský vlak. » Quel contraste faut-il expliquer ?",
+          "answer": "Le rire quotidien et la présence de la guerre",
+          "choices": [
+            "La preuve que les personnages n’ont aucune peur",
+            "L’absence de tout contexte historique",
+            "Le rire quotidien et la présence de la guerre"
+          ],
+          "hints": [
+            "Compare les deux éléments reliés par ale, qui signifie mais.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Le rire n’efface pas la menace ; leur voisinage peut créer une tension ou un effet tragique."
+          ]
+        },
+        {
+          "id": "l-memoire-3",
+          "kind": "choice",
+          "difficulty": 3,
+          "question": "Un narrateur hésite sur un souvenir douloureux. Quelle conclusion est la plus prudente ?",
+          "answer": "L’hésitation montre les limites de ce récit sans suffire à tout invalider",
+          "choices": [
+            "Toute hésitation prouve un mensonge volontaire",
+            "Toute émotion garantit l’exactitude de chaque fait",
+            "L’hésitation montre les limites de ce récit sans suffire à tout invalider"
+          ],
+          "hints": [
+            "Évite de transformer un indice local en jugement absolu.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Il faut examiner le statut du récit, les indices et d’autres sources selon la question posée."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "l-samizdat",
+      "title": "Censure, samizdat et voix après 1989",
+      "czech": "Cenzura, samizdat a literatura po roce 1989",
+      "cycle": "upper",
+      "domain": "Le XXe siècle et ses voix",
+      "prerequisites": [
+        "l-memoire"
+      ],
+      "summary": "Distinguer les circuits de publication et lire la pluralité des voix contemporaines sans les réduire au passé politique.",
+      "intro": "Sous le régime communiste, les textes peuvent circuler dans des espaces officiels, non officiels et d’exil. Après 1989, la fin de la censure politique ouvre un autre contexte : le samizdat et la littérature contemporaine ne sont pas la même catégorie.",
+      "takeaway": "Situe écriture, édition et lecture ; étudie ensuite la voix et la construction particulières de l’œuvre.",
+      "objectives": [
+        "Définir samizdat et exil",
+        "Suivre le parcours de publication d’un texte",
+        "Lire la diversité après 1989 sans l’uniformiser"
+      ],
+      "vocabulary": [
+        {
+          "fr": "censure",
+          "cs": "cenzura"
+        },
+        {
+          "fr": "samizdat",
+          "cs": "samizdat"
+        },
+        {
+          "fr": "exil",
+          "cs": "exil"
+        },
+        {
+          "fr": "réception",
+          "cs": "recepce"
+        }
+      ],
+      "formulas": [],
+      "lesson": [
+        {
+          "title": "Des circuits qui communiquent",
+          "body": "Le samizdat désigne une production et une diffusion non officielles hors du circuit éditorial autorisé, souvent par copies dactylographiées. Les éditions d’exil publient à l’étranger ; une même œuvre peut circuler entre plusieurs espaces."
+        },
+        {
+          "title": "Le langage et le pouvoir",
+          "body": "Le théâtre de Václav Havel invite notamment à examiner répétitions et langage administratif. Analyse comment une réplique répond, détourne ou bloque l’échange, plutôt que supposer un sens caché identique dans chaque mot."
+        },
+        {
+          "title": "Après 1989 : des œuvres diverses",
+          "body": "La production après 1989 explore de multiples expériences et formes ; elle ne se résume pas au samizdat ni à une seule mémoire. Radka Denemarková et Kateřina Tučková offrent, parmi d’autres, des voix à découvrir : pars d’une œuvre et de ses indices, sans présenter une liste de noms comme une analyse.",
+          "example": {
+            "question": "Un roman paraît à l’étranger, circule en copies locales puis est réédité après 1989. Comment présenter son parcours ?",
+            "steps": [
+              "Distingue le moment de l’écriture des différentes publications.",
+              "Identifie le circuit d’exil puis la diffusion non officielle locale et la réédition ultérieure.",
+              "Demande comment ces conditions peuvent changer l’accès au texte et sa réception, sans remplacer son analyse."
+            ],
+            "answer": "Un même texte peut connaître plusieurs circuits et publics ; il faut décrire ces étapes au lieu de lui donner une étiquette définitive."
+          }
+        }
+      ],
+      "worked_example": {
+        "question": "Un roman paraît à l’étranger, circule en copies locales puis est réédité après 1989. Comment présenter son parcours ?",
+        "steps": [
+          "Distingue le moment de l’écriture des différentes publications.",
+          "Identifie le circuit d’exil puis la diffusion non officielle locale et la réédition ultérieure.",
+          "Demande comment ces conditions peuvent changer l’accès au texte et sa réception, sans remplacer son analyse."
+        ],
+        "answer": "Un même texte peut connaître plusieurs circuits et publics ; il faut décrire ces étapes au lieu de lui donner une étiquette définitive."
+      },
+      "exercises": [
+        {
+          "id": "l-samizdat-1",
+          "kind": "choice",
+          "difficulty": 1,
+          "question": "Que désigne le samizdat dans le contexte de la Tchécoslovaquie communiste ?",
+          "answer": "La production et la circulation non officielles de textes hors du circuit autorisé",
+          "choices": [
+            "Un prix attribué à tous les livres officiels",
+            "Une période médiévale de la poésie",
+            "La production et la circulation non officielles de textes hors du circuit autorisé"
+          ],
+          "hints": [
+            "Pense au mode de diffusion, pas à un genre littéraire unique.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "Le samizdat permet de faire circuler des textes hors du contrôle éditorial officiel, souvent par copies dactylographiées."
+          ]
+        },
+        {
+          "id": "l-samizdat-2",
+          "kind": "choice",
+          "difficulty": 2,
+          "question": "Un roman écrit en Tchécoslovaquie est publié à l’étranger puis circule en copies locales. Quelle conclusion est juste ?",
+          "answer": "Les circuits de l’exil et du samizdat peuvent se rencontrer",
+          "choices": [
+            "Une œuvre ne peut appartenir qu’à un seul circuit pour toujours",
+            "Le lieu de publication détermine automatiquement la langue du livre",
+            "Les circuits de l’exil et du samizdat peuvent se rencontrer"
+          ],
+          "hints": [
+            "Suis le parcours matériel du texte.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "La circulation réelle peut relier plusieurs espaces ; il faut distinguer écriture, édition et lecture."
+          ]
+        },
+        {
+          "id": "l-samizdat-3",
+          "kind": "choice",
+          "difficulty": 3,
+          "question": "Un livre publié après 1989 revient sur la période communiste. Quelle question de lecture est la plus solide ?",
+          "answer": "Comment sa date de publication, sa voix et sa composition façonnent-elles le regard sur le passé ?",
+          "choices": [
+            "Pourquoi la fin de la censure garantirait-elle la neutralité du récit ?",
+            "Pourquoi tous les livres après 1989 auraient-ils le même thème ?",
+            "Comment sa date de publication, sa voix et sa composition façonnent-elles le regard sur le passé ?"
+          ],
+          "hints": [
+            "Distingue les événements racontés et le moment où on les raconte.",
+            "Écarte les réponses que le texte ou le repère historique ne permet pas de justifier."
+          ],
+          "solution": [
+            "La liberté de publication n’abolit ni les perspectives ni les choix narratifs ; les œuvres contemporaines sont diverses."
+          ]
+        }
+      ]
+    }
+  ]
+}
