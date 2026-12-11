@@ -1,6 +1,6 @@
 {
   "name": "gymtutor",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "updateSource": "https://github.com/adenek/GymTutor",
   "private": true,
   "type": "module",
