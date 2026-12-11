@@ -21,7 +21,6 @@ h1, h2, h3 { color:var(--ink); font-weight:500; }
 h1 { font-size:clamp(2.4rem,5vw,4.5rem); letter-spacing:-.055em; line-height:1.02; }
 h2 { font-size:clamp(1.7rem,3vw,2.5rem); letter-spacing:-.045em; }
 h3 { letter-spacing:-.025em; }
-.announcement { min-height:32px; padding:5px 32px; display:flex; justify-content:space-between; gap:16px; background:var(--blue); color:white; font-size:.875rem; }
 .skip-link { border-radius:30px; color:var(--blue); }
 .topbar { position:relative; height:auto; min-height:72px; max-width:1456px; margin:22px 24px 0; padding:10px 18px; border:0; border-radius:100px; gap:24px; box-shadow:0 3px 8px #16144b10; background:#fff; }
 .brand { gap:9px; font-size:1.6rem; font-weight:700; letter-spacing:-.07em; flex-shrink:0; }
@@ -37,7 +36,7 @@ h3 { letter-spacing:-.025em; }
 .language { font-size:.875rem; font-weight:400; white-space:nowrap; }
 .language span { margin:0 3px; }
 .profile { width:42px; height:42px; border:1px solid var(--ink); background:var(--ink); color:#fff; font-size:1rem; font-weight:400; }
-.app-shell { display:block; max-width:1456px; min-height:calc(100vh - 126px); margin:0 auto; }
+.app-shell { display:block; max-width:1456px; min-height:calc(100vh - 94px); margin:0 auto; }
 .sidebar { display:block; padding:0 32px; margin:28px auto 0; border:0; background:transparent; max-width:1304px; }
 .sidebar-subjects { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; padding:0; margin:0; border:0; }
 .subject-nav { display:flex; flex:0 1 auto; justify-content:center; width:auto; min-height:44px; padding:8px 13px; margin:0; gap:8px; font-size:.9375rem; font-weight:400; background:transparent; border:1px solid transparent; border-radius:100px; }
@@ -132,8 +131,6 @@ main:not([data-view="programme"]) { padding-top:48px; }
   .cycle-badge { font-size:.6875rem; padding-inline:8px; }
 }
 @media(max-width:800px) {
-  .announcement { padding-inline:20px; justify-content:center; font-size:.8125rem; }
-  .announcement span:last-child { display:none; }
   .topbar { flex-wrap:wrap; gap:7px; border-radius:28px; padding:12px 16px 8px; margin:16px 16px 0; }
   .brand { font-size:1.5rem; }
   .topbar-right { margin-left:auto; }
